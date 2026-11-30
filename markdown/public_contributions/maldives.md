@@ -5,11 +5,11 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Flag_of_Maldives.svg" alt="Maldives">
 </a>
 
-The `public contributions` by users in Maldives on `2026/10/23 6:43 PM UTC`. This list contains users from `Maldives` and cities `Malé` `Addu-city`.
+The `public contributions` by users in Maldives on `2026/11/30 1:39 AM UTC`. This list contains users from `Maldives` and cities `Malé` `Addu-city`.
 
 There are `138 countries` and `675 cities` can be found [here](https://github.com/xiv3r/top-github-users-ranking).
 
-There are `801 users`  in Maldives. You need at least `0 followers` to be on this list.
+There are `802 users`  in Maldives. You need at least `0 followers` to be on this list.
 
 🏅 Looking for a shareable ranking badge? Visit the [Maldives GitHub user ranking page](https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md) to view the country rankings and copy the ready-made badge snippet for your GitHub profile or README.
 
@@ -109,44 +109,18 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 	<tr>
 		<td>1</td>
 		<td>
-			<a href="https://github.com/hadithmv">
-				<img src="https://avatars.githubusercontent.com/u/30223914?s=72&u=873eda8e1703849d7b9b0003ad536bbe8ec72b91&v=4" width="24" alt="Avatar of hadithmv"> hadithmv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hadithmv">Copy rank badge</a><br/>
-			Mohamed Ashraaf Ibrahim
+			<a href="https://github.com/MohammedAliSharafuddin">
+				<img src="https://avatars.githubusercontent.com/u/50414472?s=72&u=c293a68c5f09d6d2826e43271206e0dee29ddc93&v=4" width="24" alt="Avatar of MohammedAliSharafuddin"> MohammedAliSharafuddin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#MohammedAliSharafuddin">Copy rank badge</a><br/>
+			Mohammed Ali Sharafuddin
 		</td>
-		<td>Hadithmv </td>
-		<td><a href="https://twitter.com/hadithmv">hadithmv</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/mktgeducator">mktgeducator</a></td>
 		<td>Malé, Maldives</td>
-		<td>1563</td>
+		<td>3044</td>
 	</tr>
 	<tr>
 		<td>2</td>
-		<td>
-			<a href="https://github.com/72sevenzy2">
-				<img src="https://avatars.githubusercontent.com/u/226295089?s=72&u=a9f21fffb051ff53e58b3184f6585bf522c1a605&v=4" width="24" alt="Avatar of 72sevenzy2"> 72sevenzy2
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#72sevenzy2">Copy rank badge</a><br/>
-			72
-		</td>
-		<td>Campaignityai </td>
-		<td><a href="https://twitter.com/72sevenzy2">72sevenzy2</a></td>
-		<td>malé, maldives </td>
-		<td>1353</td>
-	</tr>
-	<tr>
-		<td>3</td>
-		<td>
-			<a href="https://github.com/nedanwr">
-				<img src="https://avatars.githubusercontent.com/u/46922100?s=72&u=8535437306ffcc5423b4250266bfae82a9c6ffdb&v=4" width="24" alt="Avatar of nedanwr"> nedanwr
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nedanwr">Copy rank badge</a><br/>
-			Naveed Ali Anwar
-		</td>
-		<td>Self-employed </td>
-		<td><a href="https://twitter.com/nedanwr">nedanwr</a></td>
-		<td>Male', Maldives</td>
-		<td>1331</td>
-	</tr>
-	<tr>
-		<td>4</td>
 		<td>
 			<a href="https://github.com/mnazaal">
 				<img src="https://avatars.githubusercontent.com/u/18580527?s=72&u=b9e1eb6b5c835c72d982a69197a6cc9fbde3822f&v=4" width="24" alt="Avatar of mnazaal"> mnazaal
@@ -156,7 +130,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Aalto University </td>
 		<td><a href="https://twitter.com/mnazaaI">mnazaaI</a></td>
 		<td>Maldives</td>
-		<td>1323</td>
+		<td>1764</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>
+			<a href="https://github.com/72sevenzy2">
+				<img src="https://avatars.githubusercontent.com/u/226295089?s=72&u=a9f21fffb051ff53e58b3184f6585bf522c1a605&v=4" width="24" alt="Avatar of 72sevenzy2"> 72sevenzy2
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#72sevenzy2">Copy rank badge</a><br/>
+			72
+		</td>
+		<td>Campaignityai </td>
+		<td><a href="https://twitter.com/72sevenzy2">72sevenzy2</a></td>
+		<td>malé, maldives </td>
+		<td>1590</td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td>
+			<a href="https://github.com/hadithmv">
+				<img src="https://avatars.githubusercontent.com/u/30223914?s=72&u=873eda8e1703849d7b9b0003ad536bbe8ec72b91&v=4" width="24" alt="Avatar of hadithmv"> hadithmv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hadithmv">Copy rank badge</a><br/>
+			Mohamed Ashraaf Ibrahim
+		</td>
+		<td>Hadithmv </td>
+		<td><a href="https://twitter.com/hadithmv">hadithmv</a></td>
+		<td>Malé, Maldives</td>
+		<td>1580</td>
 	</tr>
 	<tr>
 		<td>5</td>
@@ -169,10 +169,36 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/hilaarl">hilaarl</a></td>
 		<td>Male', Maldives</td>
-		<td>1309</td>
+		<td>1546</td>
 	</tr>
 	<tr>
 		<td>6</td>
+		<td>
+			<a href="https://github.com/nedanwr">
+				<img src="https://avatars.githubusercontent.com/u/46922100?s=72&u=8535437306ffcc5423b4250266bfae82a9c6ffdb&v=4" width="24" alt="Avatar of nedanwr"> nedanwr
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nedanwr">Copy rank badge</a><br/>
+			Naveed Ali Anwar
+		</td>
+		<td>Self-employed </td>
+		<td><a href="https://twitter.com/nedanwr">nedanwr</a></td>
+		<td>Male', Maldives</td>
+		<td>1153</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>
+			<a href="https://github.com/Usagi5677">
+				<img src="https://avatars.githubusercontent.com/u/65016084?s=72&u=19f3376b8bab8347c6e6f2e1e1ca538efcba413b&v=4" width="24" alt="Avatar of Usagi5677"> Usagi5677
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Usagi5677">Copy rank badge</a><br/>
+			Naish
+		</td>
+		<td>@mtcc-plc </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>1091</td>
+	</tr>
+	<tr>
+		<td>8</td>
 		<td>
 			<a href="https://github.com/collar9pea">
 				<img src="https://avatars.githubusercontent.com/u/257063912?s=72&u=679099fa19d0dee8ed98a27765e233dd186b016c&v=4" width="24" alt="Avatar of collar9pea"> collar9pea
@@ -185,43 +211,17 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1071</td>
 	</tr>
 	<tr>
-		<td>7</td>
-		<td>
-			<a href="https://github.com/MohammedAliSharafuddin">
-				<img src="https://avatars.githubusercontent.com/u/50414472?s=72&u=c293a68c5f09d6d2826e43271206e0dee29ddc93&v=4" width="24" alt="Avatar of MohammedAliSharafuddin"> MohammedAliSharafuddin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#MohammedAliSharafuddin">Copy rank badge</a><br/>
-			Mohammed Ali Sharafuddin
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mktgeducator">mktgeducator</a></td>
-		<td>Malé, Maldives</td>
-		<td>985</td>
-	</tr>
-	<tr>
-		<td>8</td>
-		<td>
-			<a href="https://github.com/Usagi5677">
-				<img src="https://avatars.githubusercontent.com/u/65016084?s=72&u=19f3376b8bab8347c6e6f2e1e1ca538efcba413b&v=4" width="24" alt="Avatar of Usagi5677"> Usagi5677
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Usagi5677">Copy rank badge</a><br/>
-			Naish
-		</td>
-		<td>@mtcc-plc </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>957</td>
-	</tr>
-	<tr>
 		<td>9</td>
 		<td>
-			<a href="https://github.com/ayarse">
-				<img src="https://avatars.githubusercontent.com/u/1739113?s=72&u=731d2553af09ddc93df9f2a508e53b344319cb1b&v=4" width="24" alt="Avatar of ayarse"> ayarse
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ayarse">Copy rank badge</a><br/>
-			ayaz
+			<a href="https://github.com/crockalet">
+				<img src="https://avatars.githubusercontent.com/u/60240500?s=72&v=4" width="24" alt="Avatar of crockalet"> crockalet
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#crockalet">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/crockalet">crockalet</a></td>
 		<td>Maldives</td>
-		<td>724</td>
+		<td>972</td>
 	</tr>
 	<tr>
 		<td>10</td>
@@ -234,23 +234,36 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/TheRealFaruhaan">TheRealFaruhaan</a></td>
 		<td>Maldives</td>
-		<td>717</td>
+		<td>964</td>
 	</tr>
 	<tr>
 		<td>11</td>
 		<td>
-			<a href="https://github.com/crockalet">
-				<img src="https://avatars.githubusercontent.com/u/60240500?s=72&v=4" width="24" alt="Avatar of crockalet"> crockalet
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#crockalet">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/n4ff4h">
+				<img src="https://avatars.githubusercontent.com/u/52469245?s=72&u=635fc11e476454eecd1643747d9128edc842bd3e&v=4" width="24" alt="Avatar of n4ff4h"> n4ff4h
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#n4ff4h">Copy rank badge</a><br/>
+			Naffah Abdulla Rasheed
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/crockalet">crockalet</a></td>
-		<td>Maldives</td>
-		<td>706</td>
+		<td>@javaabu </td>
+		<td><a href="https://twitter.com/n4ff4h">n4ff4h</a></td>
+		<td>Malé, Maldives</td>
+		<td>850</td>
 	</tr>
 	<tr>
 		<td>12</td>
+		<td>
+			<a href="https://github.com/ayarse">
+				<img src="https://avatars.githubusercontent.com/u/1739113?s=72&u=731d2553af09ddc93df9f2a508e53b344319cb1b&v=4" width="24" alt="Avatar of ayarse"> ayarse
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ayarse">Copy rank badge</a><br/>
+			ayaz
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>725</td>
+	</tr>
+	<tr>
+		<td>13</td>
 		<td>
 			<a href="https://github.com/fallenbagel">
 				<img src="https://avatars.githubusercontent.com/u/98979876?s=72&u=29cf168787c77597b6321ee302e726f36a7239d6&v=4" width="24" alt="Avatar of fallenbagel"> fallenbagel
@@ -260,23 +273,23 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>644</td>
-	</tr>
-	<tr>
-		<td>13</td>
-		<td>
-			<a href="https://github.com/N4ZEN">
-				<img src="https://avatars.githubusercontent.com/u/60808951?s=72&u=f369bc5b22a366606754ff52026c4eef52c9fcf3&v=4" width="24" alt="Avatar of N4ZEN"> N4ZEN
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#N4ZEN">Copy rank badge</a><br/>
-			Naza
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>498</td>
+		<td>691</td>
 	</tr>
 	<tr>
 		<td>14</td>
+		<td>
+			<a href="https://github.com/i701">
+				<img src="https://avatars.githubusercontent.com/u/72292943?s=72&u=6b33a5424d33a40da8f6646a2f850b6d674b3746&v=4" width="24" alt="Avatar of i701"> i701
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#i701">Copy rank badge</a><br/>
+			Abdulla Aidhaan
+		</td>
+		<td>Allied Insurance Company Of<br/>The<br/>Maldives<br/></td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>627</td>
+	</tr>
+	<tr>
+		<td>15</td>
 		<td>
 			<a href="https://github.com/xSil3nt">
 				<img src="https://avatars.githubusercontent.com/u/33453819?s=72&u=9dddb68e711b8bc6f678918eea37e85d3dbeca7a&v=4" width="24" alt="Avatar of xSil3nt"> xSil3nt
@@ -286,23 +299,36 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Male', Maldives</td>
-		<td>428</td>
-	</tr>
-	<tr>
-		<td>15</td>
-		<td>
-			<a href="https://github.com/AhmedSharyph">
-				<img src="https://avatars.githubusercontent.com/u/39231530?s=72&u=d93a582916dc5da7dc33bdaab92982007cd6b2bc&v=4" width="24" alt="Avatar of AhmedSharyph"> AhmedSharyph
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AhmedSharyph">Copy rank badge</a><br/>
-			Ahmed Sharyph
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Funadhoo, Shaviyani Atoll, Maldives</td>
-		<td>417</td>
+		<td>562</td>
 	</tr>
 	<tr>
 		<td>16</td>
+		<td>
+			<a href="https://github.com/fazofazaal">
+				<img src="https://avatars.githubusercontent.com/u/24852995?s=72&u=326d66fef14d06abbd3bc777e74ce863a7c334ce&v=4" width="24" alt="Avatar of fazofazaal"> fazofazaal
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fazofazaal">Copy rank badge</a><br/>
+			Hussain Fazaal
+		</td>
+		<td>@tradenetcorp  </td>
+		<td><a href="https://twitter.com/fazofazaal">fazofazaal</a></td>
+		<td>Malé, Maldives</td>
+		<td>519</td>
+	</tr>
+	<tr>
+		<td>17</td>
+		<td>
+			<a href="https://github.com/N4ZEN">
+				<img src="https://avatars.githubusercontent.com/u/60808951?s=72&u=f369bc5b22a366606754ff52026c4eef52c9fcf3&v=4" width="24" alt="Avatar of N4ZEN"> N4ZEN
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#N4ZEN">Copy rank badge</a><br/>
+			Naza
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>497</td>
+	</tr>
+	<tr>
+		<td>18</td>
 		<td>
 			<a href="https://github.com/Ghoul4500">
 				<img src="https://avatars.githubusercontent.com/u/93819845?s=72&u=7bc103de70cf12fc203b067f3bdf8c8850cb5e61&v=4" width="24" alt="Avatar of Ghoul4500"> Ghoul4500
@@ -312,10 +338,10 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Oxiqa </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>413</td>
+		<td>464</td>
 	</tr>
 	<tr>
-		<td>17</td>
+		<td>19</td>
 		<td>
 			<a href="https://github.com/M-IYAAADH">
 				<img src="https://avatars.githubusercontent.com/u/169442737?s=72&u=b743d781b797eded60de86aec61f623d4f80cf4f&v=4" width="24" alt="Avatar of M-IYAAADH"> M-IYAAADH
@@ -325,23 +351,49 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Male' , Maldives</td>
-		<td>366</td>
+		<td>444</td>
 	</tr>
 	<tr>
-		<td>18</td>
+		<td>20</td>
 		<td>
-			<a href="https://github.com/aish8la">
-				<img src="https://avatars.githubusercontent.com/u/64914670?s=72&u=04dca356ba00464ee4134144a2be1b33dcc16404&v=4" width="24" alt="Avatar of aish8la"> aish8la
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#aish8la">Copy rank badge</a><br/>
-			Aish Waheed
+			<a href="https://github.com/AhmedSharyph">
+				<img src="https://avatars.githubusercontent.com/u/39231530?s=72&u=d93a582916dc5da7dc33bdaab92982007cd6b2bc&v=4" width="24" alt="Avatar of AhmedSharyph"> AhmedSharyph
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AhmedSharyph">Copy rank badge</a><br/>
+			Ahmed Sharyph
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Funadhoo, Shaviyani Atoll, Maldives</td>
+		<td>409</td>
+	</tr>
+	<tr>
+		<td>21</td>
+		<td>
+			<a href="https://github.com/ismathz">
+				<img src="https://avatars.githubusercontent.com/u/34836778?s=72&u=a754303af4abf7f82fe48b1c19d6cc1b1a897ea0&v=4" width="24" alt="Avatar of ismathz"> ismathz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ismathz">Copy rank badge</a><br/>
+			Ismath
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>317</td>
+		<td>357</td>
 	</tr>
 	<tr>
-		<td>19</td>
+		<td>22</td>
+		<td>
+			<a href="https://github.com/athphane">
+				<img src="https://avatars.githubusercontent.com/u/13810742?s=72&u=df542fa8d0ff6560b38e65a33dcabce58ad16a7f&v=4" width="24" alt="Avatar of athphane"> athphane
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#athphane">Copy rank badge</a><br/>
+			Athfan Khaleel
+		</td>
+		<td>@javaabu </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>324</td>
+	</tr>
+	<tr>
+		<td>23</td>
 		<td>
 			<a href="https://github.com/hailam">
 				<img src="https://avatars.githubusercontent.com/u/1132869?s=72&u=a7e0226b004764664fd978a8e30e010a7980b85a&v=4" width="24" alt="Avatar of hailam"> hailam
@@ -351,10 +403,36 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Male`, Maldives</td>
-		<td>309</td>
+		<td>324</td>
 	</tr>
 	<tr>
-		<td>20</td>
+		<td>24</td>
+		<td>
+			<a href="https://github.com/siyamex">
+				<img src="https://avatars.githubusercontent.com/u/6422042?s=72&u=58359350019c6e2a1c5187b5ae2757f01c0e211f&v=4" width="24" alt="Avatar of siyamex"> siyamex
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#siyamex">Copy rank badge</a><br/>
+			Mohamed Shiyam
+		</td>
+		<td>Siyamex </td>
+		<td><a href="https://twitter.com/siyamex">siyamex</a></td>
+		<td>Maldives</td>
+		<td>292</td>
+	</tr>
+	<tr>
+		<td>25</td>
+		<td>
+			<a href="https://github.com/reseachrandomv">
+				<img src="https://avatars.githubusercontent.com/u/336549507?s=72&u=3da79b0e5f95f4aa5c845ac6b06b2fd3792c20a0&v=4" width="24" alt="Avatar of reseachrandomv"> reseachrandomv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#reseachrandomv">Copy rank badge</a><br/>
+			Fathimath Malaak Jaufar
+		</td>
+		<td>Maldives Police Service </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>291</td>
+	</tr>
+	<tr>
+		<td>26</td>
 		<td>
 			<a href="https://github.com/aliaafee">
 				<img src="https://avatars.githubusercontent.com/u/25876409?s=72&v=4" width="24" alt="Avatar of aliaafee"> aliaafee
@@ -364,49 +442,49 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>303</td>
+		<td>262</td>
 	</tr>
 	<tr>
-		<td>21</td>
+		<td>27</td>
 		<td>
-			<a href="https://github.com/athphane">
-				<img src="https://avatars.githubusercontent.com/u/13810742?s=72&u=df542fa8d0ff6560b38e65a33dcabce58ad16a7f&v=4" width="24" alt="Avatar of athphane"> athphane
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#athphane">Copy rank badge</a><br/>
-			Athfan Khaleel
-		</td>
-		<td>@javaabu / @baivaru </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>279</td>
-	</tr>
-	<tr>
-		<td>22</td>
-		<td>
-			<a href="https://github.com/WovenCoast">
-				<img src="https://avatars.githubusercontent.com/u/44475239?s=72&u=0e19898477ffd8668122d764ed71926410c2fcc6&v=4" width="24" alt="Avatar of WovenCoast"> WovenCoast
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#WovenCoast">Copy rank badge</a><br/>
-			FlameXode
-		</td>
-		<td>Allied </td>
-		<td><a href="https://twitter.com/WovenCoast">WovenCoast</a></td>
-		<td>Maldives</td>
-		<td>233</td>
-	</tr>
-	<tr>
-		<td>23</td>
-		<td>
-			<a href="https://github.com/WhoIsFishie">
-				<img src="https://avatars.githubusercontent.com/u/83373559?s=72&u=25261b0f6b58be16623b56c6ab7fe0640079ec0c&v=4" width="24" alt="Avatar of WhoIsFishie"> WhoIsFishie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#WhoIsFishie">Copy rank badge</a><br/>
-			fISHIE
+			<a href="https://github.com/asadhshujau">
+				<img src="https://avatars.githubusercontent.com/u/16648185?s=72&u=c62da6f233b2bfa01b33eafbb221f02cb6470d04&v=4" width="24" alt="Avatar of asadhshujau"> asadhshujau
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#asadhshujau">Copy rank badge</a><br/>
+			Asadh Shujau
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/WhoIsFishie">WhoIsFishie</a></td>
+		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>228</td>
+		<td>237</td>
 	</tr>
 	<tr>
-		<td>24</td>
+		<td>28</td>
+		<td>
+			<a href="https://github.com/ameer1234567890">
+				<img src="https://avatars.githubusercontent.com/u/160157?s=72&u=6ef246b7e2085c3806b1b4e8a9ab0fe65d3a3591&v=4" width="24" alt="Avatar of ameer1234567890"> ameer1234567890
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ameer1234567890">Copy rank badge</a><br/>
+			Ameer Dawood
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Thulhaadhoo, Maldives</td>
+		<td>236</td>
+	</tr>
+	<tr>
+		<td>29</td>
+		<td>
+			<a href="https://github.com/zxeenu">
+				<img src="https://avatars.githubusercontent.com/u/51918847?s=72&u=d6d132ec14e4a612b715383d2a5dc7efce9e1840&v=4" width="24" alt="Avatar of zxeenu"> zxeenu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#zxeenu">Copy rank badge</a><br/>
+			Ziaan
+		</td>
+		<td>Sdfc </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>227</td>
+	</tr>
+	<tr>
+		<td>30</td>
 		<td>
 			<a href="https://github.com/yamin21">
 				<img src="https://avatars.githubusercontent.com/u/9391815?s=72&v=4" width="24" alt="Avatar of yamin21"> yamin21
@@ -419,33 +497,46 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>224</td>
 	</tr>
 	<tr>
-		<td>25</td>
+		<td>31</td>
 		<td>
-			<a href="https://github.com/dash8x">
-				<img src="https://avatars.githubusercontent.com/u/6671720?s=72&v=4" width="24" alt="Avatar of dash8x"> dash8x
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dash8x">Copy rank badge</a><br/>
-			Arushad Ahmed
+			<a href="https://github.com/WhoIsFishie">
+				<img src="https://avatars.githubusercontent.com/u/83373559?s=72&u=25261b0f6b58be16623b56c6ab7fe0640079ec0c&v=4" width="24" alt="Avatar of WhoIsFishie"> WhoIsFishie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#WhoIsFishie">Copy rank badge</a><br/>
+			fISHIE
 		</td>
-		<td>Javaabu </td>
-		<td><a href="https://twitter.com/dash8x">dash8x</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/WhoIsFishie">WhoIsFishie</a></td>
 		<td>Maldives</td>
-		<td>223</td>
+		<td>222</td>
 	</tr>
 	<tr>
-		<td>26</td>
+		<td>32</td>
 		<td>
-			<a href="https://github.com/zxeenu">
-				<img src="https://avatars.githubusercontent.com/u/51918847?s=72&u=d6d132ec14e4a612b715383d2a5dc7efce9e1840&v=4" width="24" alt="Avatar of zxeenu"> zxeenu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#zxeenu">Copy rank badge</a><br/>
-			Ziaan
+			<a href="https://github.com/WovenCoast">
+				<img src="https://avatars.githubusercontent.com/u/44475239?s=72&u=0e19898477ffd8668122d764ed71926410c2fcc6&v=4" width="24" alt="Avatar of WovenCoast"> WovenCoast
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#WovenCoast">Copy rank badge</a><br/>
+			FlameXode
 		</td>
-		<td>Sdfc </td>
+		<td>Allied </td>
+		<td><a href="https://twitter.com/WovenCoast">WovenCoast</a></td>
+		<td>Maldives</td>
+		<td>216</td>
+	</tr>
+	<tr>
+		<td>33</td>
+		<td>
+			<a href="https://github.com/dhihacker">
+				<img src="https://avatars.githubusercontent.com/u/59767833?s=72&v=4" width="24" alt="Avatar of dhihacker"> dhihacker
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhihacker">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>220</td>
+		<td>206</td>
 	</tr>
 	<tr>
-		<td>27</td>
+		<td>34</td>
 		<td>
 			<a href="https://github.com/Mutte69">
 				<img src="https://avatars.githubusercontent.com/u/173676028?s=72&u=7406d0c30a70eddb6f0e64114831295b8c740ad9&v=4" width="24" alt="Avatar of Mutte69"> Mutte69
@@ -455,23 +546,36 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>@samugacreative-pvt- </td>
 		<td>No Twitter Username</td>
 		<td>Male' Maldives</td>
-		<td>202</td>
+		<td>206</td>
 	</tr>
 	<tr>
-		<td>28</td>
+		<td>35</td>
 		<td>
-			<a href="https://github.com/ahmed-imraan-ai">
-				<img src="https://avatars.githubusercontent.com/u/47724658?s=72&u=42ac35e83d54b80bc9b9412431f584d3d842d862&v=4" width="24" alt="Avatar of ahmed-imraan-ai"> ahmed-imraan-ai
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ahmed-imraan-ai">Copy rank badge</a><br/>
-			Ahmed Imraan
+			<a href="https://github.com/dash8x">
+				<img src="https://avatars.githubusercontent.com/u/6671720?s=72&v=4" width="24" alt="Avatar of dash8x"> dash8x
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dash8x">Copy rank badge</a><br/>
+			Arushad Ahmed
 		</td>
-		<td>Adk Hospital </td>
-		<td>No Twitter Username</td>
-		<td>Malé, Maldives</td>
-		<td>193</td>
+		<td>Javaabu </td>
+		<td><a href="https://twitter.com/dash8x">dash8x</a></td>
+		<td>Maldives</td>
+		<td>203</td>
 	</tr>
 	<tr>
-		<td>29</td>
+		<td>36</td>
+		<td>
+			<a href="https://github.com/adhuhaam">
+				<img src="https://avatars.githubusercontent.com/u/45145738?s=72&u=dbf684545ca4fb8527db242b0b8c5a414185ea48&v=4" width="24" alt="Avatar of adhuhaam"> adhuhaam
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#adhuhaam">Copy rank badge</a><br/>
+			Adhu Haam
+		</td>
+		<td>Powershell Pvt Ltd </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>197</td>
+	</tr>
+	<tr>
+		<td>37</td>
 		<td>
 			<a href="https://github.com/IMRAN-AHMED27386">
 				<img src="https://avatars.githubusercontent.com/u/202071967?s=72&u=2c3942b2692edf3df9285b1f49d88fff264f8425&v=4" width="24" alt="Avatar of IMRAN-AHMED27386"> IMRAN-AHMED27386
@@ -484,98 +588,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>192</td>
 	</tr>
 	<tr>
-		<td>30</td>
-		<td>
-			<a href="https://github.com/adhuhaam">
-				<img src="https://avatars.githubusercontent.com/u/45145738?s=72&u=dbf684545ca4fb8527db242b0b8c5a414185ea48&v=4" width="24" alt="Avatar of adhuhaam"> adhuhaam
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#adhuhaam">Copy rank badge</a><br/>
-			Adhu Haam
-		</td>
-		<td>Powershell Pvt Ltd </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>191</td>
-	</tr>
-	<tr>
-		<td>31</td>
-		<td>
-			<a href="https://github.com/ameer1234567890">
-				<img src="https://avatars.githubusercontent.com/u/160157?s=72&u=6ef246b7e2085c3806b1b4e8a9ab0fe65d3a3591&v=4" width="24" alt="Avatar of ameer1234567890"> ameer1234567890
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ameer1234567890">Copy rank badge</a><br/>
-			Ameer Dawood
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Thulhaadhoo, Maldives</td>
-		<td>172</td>
-	</tr>
-	<tr>
-		<td>32</td>
-		<td>
-			<a href="https://github.com/maaldheefee">
-				<img src="https://avatars.githubusercontent.com/u/16198035?s=72&u=a0ae9fedd956a9a0c56d907be5e0903add1e6ca2&v=4" width="24" alt="Avatar of maaldheefee"> maaldheefee
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#maaldheefee">Copy rank badge</a><br/>
-			Hassaan Abdul Razzaq
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/hassaan_ar">hassaan_ar</a></td>
-		<td>Veymandoo, Maldives</td>
-		<td>171</td>
-	</tr>
-	<tr>
-		<td>33</td>
-		<td>
-			<a href="https://github.com/xXehub">
-				<img src="https://avatars.githubusercontent.com/u/102500941?s=72&u=ce1bf15c6a04801bdbf006b8127e06d32342e578&v=4" width="24" alt="Avatar of xXehub"> xXehub
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xXehub">Copy rank badge</a><br/>
-			moonalisa1337
-		</td>
-		<td>Djawara Llc </td>
-		<td><a href="https://twitter.com/siiihub">siiihub</a></td>
-		<td>Maldives</td>
-		<td>166</td>
-	</tr>
-	<tr>
-		<td>34</td>
-		<td>
-			<a href="https://github.com/dhihacker">
-				<img src="https://avatars.githubusercontent.com/u/59767833?s=72&v=4" width="24" alt="Avatar of dhihacker"> dhihacker
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhihacker">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>164</td>
-	</tr>
-	<tr>
-		<td>35</td>
-		<td>
-			<a href="https://github.com/adhhamofficial">
-				<img src="https://avatars.githubusercontent.com/u/32795085?s=72&u=6d0c7a364b9be84a79b6d0d4366d72dcb6388fd8&v=4" width="24" alt="Avatar of adhhamofficial"> adhhamofficial
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#adhhamofficial">Copy rank badge</a><br/>
-			adhham
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/adhhamofficial">adhhamofficial</a></td>
-		<td>Maldives</td>
-		<td>162</td>
-	</tr>
-	<tr>
-		<td>36</td>
-		<td>
-			<a href="https://github.com/vixxerrz">
-				<img src="https://avatars.githubusercontent.com/u/121877692?s=72&u=2e965d308fa63ec9814f75c4999dbf243ce11f0e&v=4" width="24" alt="Avatar of vixxerrz"> vixxerrz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#vixxerrz">Copy rank badge</a><br/>
-			vixxerrz
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Dh. Kudahuvadhoo / Maldives</td>
-		<td>161</td>
-	</tr>
-	<tr>
-		<td>37</td>
+		<td>38</td>
 		<td>
 			<a href="https://github.com/itsyvintsyspider">
 				<img src="https://avatars.githubusercontent.com/u/140888807?s=72&u=af3c6314c5542ad9f49d1587efc500431afdb244&v=4" width="24" alt="Avatar of itsyvintsyspider"> itsyvintsyspider
@@ -585,23 +598,23 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Student @ Villa College<br/></td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>157</td>
-	</tr>
-	<tr>
-		<td>38</td>
-		<td>
-			<a href="https://github.com/naifmhd">
-				<img src="https://avatars.githubusercontent.com/u/13846414?s=72&u=618b843280061d00bb93ebaba463f9784a506b7d&v=4" width="24" alt="Avatar of naifmhd"> naifmhd
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#naifmhd">Copy rank badge</a><br/>
-			Naif Mohamed
-		</td>
-		<td>Pension </td>
-		<td><a href="https://twitter.com/noafmhd">noafmhd</a></td>
-		<td>Maldives</td>
-		<td>156</td>
+		<td>185</td>
 	</tr>
 	<tr>
 		<td>39</td>
+		<td>
+			<a href="https://github.com/maaldheefee">
+				<img src="https://avatars.githubusercontent.com/u/16198035?s=72&u=a0ae9fedd956a9a0c56d907be5e0903add1e6ca2&v=4" width="24" alt="Avatar of maaldheefee"> maaldheefee
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#maaldheefee">Copy rank badge</a><br/>
+			Hassaan Abdul Razzaq
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/hassaan_ar">hassaan_ar</a></td>
+		<td>Veymandoo, Maldives</td>
+		<td>173</td>
+	</tr>
+	<tr>
+		<td>40</td>
 		<td>
 			<a href="https://github.com/MoshRadix">
 				<img src="https://avatars.githubusercontent.com/u/145243?s=72&v=4" width="24" alt="Avatar of MoshRadix"> MoshRadix
@@ -611,49 +624,88 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/MoshRadix">MoshRadix</a></td>
 		<td>Maldives</td>
-		<td>154</td>
-	</tr>
-	<tr>
-		<td>40</td>
-		<td>
-			<a href="https://github.com/siyamex">
-				<img src="https://avatars.githubusercontent.com/u/6422042?s=72&u=58359350019c6e2a1c5187b5ae2757f01c0e211f&v=4" width="24" alt="Avatar of siyamex"> siyamex
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#siyamex">Copy rank badge</a><br/>
-			Mohamed Shiyam
-		</td>
-		<td>Siyamex </td>
-		<td><a href="https://twitter.com/siyamex">siyamex</a></td>
-		<td>Maldives</td>
-		<td>153</td>
+		<td>172</td>
 	</tr>
 	<tr>
 		<td>41</td>
 		<td>
-			<a href="https://github.com/majudhu">
-				<img src="https://avatars.githubusercontent.com/u/19705475?s=72&u=d26861c72d14168d3acf8f1fd028d96f8d3e05e4&v=4" width="24" alt="Avatar of majudhu"> majudhu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#majudhu">Copy rank badge</a><br/>
-			Majudhu
+			<a href="https://github.com/naifmhd">
+				<img src="https://avatars.githubusercontent.com/u/13846414?s=72&u=618b843280061d00bb93ebaba463f9784a506b7d&v=4" width="24" alt="Avatar of naifmhd"> naifmhd
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#naifmhd">Copy rank badge</a><br/>
+			Naif Mohamed
 		</td>
-		<td>@tradenetcorp @excorpmv @islego </td>
-		<td><a href="https://twitter.com/majudhu">majudhu</a></td>
+		<td>Pension </td>
+		<td><a href="https://twitter.com/noafmhd">noafmhd</a></td>
 		<td>Maldives</td>
-		<td>151</td>
+		<td>168</td>
 	</tr>
 	<tr>
 		<td>42</td>
 		<td>
-			<a href="https://github.com/dunkerbunker">
-				<img src="https://avatars.githubusercontent.com/u/76224462?s=72&u=7eea32396a077430088f52c1e7e3c07f313a2217&v=4" width="24" alt="Avatar of dunkerbunker"> dunkerbunker
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dunkerbunker">Copy rank badge</a><br/>
-			Yoosuf Sayyid
+			<a href="https://github.com/adhhamofficial">
+				<img src="https://avatars.githubusercontent.com/u/32795085?s=72&u=6d0c7a364b9be84a79b6d0d4366d72dcb6388fd8&v=4" width="24" alt="Avatar of adhhamofficial"> adhhamofficial
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#adhhamofficial">Copy rank badge</a><br/>
+			adhham
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/yoosuf_sayyid">yoosuf_sayyid</a></td>
+		<td><a href="https://twitter.com/adhhamofficial">adhhamofficial</a></td>
 		<td>Maldives</td>
-		<td>139</td>
+		<td>164</td>
 	</tr>
 	<tr>
 		<td>43</td>
+		<td>
+			<a href="https://github.com/xahiru">
+				<img src="https://avatars.githubusercontent.com/u/766198?s=72&v=4" width="24" alt="Avatar of xahiru"> xahiru
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xahiru">Copy rank badge</a><br/>
+			Ahmed Zahir
+		</td>
+		<td>Balloonshare </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>162</td>
+	</tr>
+	<tr>
+		<td>44</td>
+		<td>
+			<a href="https://github.com/ahmed-imraan-ai">
+				<img src="https://avatars.githubusercontent.com/u/47724658?s=72&u=42ac35e83d54b80bc9b9412431f584d3d842d862&v=4" width="24" alt="Avatar of ahmed-imraan-ai"> ahmed-imraan-ai
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ahmed-imraan-ai">Copy rank badge</a><br/>
+			Ahmed Imraan
+		</td>
+		<td>Adk Hospital </td>
+		<td>No Twitter Username</td>
+		<td>Malé, Maldives</td>
+		<td>162</td>
+	</tr>
+	<tr>
+		<td>45</td>
+		<td>
+			<a href="https://github.com/shybruh">
+				<img src="https://avatars.githubusercontent.com/u/82598703?s=72&u=f4751a4fc49e2d0dbb879b5eea6bdbba5abd7a3a&v=4" width="24" alt="Avatar of shybruh"> shybruh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shybruh">Copy rank badge</a><br/>
+			shyy
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>159</td>
+	</tr>
+	<tr>
+		<td>46</td>
+		<td>
+			<a href="https://github.com/ahusan">
+				<img src="https://avatars.githubusercontent.com/u/15189738?s=72&u=83b45b6e387c80524491b78176e2ea0b5af97012&v=4" width="24" alt="Avatar of ahusan"> ahusan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ahusan">Copy rank badge</a><br/>
+			Ahusan Mohamed
+		</td>
+		<td>Tide Trek Pvt Ltd<br/></td>
+		<td>No Twitter Username</td>
+		<td>maldives</td>
+		<td>155</td>
+	</tr>
+	<tr>
+		<td>47</td>
 		<td>
 			<a href="https://github.com/naufudge">
 				<img src="https://avatars.githubusercontent.com/u/130215373?s=72&u=2eb8039ab94781282f2d7f4ea24dfb65786a8f61&v=4" width="24" alt="Avatar of naufudge"> naufudge
@@ -663,36 +715,88 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Mtcc </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>138</td>
+		<td>148</td>
 	</tr>
 	<tr>
-		<td>44</td>
+		<td>48</td>
 		<td>
-			<a href="https://github.com/y0onus">
-				<img src="https://avatars.githubusercontent.com/u/101514210?s=72&u=7917c38dba7a8fc12a18779fe5e0540d93940be1&v=4" width="24" alt="Avatar of y0onus"> y0onus
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#y0onus">Copy rank badge</a><br/>
-			Yoonus Shazeel
+			<a href="https://github.com/dunkerbunker">
+				<img src="https://avatars.githubusercontent.com/u/76224462?s=72&u=7eea32396a077430088f52c1e7e3c07f313a2217&v=4" width="24" alt="Avatar of dunkerbunker"> dunkerbunker
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dunkerbunker">Copy rank badge</a><br/>
+			Yoosuf Sayyid
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/yoosuf_sayyid">yoosuf_sayyid</a></td>
+		<td>Maldives</td>
+		<td>142</td>
+	</tr>
+	<tr>
+		<td>49</td>
+		<td>
+			<a href="https://github.com/ibnnajjaar">
+				<img src="https://avatars.githubusercontent.com/u/7188633?s=72&u=1bd3d71f2161d42958fffb51df0c3d7b770f8a95&v=4" width="24" alt="Avatar of ibnnajjaar"> ibnnajjaar
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ibnnajjaar">Copy rank badge</a><br/>
+			Hussain Afeef
+		</td>
+		<td>@iummv  </td>
+		<td><a href="https://twitter.com/hucenafeef">hucenafeef</a></td>
+		<td>Male', Maldives</td>
+		<td>141</td>
+	</tr>
+	<tr>
+		<td>50</td>
+		<td>
+			<a href="https://github.com/xihuny">
+				<img src="https://avatars.githubusercontent.com/u/16811618?s=72&u=eca65f55197477b6d9cc6851f2ab78d9e15287ce&v=4" width="24" alt="Avatar of xihuny"> xihuny
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xihuny">Copy rank badge</a><br/>
+			Ali
+		</td>
+		<td>@devoup-mv </td>
+		<td><a href="https://twitter.com/xihny">xihny</a></td>
+		<td>Maldives</td>
+		<td>139</td>
+	</tr>
+	<tr>
+		<td>51</td>
+		<td>
+			<a href="https://github.com/hicka">
+				<img src="https://avatars.githubusercontent.com/u/19439535?s=72&u=36c96922f3b957df50df115b3b51ce70683ce882&v=4" width="24" alt="Avatar of hicka"> hicka
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hicka">Copy rank badge</a><br/>
+			F. Ahmed
+		</td>
+		<td>- </td>
+		<td><a href="https://twitter.com/_hicker">_hicker</a></td>
+		<td>Maldives</td>
+		<td>136</td>
+	</tr>
+	<tr>
+		<td>52</td>
+		<td>
+			<a href="https://github.com/vixxerrz">
+				<img src="https://avatars.githubusercontent.com/u/121877692?s=72&u=2e965d308fa63ec9814f75c4999dbf243ce11f0e&v=4" width="24" alt="Avatar of vixxerrz"> vixxerrz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#vixxerrz">Copy rank badge</a><br/>
+			vixxerrz
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Dh. Kudahuvadhoo / Maldives</td>
+		<td>134</td>
+	</tr>
+	<tr>
+		<td>53</td>
+		<td>
+			<a href="https://github.com/mismaah">
+				<img src="https://avatars.githubusercontent.com/u/48324626?s=72&v=4" width="24" alt="Avatar of mismaah"> mismaah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mismaah">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>137</td>
+		<td>130</td>
 	</tr>
 	<tr>
-		<td>45</td>
-		<td>
-			<a href="https://github.com/dielzt">
-				<img src="https://avatars.githubusercontent.com/u/97822978?s=72&v=4" width="24" alt="Avatar of dielzt"> dielzt
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dielzt">Copy rank badge</a><br/>
-			Derek Miller
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>West Stephanie, Maldives</td>
-		<td>135</td>
-	</tr>
-	<tr>
-		<td>46</td>
+		<td>54</td>
 		<td>
 			<a href="https://github.com/yaantow">
 				<img src="https://avatars.githubusercontent.com/u/19937602?s=72&u=3c6ba9040a7f5a8908fa0ba8a9c950899e0da626&v=4" width="24" alt="Avatar of yaantow"> yaantow
@@ -702,10 +806,49 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/yar_myn">yar_myn</a></td>
 		<td>Male, Maldives</td>
-		<td>129</td>
+		<td>128</td>
 	</tr>
 	<tr>
-		<td>47</td>
+		<td>55</td>
+		<td>
+			<a href="https://github.com/ajmals">
+				<img src="https://avatars.githubusercontent.com/u/25283647?s=72&u=8d8639413b2fd908073adf7c1bcb0248c6cf164a&v=4" width="24" alt="Avatar of ajmals"> ajmals
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ajmals">Copy rank badge</a><br/>
+			Ajmal Shaheed
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ajmals">ajmals</a></td>
+		<td>Maldives</td>
+		<td>127</td>
+	</tr>
+	<tr>
+		<td>56</td>
+		<td>
+			<a href="https://github.com/islandboymv">
+				<img src="https://avatars.githubusercontent.com/u/90321630?s=72&u=f398859c9ffe2bbf61fab1892111d7d072b89046&v=4" width="24" alt="Avatar of islandboymv"> islandboymv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#islandboymv">Copy rank badge</a><br/>
+			Mifzaal Abdul Baari
+		</td>
+		<td>The Scout Association Of<br/>Maldives<br/></td>
+		<td>No Twitter Username</td>
+		<td>Malé, Maldives</td>
+		<td>126</td>
+	</tr>
+	<tr>
+		<td>57</td>
+		<td>
+			<a href="https://github.com/aish8la">
+				<img src="https://avatars.githubusercontent.com/u/64914670?s=72&u=04dca356ba00464ee4134144a2be1b33dcc16404&v=4" width="24" alt="Avatar of aish8la"> aish8la
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#aish8la">Copy rank badge</a><br/>
+			Aish Waheed
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>125</td>
+	</tr>
+	<tr>
+		<td>58</td>
 		<td>
 			<a href="https://github.com/reaminate">
 				<img src="https://avatars.githubusercontent.com/u/161713964?s=72&u=4095c445ddade906ef18168494ade87f491eb357&v=4" width="24" alt="Avatar of reaminate"> reaminate
@@ -718,7 +861,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>118</td>
 	</tr>
 	<tr>
-		<td>48</td>
+		<td>59</td>
+		<td>
+			<a href="https://github.com/majudhu">
+				<img src="https://avatars.githubusercontent.com/u/19705475?s=72&u=d26861c72d14168d3acf8f1fd028d96f8d3e05e4&v=4" width="24" alt="Avatar of majudhu"> majudhu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#majudhu">Copy rank badge</a><br/>
+			Majudhu
+		</td>
+		<td>@tradenetcorp @excorpmv @islego </td>
+		<td><a href="https://twitter.com/majudhu">majudhu</a></td>
+		<td>Maldives</td>
+		<td>117</td>
+	</tr>
+	<tr>
+		<td>60</td>
+		<td>
+			<a href="https://github.com/IMan7736">
+				<img src="https://avatars.githubusercontent.com/u/177765927?s=72&v=4" width="24" alt="Avatar of IMan7736"> IMan7736
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#IMan7736">Copy rank badge</a><br/>
+			Aiman
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>117</td>
+	</tr>
+	<tr>
+		<td>61</td>
 		<td>
 			<a href="https://github.com/BlazeMV">
 				<img src="https://avatars.githubusercontent.com/u/24711991?s=72&u=56b996eb33f4076faa8d8fcdce7148da8a45bc05&v=4" width="24" alt="Avatar of BlazeMV"> BlazeMV
@@ -731,33 +900,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>114</td>
 	</tr>
 	<tr>
-		<td>49</td>
+		<td>62</td>
 		<td>
-			<a href="https://github.com/xahiru">
-				<img src="https://avatars.githubusercontent.com/u/766198?s=72&v=4" width="24" alt="Avatar of xahiru"> xahiru
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xahiru">Copy rank badge</a><br/>
-			Ahmed Zahir
+			<a href="https://github.com/khapilesh">
+				<img src="https://avatars.githubusercontent.com/u/275226076?s=72&u=e86fa6f9f46fb778f034a93573da4f84ea03bffb&v=4" width="24" alt="Avatar of khapilesh"> khapilesh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#khapilesh">Copy rank badge</a><br/>
+			Khapilesh Panneerselvam
 		</td>
-		<td>Balloonshare </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Addu city, Maldives</td>
 		<td>113</td>
 	</tr>
 	<tr>
-		<td>50</td>
+		<td>63</td>
 		<td>
-			<a href="https://github.com/KingArep">
-				<img src="https://avatars.githubusercontent.com/u/93706001?s=72&u=e6727c709426ec6702456037ee96d5a87d6d4bb8&v=4" width="24" alt="Avatar of KingArep"> KingArep
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#KingArep">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/xXehub">
+				<img src="https://avatars.githubusercontent.com/u/102500941?s=72&u=ce1bf15c6a04801bdbf006b8127e06d32342e578&v=4" width="24" alt="Avatar of xXehub"> xXehub
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xXehub">Copy rank badge</a><br/>
+			moonalisa1337
 		</td>
-		<td>Skyiezdream </td>
-		<td>No Twitter Username</td>
+		<td>Djawara Llc </td>
+		<td><a href="https://twitter.com/siiihub">siiihub</a></td>
 		<td>Maldives</td>
-		<td>110</td>
+		<td>111</td>
 	</tr>
 	<tr>
-		<td>51</td>
+		<td>64</td>
 		<td>
 			<a href="https://github.com/Hantu-Raya-afk">
 				<img src="https://avatars.githubusercontent.com/u/267598339?s=72&v=4" width="24" alt="Avatar of Hantu-Raya-afk"> Hantu-Raya-afk
@@ -770,20 +939,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>110</td>
 	</tr>
 	<tr>
-		<td>52</td>
+		<td>65</td>
 		<td>
-			<a href="https://github.com/kudadonbe">
-				<img src="https://avatars.githubusercontent.com/u/17071222?s=72&u=ebe7c533e60e9d5b589398681d0b0d6aa379774d&v=4" width="24" alt="Avatar of kudadonbe"> kudadonbe
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#kudadonbe">Copy rank badge</a><br/>
-			Hussain Shareef
+			<a href="https://github.com/Enxyphered">
+				<img src="https://avatars.githubusercontent.com/u/13829948?s=72&u=d323f088a806178db5d95f8afc851399859e4fba&v=4" width="24" alt="Avatar of Enxyphered"> Enxyphered
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Enxyphered">Copy rank badge</a><br/>
+			Ahmed Shaamil
 		</td>
-		<td>Kudadonbe </td>
-		<td><a href="https://twitter.com/kudadonbe">kudadonbe</a></td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>106</td>
+	</tr>
+	<tr>
+		<td>66</td>
+		<td>
+			<a href="https://github.com/y0onus">
+				<img src="https://avatars.githubusercontent.com/u/101514210?s=72&u=7917c38dba7a8fc12a18779fe5e0540d93940be1&v=4" width="24" alt="Avatar of y0onus"> y0onus
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#y0onus">Copy rank badge</a><br/>
+			Yoonus Shazeel
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>104</td>
 	</tr>
 	<tr>
-		<td>53</td>
+		<td>67</td>
 		<td>
 			<a href="https://github.com/KillCode2301">
 				<img src="https://avatars.githubusercontent.com/u/71560490?s=72&u=314d479dbd890b2799290bdb8fbdfea93ff910bc&v=4" width="24" alt="Avatar of KillCode2301"> KillCode2301
@@ -796,38 +978,25 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>104</td>
 	</tr>
 	<tr>
-		<td>54</td>
+		<td>68</td>
 		<td>
-			<a href="https://github.com/nvl-devmv">
-				<img src="https://avatars.githubusercontent.com/u/315931416?s=72&u=8f0cdc9352498b324f16ac088fe0d57f1f066233&v=4" width="24" alt="Avatar of nvl-devmv"> nvl-devmv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nvl-devmv">Copy rank badge</a><br/>
-			NVL MV
+			<a href="https://github.com/ZeroSiks">
+				<img src="https://avatars.githubusercontent.com/u/28683521?s=72&u=e3e63b56d3cb6609c165562c3b386ed28c1f3159&v=4" width="24" alt="Avatar of ZeroSiks"> ZeroSiks
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ZeroSiks">Copy rank badge</a><br/>
+			Raaish Rasheed
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Male' Maldives</td>
-		<td>104</td>
-	</tr>
-	<tr>
-		<td>55</td>
-		<td>
-			<a href="https://github.com/ibnnajjaar">
-				<img src="https://avatars.githubusercontent.com/u/7188633?s=72&u=1bd3d71f2161d42958fffb51df0c3d7b770f8a95&v=4" width="24" alt="Avatar of ibnnajjaar"> ibnnajjaar
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ibnnajjaar">Copy rank badge</a><br/>
-			Hussain Afeef
-		</td>
-		<td>@iummv  </td>
-		<td><a href="https://twitter.com/hucenafeef">hucenafeef</a></td>
-		<td>Male', Maldives</td>
+		<td>Maldives</td>
 		<td>103</td>
 	</tr>
 	<tr>
-		<td>56</td>
+		<td>69</td>
 		<td>
-			<a href="https://github.com/IMan7736">
-				<img src="https://avatars.githubusercontent.com/u/177765927?s=72&v=4" width="24" alt="Avatar of IMan7736"> IMan7736
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#IMan7736">Copy rank badge</a><br/>
-			Aiman
+			<a href="https://github.com/ZzAyyn">
+				<img src="https://avatars.githubusercontent.com/u/144617506?s=72&u=6afedd93e2de8ea9b5dbf64a8b11516cf4256417&v=4" width="24" alt="Avatar of ZzAyyn"> ZzAyyn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ZzAyyn">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -835,7 +1004,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>100</td>
 	</tr>
 	<tr>
-		<td>57</td>
+		<td>70</td>
 		<td>
 			<a href="https://github.com/maldivian-geek">
 				<img src="https://avatars.githubusercontent.com/u/5788600?s=72&v=4" width="24" alt="Avatar of maldivian-geek"> maldivian-geek
@@ -848,33 +1017,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>99</td>
 	</tr>
 	<tr>
-		<td>58</td>
-		<td>
-			<a href="https://github.com/ajmals">
-				<img src="https://avatars.githubusercontent.com/u/25283647?s=72&u=8d8639413b2fd908073adf7c1bcb0248c6cf164a&v=4" width="24" alt="Avatar of ajmals"> ajmals
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ajmals">Copy rank badge</a><br/>
-			Ajmal Shaheed
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ajmals">ajmals</a></td>
-		<td>Maldives</td>
-		<td>99</td>
-	</tr>
-	<tr>
-		<td>59</td>
-		<td>
-			<a href="https://github.com/musaid">
-				<img src="https://avatars.githubusercontent.com/u/637461?s=72&v=4" width="24" alt="Avatar of musaid"> musaid
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#musaid">Copy rank badge</a><br/>
-			musaid
-		</td>
-		<td>@lottiefiles  </td>
-		<td><a href="https://twitter.com/musaid">musaid</a></td>
-		<td>Maldives</td>
-		<td>95</td>
-	</tr>
-	<tr>
-		<td>60</td>
+		<td>71</td>
 		<td>
 			<a href="https://github.com/YungBludz13">
 				<img src="https://avatars.githubusercontent.com/u/250287518?s=72&v=4" width="24" alt="Avatar of YungBludz13"> YungBludz13
@@ -884,49 +1027,88 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Gldnswg Inc. Rus </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>95</td>
+		<td>99</td>
 	</tr>
 	<tr>
-		<td>61</td>
+		<td>72</td>
 		<td>
-			<a href="https://github.com/islandboymv">
-				<img src="https://avatars.githubusercontent.com/u/90321630?s=72&u=f398859c9ffe2bbf61fab1892111d7d072b89046&v=4" width="24" alt="Avatar of islandboymv"> islandboymv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#islandboymv">Copy rank badge</a><br/>
-			Mifzaal Abdul Baari
+			<a href="https://github.com/Raais">
+				<img src="https://avatars.githubusercontent.com/u/64605172?s=72&u=4631cf8d26f257275ee17a718afc04cc18e66774&v=4" width="24" alt="Avatar of Raais"> Raais
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Raais">Copy rank badge</a><br/>
+			No Name
 		</td>
-		<td>The Scout Association Of<br/>Maldives<br/></td>
+		<td>@mtcc-plc </td>
 		<td>No Twitter Username</td>
 		<td>Malé, Maldives</td>
-		<td>93</td>
+		<td>97</td>
 	</tr>
 	<tr>
-		<td>62</td>
+		<td>73</td>
 		<td>
-			<a href="https://github.com/mismaah">
-				<img src="https://avatars.githubusercontent.com/u/48324626?s=72&v=4" width="24" alt="Avatar of mismaah"> mismaah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mismaah">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/Ubaidhullah">
+				<img src="https://avatars.githubusercontent.com/u/50635773?s=72&u=b4fbfd99947229e5a0e3d76953578156458d5f34&v=4" width="24" alt="Avatar of Ubaidhullah"> Ubaidhullah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Ubaidhullah">Copy rank badge</a><br/>
+			Ubaidhullah
 		</td>
 		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Male', Maldives</td>
+		<td>96</td>
+	</tr>
+	<tr>
+		<td>74</td>
+		<td>
+			<a href="https://github.com/Herculeannnn">
+				<img src="https://avatars.githubusercontent.com/u/349764850?s=72&u=d59c858ad2505bb58dc56913e6bb488e7df82bca&v=4" width="24" alt="Avatar of Herculeannnn"> Herculeannnn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Herculeannnn">Copy rank badge</a><br/>
+			Herculeannnn
+		</td>
+		<td>Maldives Pvp Community </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>91</td>
+		<td>96</td>
 	</tr>
 	<tr>
-		<td>63</td>
+		<td>75</td>
 		<td>
-			<a href="https://github.com/ZzAyyn">
-				<img src="https://avatars.githubusercontent.com/u/144617506?s=72&u=6afedd93e2de8ea9b5dbf64a8b11516cf4256417&v=4" width="24" alt="Avatar of ZzAyyn"> ZzAyyn
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ZzAyyn">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/fauzaanu">
+				<img src="https://avatars.githubusercontent.com/u/86226565?s=72&u=2d057fb1d41a11346bb5c0578f291e5660d03f62&v=4" width="24" alt="Avatar of fauzaanu"> fauzaanu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fauzaanu">Copy rank badge</a><br/>
+			Fauzaan Gasim
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/fauzaanu">fauzaanu</a></td>
+		<td>Maldives</td>
+		<td>94</td>
+	</tr>
+	<tr>
+		<td>76</td>
+		<td>
+			<a href="https://github.com/kudadonbe">
+				<img src="https://avatars.githubusercontent.com/u/17071222?s=72&u=ebe7c533e60e9d5b589398681d0b0d6aa379774d&v=4" width="24" alt="Avatar of kudadonbe"> kudadonbe
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#kudadonbe">Copy rank badge</a><br/>
+			Hussain Shareef
+		</td>
+		<td>Kudadonbe </td>
+		<td><a href="https://twitter.com/kudadonbe">kudadonbe</a></td>
+		<td>Maldives</td>
+		<td>94</td>
+	</tr>
+	<tr>
+		<td>77</td>
+		<td>
+			<a href="https://github.com/musaid">
+				<img src="https://avatars.githubusercontent.com/u/637461?s=72&v=4" width="24" alt="Avatar of musaid"> musaid
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#musaid">Copy rank badge</a><br/>
+			musaid
+		</td>
+		<td>@lottiefiles  </td>
+		<td><a href="https://twitter.com/musaid">musaid</a></td>
 		<td>Maldives</td>
 		<td>90</td>
 	</tr>
 	<tr>
-		<td>64</td>
+		<td>78</td>
 		<td>
 			<a href="https://github.com/mazin6341">
 				<img src="https://avatars.githubusercontent.com/u/37661892?s=72&u=f81e213d465fd04d1fe569151cbe3d59ea0c4b4d&v=4" width="24" alt="Avatar of mazin6341"> mazin6341
@@ -939,7 +1121,46 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>90</td>
 	</tr>
 	<tr>
-		<td>65</td>
+		<td>79</td>
+		<td>
+			<a href="https://github.com/Mizuan">
+				<img src="https://avatars.githubusercontent.com/u/12427828?s=72&u=ee4eebdd33571bc1d88f5543f7ef6ff7a6912519&v=4" width="24" alt="Avatar of Mizuan"> Mizuan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Mizuan">Copy rank badge</a><br/>
+			Mizuan Mohamed
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/mizuanmohamed">mizuanmohamed</a></td>
+		<td>Maldives</td>
+		<td>88</td>
+	</tr>
+	<tr>
+		<td>80</td>
+		<td>
+			<a href="https://github.com/KingArep">
+				<img src="https://avatars.githubusercontent.com/u/93706001?s=72&u=e6727c709426ec6702456037ee96d5a87d6d4bb8&v=4" width="24" alt="Avatar of KingArep"> KingArep
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#KingArep">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>Skyiezdream </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>86</td>
+	</tr>
+	<tr>
+		<td>81</td>
+		<td>
+			<a href="https://github.com/nvl-devmv">
+				<img src="https://avatars.githubusercontent.com/u/315931416?s=72&u=8f0cdc9352498b324f16ac088fe0d57f1f066233&v=4" width="24" alt="Avatar of nvl-devmv"> nvl-devmv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nvl-devmv">Copy rank badge</a><br/>
+			NVL MV
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Male' Maldives</td>
+		<td>86</td>
+	</tr>
+	<tr>
+		<td>82</td>
 		<td>
 			<a href="https://github.com/ashrafmajdee">
 				<img src="https://avatars.githubusercontent.com/u/3441250?s=72&u=c43bfb3a85ad57d9e0bba9169049b89e01d99f37&v=4" width="24" alt="Avatar of ashrafmajdee"> ashrafmajdee
@@ -949,23 +1170,10 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>85</td>
-	</tr>
-	<tr>
-		<td>66</td>
-		<td>
-			<a href="https://github.com/fauzaanu">
-				<img src="https://avatars.githubusercontent.com/u/86226565?s=72&u=2d057fb1d41a11346bb5c0578f291e5660d03f62&v=4" width="24" alt="Avatar of fauzaanu"> fauzaanu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fauzaanu">Copy rank badge</a><br/>
-			Fauzaan Gasim
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/fauzaanu">fauzaanu</a></td>
-		<td>Maldives</td>
 		<td>83</td>
 	</tr>
 	<tr>
-		<td>67</td>
+		<td>83</td>
 		<td>
 			<a href="https://github.com/yashalyashal">
 				<img src="https://avatars.githubusercontent.com/u/191326383?s=72&v=4" width="24" alt="Avatar of yashalyashal"> yashalyashal
@@ -978,20 +1186,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>83</td>
 	</tr>
 	<tr>
-		<td>68</td>
+		<td>84</td>
 		<td>
-			<a href="https://github.com/khapilesh">
-				<img src="https://avatars.githubusercontent.com/u/275226076?s=72&u=e86fa6f9f46fb778f034a93573da4f84ea03bffb&v=4" width="24" alt="Avatar of khapilesh"> khapilesh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#khapilesh">Copy rank badge</a><br/>
-			Khapilesh Panneerselvam
+			<a href="https://github.com/shahydlegacyofficial-creator">
+				<img src="https://avatars.githubusercontent.com/u/293713553?s=72&u=0fc65a91d3326f309a48de1d46ed1f4d91148a69&v=4" width="24" alt="Avatar of shahydlegacyofficial-creator"> shahydlegacyofficial-creator
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shahydlegacyofficial-creator">Copy rank badge</a><br/>
+			Shahyd Legacy
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Addu city, Maldives</td>
+		<td>Legacy Studios </td>
+		<td><a href="https://twitter.com/shahydlegacy">shahydlegacy</a></td>
+		<td>Maldives</td>
 		<td>82</td>
 	</tr>
 	<tr>
-		<td>69</td>
+		<td>85</td>
+		<td>
+			<a href="https://github.com/QuantScript007">
+				<img src="https://avatars.githubusercontent.com/u/76771816?s=72&v=4" width="24" alt="Avatar of QuantScript007"> QuantScript007
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#QuantScript007">Copy rank badge</a><br/>
+			QuantScript
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives </td>
+		<td>81</td>
+	</tr>
+	<tr>
+		<td>86</td>
 		<td>
 			<a href="https://github.com/shihaamabr">
 				<img src="https://avatars.githubusercontent.com/u/14050675?s=72&u=8f2d69abc2dbb60b1f70f1e4eaddea476f5eab2d&v=4" width="24" alt="Avatar of shihaamabr"> shihaamabr
@@ -1001,23 +1222,36 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Male', Maldives</td>
-		<td>79</td>
+		<td>80</td>
 	</tr>
 	<tr>
-		<td>70</td>
+		<td>87</td>
 		<td>
-			<a href="https://github.com/ahusan">
-				<img src="https://avatars.githubusercontent.com/u/15189738?s=72&u=83b45b6e387c80524491b78176e2ea0b5af97012&v=4" width="24" alt="Avatar of ahusan"> ahusan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ahusan">Copy rank badge</a><br/>
-			Ahusan Mohamed
+			<a href="https://github.com/reallynattu">
+				<img src="https://avatars.githubusercontent.com/u/2539454?s=72&u=90733e2078c83a63fba4b1a5ba163ab2e37458d8&v=4" width="24" alt="Avatar of reallynattu"> reallynattu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#reallynattu">Copy rank badge</a><br/>
+			Nattu Adnan
 		</td>
-		<td>Tide Trek Pvt Ltd<br/></td>
-		<td>No Twitter Username</td>
-		<td>maldives</td>
-		<td>76</td>
+		<td>@lottiefiles  </td>
+		<td><a href="https://twitter.com/reallynattu">reallynattu</a></td>
+		<td>Maldives</td>
+		<td>78</td>
 	</tr>
 	<tr>
-		<td>71</td>
+		<td>88</td>
+		<td>
+			<a href="https://github.com/mafuth">
+				<img src="https://avatars.githubusercontent.com/u/57235839?s=72&u=93fbeb73660705054438bfb612b74faee2c2cbe6&v=4" width="24" alt="Avatar of mafuth"> mafuth
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mafuth">Copy rank badge</a><br/>
+			Mohamed Mafaaz
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/m_a_f_u_t_h">m_a_f_u_t_h</a></td>
+		<td>Maldives</td>
+		<td>74</td>
+	</tr>
+	<tr>
+		<td>89</td>
 		<td>
 			<a href="https://github.com/ZaidAsad">
 				<img src="https://avatars.githubusercontent.com/u/63967862?s=72&u=86c471189c91c2af234a6ae4e28043326feb07bc&v=4" width="24" alt="Avatar of ZaidAsad"> ZaidAsad
@@ -1030,20 +1264,46 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>72</td>
 	</tr>
 	<tr>
-		<td>72</td>
+		<td>90</td>
 		<td>
-			<a href="https://github.com/i701">
-				<img src="https://avatars.githubusercontent.com/u/72292943?s=72&u=6b33a5424d33a40da8f6646a2f850b6d674b3746&v=4" width="24" alt="Avatar of i701"> i701
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#i701">Copy rank badge</a><br/>
-			Abdulla Aidhaan
+			<a href="https://github.com/agent306">
+				<img src="https://avatars.githubusercontent.com/u/6084292?s=72&u=3f1030ee41e1fabb40e3cdd0c70c3d41db8e7a25&v=4" width="24" alt="Avatar of agent306"> agent306
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#agent306">Copy rank badge</a><br/>
+			Ncodex
 		</td>
-		<td>Allied Insurance Company Of<br/>The<br/>Maldives<br/></td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>68</td>
+		<td>@pension  </td>
+		<td><a href="https://twitter.com/nash_athu">nash_athu</a></td>
+		<td>Male', Maldives</td>
+		<td>70</td>
 	</tr>
 	<tr>
-		<td>73</td>
+		<td>91</td>
+		<td>
+			<a href="https://github.com/yusuf">
+				<img src="https://avatars.githubusercontent.com/u/90121?s=72&u=2eafc521f84e43c91bf7dff555528d7f1fbb358e&v=4" width="24" alt="Avatar of yusuf"> yusuf
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#yusuf">Copy rank badge</a><br/>
+			Yusuf
+		</td>
+		<td>Maldicore Group Pvt Ltd<br/></td>
+		<td>No Twitter Username</td>
+		<td>male', maldives</td>
+		<td>69</td>
+	</tr>
+	<tr>
+		<td>92</td>
+		<td>
+			<a href="https://github.com/hucenrixan">
+				<img src="https://avatars.githubusercontent.com/u/87127523?s=72&u=d86c99a3ed1363e38bb361e6656b136e86010f77&v=4" width="24" alt="Avatar of hucenrixan"> hucenrixan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hucenrixan">Copy rank badge</a><br/>
+			Hussain Rizan ( EMP)
+		</td>
+		<td>Invow Maldives  </td>
+		<td>No Twitter Username</td>
+		<td>Male, Maldives</td>
+		<td>67</td>
+	</tr>
+	<tr>
+		<td>93</td>
 		<td>
 			<a href="https://github.com/naaiz-zahir">
 				<img src="https://avatars.githubusercontent.com/u/79723674?s=72&v=4" width="24" alt="Avatar of naaiz-zahir"> naaiz-zahir
@@ -1056,7 +1316,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>67</td>
 	</tr>
 	<tr>
-		<td>74</td>
+		<td>94</td>
+		<td>
+			<a href="https://github.com/wadday">
+				<img src="https://avatars.githubusercontent.com/u/194339?s=72&u=f7a43c738f5ff4727f2743756ef6ae32f134b2ff&v=4" width="24" alt="Avatar of wadday"> wadday
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#wadday">Copy rank badge</a><br/>
+			Wadday hassan
+		</td>
+		<td>@wuemv </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>65</td>
+	</tr>
+	<tr>
+		<td>95</td>
+		<td>
+			<a href="https://github.com/iyadhali">
+				<img src="https://avatars.githubusercontent.com/u/85490469?s=72&v=4" width="24" alt="Avatar of iyadhali"> iyadhali
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#iyadhali">Copy rank badge</a><br/>
+			Iyadh Ali
+		</td>
+		<td>@codelab-mv </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>65</td>
+	</tr>
+	<tr>
+		<td>96</td>
 		<td>
 			<a href="https://github.com/hwdsJayathissa">
 				<img src="https://avatars.githubusercontent.com/u/136807938?s=72&u=f2e39d5f1e79114012d85e54e593c9c79559f5f0&v=4" width="24" alt="Avatar of hwdsJayathissa"> hwdsJayathissa
@@ -1069,33 +1355,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>65</td>
 	</tr>
 	<tr>
-		<td>75</td>
+		<td>97</td>
 		<td>
-			<a href="https://github.com/AishShafa">
-				<img src="https://avatars.githubusercontent.com/u/145012449?s=72&u=236b18884463beb944e4b480e5735fb358c4b492&v=4" width="24" alt="Avatar of AishShafa"> AishShafa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AishShafa">Copy rank badge</a><br/>
-			Aishath Shafa Saudulla
+			<a href="https://github.com/mohamedhamy">
+				<img src="https://avatars.githubusercontent.com/u/5176706?s=72&u=ce1defd8c1d22b93e24eb88bbc41c4a986db1bbc&v=4" width="24" alt="Avatar of mohamedhamy"> mohamedhamy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohamedhamy">Copy rank badge</a><br/>
+			Mohamed Hamy
 		</td>
-		<td>No Company</td>
+		<td>Arcviz Studios </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>65</td>
+		<td>64</td>
 	</tr>
 	<tr>
-		<td>76</td>
-		<td>
-			<a href="https://github.com/QuantScript007">
-				<img src="https://avatars.githubusercontent.com/u/76771816?s=72&v=4" width="24" alt="Avatar of QuantScript007"> QuantScript007
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#QuantScript007">Copy rank badge</a><br/>
-			QuantScript
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives </td>
-		<td>63</td>
-	</tr>
-	<tr>
-		<td>77</td>
+		<td>98</td>
 		<td>
 			<a href="https://github.com/Shaimal147">
 				<img src="https://avatars.githubusercontent.com/u/146072160?s=72&u=d5495004697df6347adea68ece739e88e7460e71&v=4" width="24" alt="Avatar of Shaimal147"> Shaimal147
@@ -1108,7 +1381,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>78</td>
+		<td>99</td>
 		<td>
 			<a href="https://github.com/001111ak">
 				<img src="https://avatars.githubusercontent.com/u/252033410?s=72&v=4" width="24" alt="Avatar of 001111ak"> 001111ak
@@ -1121,12 +1394,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>62</td>
 	</tr>
 	<tr>
-		<td>79</td>
+		<td>100</td>
 		<td>
 			<a href="https://github.com/OTonGitHub">
 				<img src="https://avatars.githubusercontent.com/u/81725875?s=72&u=a4e78cb3ec1c7094cddad04c7c68fd6fe8407261&v=4" width="24" alt="Avatar of OTonGitHub"> OTonGitHub
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#OTonGitHub">Copy rank badge</a><br/>
-			No Name
+			OT
 		</td>
 		<td>Gc Networks </td>
 		<td>No Twitter Username</td>
@@ -1134,20 +1407,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>61</td>
 	</tr>
 	<tr>
-		<td>80</td>
+		<td>101</td>
 		<td>
-			<a href="https://github.com/n4ff4h">
-				<img src="https://avatars.githubusercontent.com/u/52469245?s=72&u=635fc11e476454eecd1643747d9128edc842bd3e&v=4" width="24" alt="Avatar of n4ff4h"> n4ff4h
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#n4ff4h">Copy rank badge</a><br/>
-			Naffah Abdulla Rasheed
+			<a href="https://github.com/AishShafa">
+				<img src="https://avatars.githubusercontent.com/u/145012449?s=72&u=236b18884463beb944e4b480e5735fb358c4b492&v=4" width="24" alt="Avatar of AishShafa"> AishShafa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AishShafa">Copy rank badge</a><br/>
+			Aishath Shafa Saudulla
 		</td>
-		<td>@javaabu </td>
-		<td><a href="https://twitter.com/n4ff4h">n4ff4h</a></td>
-		<td>Malé, Maldives</td>
-		<td>59</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>61</td>
 	</tr>
 	<tr>
-		<td>81</td>
+		<td>102</td>
+		<td>
+			<a href="https://github.com/oreofreakshake">
+				<img src="https://avatars.githubusercontent.com/u/53213763?s=72&u=ddee037520ad211d5027e845b3d906d60739d336&v=4" width="24" alt="Avatar of oreofreakshake"> oreofreakshake
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#oreofreakshake">Copy rank badge</a><br/>
+			oreo
+		</td>
+		<td>@stoneoceanorg </td>
+		<td><a href="https://twitter.com/0reofreakshake">0reofreakshake</a></td>
+		<td>Maldives</td>
+		<td>60</td>
+	</tr>
+	<tr>
+		<td>103</td>
 		<td>
 			<a href="https://github.com/sheranperera52-pixel">
 				<img src="https://avatars.githubusercontent.com/u/251306163?s=72&u=c6a44fa5daf206d335ef54a366e2cd32896d3237&v=4" width="24" alt="Avatar of sheranperera52-pixel"> sheranperera52-pixel
@@ -1160,7 +1446,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>59</td>
 	</tr>
 	<tr>
-		<td>82</td>
+		<td>104</td>
 		<td>
 			<a href="https://github.com/mdhthahmd">
 				<img src="https://avatars.githubusercontent.com/u/52692343?s=72&u=1658ec7e6cd091bc922485873ac582cfcd394a4d&v=4" width="24" alt="Avatar of mdhthahmd"> mdhthahmd
@@ -1173,7 +1459,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>57</td>
 	</tr>
 	<tr>
-		<td>83</td>
+		<td>105</td>
 		<td>
 			<a href="https://github.com/AbdullaMaaniu">
 				<img src="https://avatars.githubusercontent.com/u/62832724?s=72&u=f5d3900f2e818d16e6a9311a61442b04508aa30a&v=4" width="24" alt="Avatar of AbdullaMaaniu"> AbdullaMaaniu
@@ -1186,7 +1472,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>57</td>
 	</tr>
 	<tr>
-		<td>84</td>
+		<td>106</td>
+		<td>
+			<a href="https://github.com/MoosaSharwaan">
+				<img src="https://avatars.githubusercontent.com/u/213915731?s=72&u=d532e7c4f742e75e652ffba7dc688476ee1fa5cf&v=4" width="24" alt="Avatar of MoosaSharwaan"> MoosaSharwaan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#MoosaSharwaan">Copy rank badge</a><br/>
+			MSharwaan
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>56</td>
+	</tr>
+	<tr>
+		<td>107</td>
 		<td>
 			<a href="https://github.com/alinauf">
 				<img src="https://avatars.githubusercontent.com/u/17229359?s=72&u=34c17a77704f8f65418a15b3d47129e75a14ba71&v=4" width="24" alt="Avatar of alinauf"> alinauf
@@ -1199,46 +1498,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>55</td>
 	</tr>
 	<tr>
-		<td>85</td>
-		<td>
-			<a href="https://github.com/ZeroSiks">
-				<img src="https://avatars.githubusercontent.com/u/28683521?s=72&u=e3e63b56d3cb6609c165562c3b386ed28c1f3159&v=4" width="24" alt="Avatar of ZeroSiks"> ZeroSiks
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ZeroSiks">Copy rank badge</a><br/>
-			Raaish Rasheed
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>55</td>
-	</tr>
-	<tr>
-		<td>86</td>
-		<td>
-			<a href="https://github.com/Mizuan">
-				<img src="https://avatars.githubusercontent.com/u/12427828?s=72&u=ee4eebdd33571bc1d88f5543f7ef6ff7a6912519&v=4" width="24" alt="Avatar of Mizuan"> Mizuan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Mizuan">Copy rank badge</a><br/>
-			Mizuan Mohamed
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mizuanmohamed">mizuanmohamed</a></td>
-		<td>Maldives</td>
-		<td>55</td>
-	</tr>
-	<tr>
-		<td>87</td>
-		<td>
-			<a href="https://github.com/avonrylew">
-				<img src="https://avatars.githubusercontent.com/u/84014668?s=72&u=1785de611e1f71042662f4fcceca38143732a718&v=4" width="24" alt="Avatar of avonrylew"> avonrylew
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#avonrylew">Copy rank badge</a><br/>
-			avon
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>54</td>
-	</tr>
-	<tr>
-		<td>88</td>
+		<td>108</td>
 		<td>
 			<a href="https://github.com/aadham5790">
 				<img src="https://avatars.githubusercontent.com/u/6802206?s=72&u=81181705ae1ca46d5145ca22bcafb31c46b940e3&v=4" width="24" alt="Avatar of aadham5790"> aadham5790
@@ -1248,49 +1508,10 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>54</td>
+		<td>55</td>
 	</tr>
 	<tr>
-		<td>89</td>
-		<td>
-			<a href="https://github.com/agent306">
-				<img src="https://avatars.githubusercontent.com/u/6084292?s=72&u=3f1030ee41e1fabb40e3cdd0c70c3d41db8e7a25&v=4" width="24" alt="Avatar of agent306"> agent306
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#agent306">Copy rank badge</a><br/>
-			Ncodex
-		</td>
-		<td>@pension  </td>
-		<td><a href="https://twitter.com/nash_athu">nash_athu</a></td>
-		<td>Male', Maldives</td>
-		<td>52</td>
-	</tr>
-	<tr>
-		<td>90</td>
-		<td>
-			<a href="https://github.com/ibrahimhuycn">
-				<img src="https://avatars.githubusercontent.com/u/25236192?s=72&u=41b79a9c4387ccf2992085393b91ba5b06aacdae&v=4" width="24" alt="Avatar of ibrahimhuycn"> ibrahimhuycn
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ibrahimhuycn">Copy rank badge</a><br/>
-			Ibrahim Hussain
-		</td>
-		<td>@swatinc  </td>
-		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
-		<td>51</td>
-	</tr>
-	<tr>
-		<td>91</td>
-		<td>
-			<a href="https://github.com/oreofreakshake">
-				<img src="https://avatars.githubusercontent.com/u/53213763?s=72&u=ddee037520ad211d5027e845b3d906d60739d336&v=4" width="24" alt="Avatar of oreofreakshake"> oreofreakshake
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#oreofreakshake">Copy rank badge</a><br/>
-			oreo
-		</td>
-		<td>@stoneoceanorg </td>
-		<td><a href="https://twitter.com/0reofreakshake">0reofreakshake</a></td>
-		<td>Maldives</td>
-		<td>49</td>
-	</tr>
-	<tr>
-		<td>92</td>
+		<td>109</td>
 		<td>
 			<a href="https://github.com/icernn03">
 				<img src="https://avatars.githubusercontent.com/u/16167236?s=72&u=422f6fef2ad0d8c7f5fb1b213b828d74a28a1692&v=4" width="24" alt="Avatar of icernn03"> icernn03
@@ -1300,28 +1521,41 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Male,Maldives</td>
+		<td>53</td>
+	</tr>
+	<tr>
+		<td>110</td>
+		<td>
+			<a href="https://github.com/sykezz">
+				<img src="https://avatars.githubusercontent.com/u/6332979?s=72&u=102ec8e1916e0f34340929bd37b4cd82df663360&v=4" width="24" alt="Avatar of sykezz"> sykezz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#sykezz">Copy rank badge</a><br/>
+			Saiks
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/saiikzz">saiikzz</a></td>
+		<td>Malaysia / Maldives</td>
+		<td>51</td>
+	</tr>
+	<tr>
+		<td>111</td>
+		<td>
+			<a href="https://github.com/ibrahimhuycn">
+				<img src="https://avatars.githubusercontent.com/u/25236192?s=72&u=41b79a9c4387ccf2992085393b91ba5b06aacdae&v=4" width="24" alt="Avatar of ibrahimhuycn"> ibrahimhuycn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ibrahimhuycn">Copy rank badge</a><br/>
+			Ibrahim Hussain
+		</td>
+		<td>@swatinc  </td>
+		<td>No Twitter Username</td>
+		<td>Male', Maldives</td>
 		<td>49</td>
 	</tr>
 	<tr>
-		<td>93</td>
+		<td>112</td>
 		<td>
-			<a href="https://github.com/CustomIcon">
-				<img src="https://avatars.githubusercontent.com/u/43902347?s=72&u=1126d37e22a4203cbf6af95521f4704f3a7a7150&v=4" width="24" alt="Avatar of CustomIcon"> CustomIcon
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#CustomIcon">Copy rank badge</a><br/>
-			ポキ
-		</td>
-		<td>Olink </td>
-		<td>No Twitter Username</td>
-		<td>Male, Maldives</td>
-		<td>48</td>
-	</tr>
-	<tr>
-		<td>94</td>
-		<td>
-			<a href="https://github.com/mYaeesh">
-				<img src="https://avatars.githubusercontent.com/u/223083331?s=72&u=9edf19d8ecd3db3b69f7015468f234a2a6532d8d&v=4" width="24" alt="Avatar of mYaeesh"> mYaeesh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mYaeesh">Copy rank badge</a><br/>
-			Yaeesh
+			<a href="https://github.com/saaiqSAS">
+				<img src="https://avatars.githubusercontent.com/u/100604497?s=72&u=c5c9447a51934278f8deeaeb78d6c911aac3df00&v=4" width="24" alt="Avatar of saaiqSAS"> saaiqSAS
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#saaiqSAS">Copy rank badge</a><br/>
+			saaiqSAS
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -1329,7 +1563,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>48</td>
 	</tr>
 	<tr>
-		<td>95</td>
+		<td>113</td>
 		<td>
 			<a href="https://github.com/muhammedjailam">
 				<img src="https://avatars.githubusercontent.com/u/9347984?s=72&u=8c353e6b86d10423b78324ee836c9096d2675403&v=4" width="24" alt="Avatar of muhammedjailam"> muhammedjailam
@@ -1342,7 +1576,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>47</td>
 	</tr>
 	<tr>
-		<td>96</td>
+		<td>114</td>
 		<td>
 			<a href="https://github.com/intelligenced">
 				<img src="https://avatars.githubusercontent.com/u/5464982?s=72&v=4" width="24" alt="Avatar of intelligenced"> intelligenced
@@ -1355,33 +1589,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>47</td>
 	</tr>
 	<tr>
-		<td>97</td>
-		<td>
-			<a href="https://github.com/saaiqSAS">
-				<img src="https://avatars.githubusercontent.com/u/100604497?s=72&u=c5c9447a51934278f8deeaeb78d6c911aac3df00&v=4" width="24" alt="Avatar of saaiqSAS"> saaiqSAS
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#saaiqSAS">Copy rank badge</a><br/>
-			saaiqSAS
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>47</td>
-	</tr>
-	<tr>
-		<td>98</td>
-		<td>
-			<a href="https://github.com/Yaanish">
-				<img src="https://avatars.githubusercontent.com/u/65806120?s=72&u=5ad94c8c039e6d810e820050f0e826933d0969e0&v=4" width="24" alt="Avatar of Yaanish"> Yaanish
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Yaanish">Copy rank badge</a><br/>
-			YANIS SAEED
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>46</td>
-	</tr>
-	<tr>
-		<td>99</td>
+		<td>115</td>
 		<td>
 			<a href="https://github.com/angelicioux">
 				<img src="https://avatars.githubusercontent.com/u/59180879?s=72&u=46c4cbc8d9a1a1f3fd2ad320ac135ebdf863fa13&v=4" width="24" alt="Avatar of angelicioux"> angelicioux
@@ -1394,33 +1602,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>46</td>
 	</tr>
 	<tr>
-		<td>100</td>
-		<td>
-			<a href="https://github.com/yusuf">
-				<img src="https://avatars.githubusercontent.com/u/90121?s=72&u=2eafc521f84e43c91bf7dff555528d7f1fbb358e&v=4" width="24" alt="Avatar of yusuf"> yusuf
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#yusuf">Copy rank badge</a><br/>
-			Yusuf
-		</td>
-		<td>Maldicore Group Pvt Ltd<br/></td>
-		<td>No Twitter Username</td>
-		<td>male', maldives</td>
-		<td>45</td>
-	</tr>
-	<tr>
-		<td>101</td>
-		<td>
-			<a href="https://github.com/mafuth">
-				<img src="https://avatars.githubusercontent.com/u/57235839?s=72&u=93fbeb73660705054438bfb612b74faee2c2cbe6&v=4" width="24" alt="Avatar of mafuth"> mafuth
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mafuth">Copy rank badge</a><br/>
-			Mohamed Mafaaz
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/m_a_f_u_t_h">m_a_f_u_t_h</a></td>
-		<td>Maldives</td>
-		<td>45</td>
-	</tr>
-	<tr>
-		<td>102</td>
+		<td>116</td>
 		<td>
 			<a href="https://github.com/12HCL">
 				<img src="https://avatars.githubusercontent.com/u/201777595?s=72&v=4" width="24" alt="Avatar of 12HCL"> 12HCL
@@ -1433,33 +1615,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>45</td>
 	</tr>
 	<tr>
-		<td>103</td>
+		<td>117</td>
 		<td>
-			<a href="https://github.com/iyadhali">
-				<img src="https://avatars.githubusercontent.com/u/85490469?s=72&v=4" width="24" alt="Avatar of iyadhali"> iyadhali
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#iyadhali">Copy rank badge</a><br/>
-			Iyadh Ali
+			<a href="https://github.com/LEH004">
+				<img src="https://avatars.githubusercontent.com/u/193708788?s=72&u=0d19dba31bb530db6fafb95794d6c8e04ef459f0&v=4" width="24" alt="Avatar of LEH004"> LEH004
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#LEH004">Copy rank badge</a><br/>
+			Ismaeel.MI
 		</td>
-		<td>@codelab-mv </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>44</td>
+		<td>41</td>
 	</tr>
 	<tr>
-		<td>104</td>
-		<td>
-			<a href="https://github.com/mohamedhamy">
-				<img src="https://avatars.githubusercontent.com/u/5176706?s=72&u=ce1defd8c1d22b93e24eb88bbc41c4a986db1bbc&v=4" width="24" alt="Avatar of mohamedhamy"> mohamedhamy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohamedhamy">Copy rank badge</a><br/>
-			Mohamed Hamy
-		</td>
-		<td>Arcviz Studios </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>44</td>
-	</tr>
-	<tr>
-		<td>105</td>
+		<td>118</td>
 		<td>
 			<a href="https://github.com/alisaiph">
 				<img src="https://avatars.githubusercontent.com/u/41134336?s=72&u=796a3d024dcadbb5db386acaf6f1174e66c1654c&v=4" width="24" alt="Avatar of alisaiph"> alisaiph
@@ -1469,36 +1638,23 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>44</td>
+		<td>41</td>
 	</tr>
 	<tr>
-		<td>106</td>
+		<td>119</td>
 		<td>
-			<a href="https://github.com/hicka">
-				<img src="https://avatars.githubusercontent.com/u/19439535?s=72&u=36c96922f3b957df50df115b3b51ce70683ce882&v=4" width="24" alt="Avatar of hicka"> hicka
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hicka">Copy rank badge</a><br/>
-			F. Ahmed
+			<a href="https://github.com/CustomIcon">
+				<img src="https://avatars.githubusercontent.com/u/43902347?s=72&u=1126d37e22a4203cbf6af95521f4704f3a7a7150&v=4" width="24" alt="Avatar of CustomIcon"> CustomIcon
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#CustomIcon">Copy rank badge</a><br/>
+			ポキ
 		</td>
-		<td>- </td>
-		<td><a href="https://twitter.com/_hicker">_hicker</a></td>
-		<td>Maldives</td>
-		<td>42</td>
-	</tr>
-	<tr>
-		<td>107</td>
-		<td>
-			<a href="https://github.com/yaambe">
-				<img src="https://avatars.githubusercontent.com/u/101970278?s=72&u=a3b34afd8bb68af83b0c1f9efda4bbab12a291b4&v=4" width="24" alt="Avatar of yaambe"> yaambe
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#yaambe">Copy rank badge</a><br/>
-			Yaambe
-		</td>
-		<td>Javaabu </td>
+		<td>Olink </td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Male, Maldives</td>
 		<td>40</td>
 	</tr>
 	<tr>
-		<td>108</td>
+		<td>120</td>
 		<td>
 			<a href="https://github.com/umarey">
 				<img src="https://avatars.githubusercontent.com/u/6073346?s=72&v=4" width="24" alt="Avatar of umarey"> umarey
@@ -1511,7 +1667,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>40</td>
 	</tr>
 	<tr>
-		<td>109</td>
+		<td>121</td>
+		<td>
+			<a href="https://github.com/yaambe">
+				<img src="https://avatars.githubusercontent.com/u/101970278?s=72&u=a3b34afd8bb68af83b0c1f9efda4bbab12a291b4&v=4" width="24" alt="Avatar of yaambe"> yaambe
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#yaambe">Copy rank badge</a><br/>
+			Yaambe
+		</td>
+		<td>Javaabu </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>122</td>
 		<td>
 			<a href="https://github.com/Samcrooz-007">
 				<img src="https://avatars.githubusercontent.com/u/202891950?s=72&v=4" width="24" alt="Avatar of Samcrooz-007"> Samcrooz-007
@@ -1524,7 +1693,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>39</td>
 	</tr>
 	<tr>
-		<td>110</td>
+		<td>123</td>
+		<td>
+			<a href="https://github.com/Yaanish">
+				<img src="https://avatars.githubusercontent.com/u/65806120?s=72&u=5ad94c8c039e6d810e820050f0e826933d0969e0&v=4" width="24" alt="Avatar of Yaanish"> Yaanish
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Yaanish">Copy rank badge</a><br/>
+			YANIS SAEED
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>124</td>
 		<td>
 			<a href="https://github.com/zaruto">
 				<img src="https://avatars.githubusercontent.com/u/25619787?s=72&u=676bcffc945526570b998cd1d90ab4daf7890fb2&v=4" width="24" alt="Avatar of zaruto"> zaruto
@@ -1537,7 +1719,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>38</td>
 	</tr>
 	<tr>
-		<td>111</td>
+		<td>125</td>
 		<td>
 			<a href="https://github.com/SnazzyS">
 				<img src="https://avatars.githubusercontent.com/u/47743844?s=72&u=f259f81c2634029585dcb4815acb2cfc57eded16&v=4" width="24" alt="Avatar of SnazzyS"> SnazzyS
@@ -1550,33 +1732,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>38</td>
 	</tr>
 	<tr>
-		<td>112</td>
-		<td>
-			<a href="https://github.com/NasrullaAmeen">
-				<img src="https://avatars.githubusercontent.com/u/122364662?s=72&u=a32a61f84d75661eb35aff54c9f3d3c34e9d7422&v=4" width="24" alt="Avatar of NasrullaAmeen"> NasrullaAmeen
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#NasrullaAmeen">Copy rank badge</a><br/>
-			Nasrulla ameen
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male', Rep of Maldives</td>
-		<td>38</td>
-	</tr>
-	<tr>
-		<td>113</td>
-		<td>
-			<a href="https://github.com/LEH004">
-				<img src="https://avatars.githubusercontent.com/u/193708788?s=72&u=0d19dba31bb530db6fafb95794d6c8e04ef459f0&v=4" width="24" alt="Avatar of LEH004"> LEH004
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#LEH004">Copy rank badge</a><br/>
-			Ismaeel.MI
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>38</td>
-	</tr>
-	<tr>
-		<td>114</td>
+		<td>126</td>
 		<td>
 			<a href="https://github.com/ayshameharin896">
 				<img src="https://avatars.githubusercontent.com/u/262048064?s=72&u=2def0121a189c0437b54305f2739cfa7da02fb71&v=4" width="24" alt="Avatar of ayshameharin896"> ayshameharin896
@@ -1589,7 +1745,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>37</td>
 	</tr>
 	<tr>
-		<td>115</td>
+		<td>127</td>
 		<td>
 			<a href="https://github.com/ismailshuaau">
 				<img src="https://avatars.githubusercontent.com/u/10438384?s=72&u=f3476de16f69dd68673d7b3f8d483f395535b5ae&v=4" width="24" alt="Avatar of ismailshuaau"> ismailshuaau
@@ -1602,7 +1758,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>116</td>
+		<td>128</td>
+		<td>
+			<a href="https://github.com/eDmxHr">
+				<img src="https://avatars.githubusercontent.com/u/160397113?s=72&v=4" width="24" alt="Avatar of eDmxHr"> eDmxHr
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#eDmxHr">Copy rank badge</a><br/>
+			Adam Zahir
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>35</td>
+	</tr>
+	<tr>
+		<td>129</td>
 		<td>
 			<a href="https://github.com/inshal">
 				<img src="https://avatars.githubusercontent.com/u/8990914?s=72&u=39acf4004d290af22ac2d27e475bdf2cd82bed59&v=4" width="24" alt="Avatar of inshal"> inshal
@@ -1612,10 +1781,10 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>33</td>
+		<td>34</td>
 	</tr>
 	<tr>
-		<td>117</td>
+		<td>130</td>
 		<td>
 			<a href="https://github.com/robomanSK">
 				<img src="https://avatars.githubusercontent.com/u/97734025?s=72&v=4" width="24" alt="Avatar of robomanSK"> robomanSK
@@ -1628,46 +1797,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>33</td>
 	</tr>
 	<tr>
-		<td>118</td>
-		<td>
-			<a href="https://github.com/reallynattu">
-				<img src="https://avatars.githubusercontent.com/u/2539454?s=72&u=90733e2078c83a63fba4b1a5ba163ab2e37458d8&v=4" width="24" alt="Avatar of reallynattu"> reallynattu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#reallynattu">Copy rank badge</a><br/>
-			Nattu Adnan
-		</td>
-		<td>@lottiefiles  </td>
-		<td><a href="https://twitter.com/reallynattu">reallynattu</a></td>
-		<td>Maldives</td>
-		<td>32</td>
-	</tr>
-	<tr>
-		<td>119</td>
-		<td>
-			<a href="https://github.com/hucenrixan">
-				<img src="https://avatars.githubusercontent.com/u/87127523?s=72&u=d86c99a3ed1363e38bb361e6656b136e86010f77&v=4" width="24" alt="Avatar of hucenrixan"> hucenrixan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hucenrixan">Copy rank badge</a><br/>
-			Hussain Rizan ( EMP)
-		</td>
-		<td>Special Events </td>
-		<td>No Twitter Username</td>
-		<td>Male, Maldives</td>
-		<td>32</td>
-	</tr>
-	<tr>
-		<td>120</td>
-		<td>
-			<a href="https://github.com/nullptrz">
-				<img src="https://avatars.githubusercontent.com/u/35647978?s=72&u=11d6705cd9818cc6e5ec02ff61f51d0921e0d42f&v=4" width="24" alt="Avatar of nullptrz"> nullptrz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nullptrz">Copy rank badge</a><br/>
-			Ali Ahsan Saeed
-		</td>
-		<td>@seastackmv  </td>
-		<td><a href="https://twitter.com/nullptrz">nullptrz</a></td>
-		<td>Maldives</td>
-		<td>30</td>
-	</tr>
-	<tr>
-		<td>121</td>
+		<td>131</td>
 		<td>
 			<a href="https://github.com/MohamedLoothRiza">
 				<img src="https://avatars.githubusercontent.com/u/74893468?s=72&u=c24e3fe71c3e7652b74d198df5a088c92f1dabbe&v=4" width="24" alt="Avatar of MohamedLoothRiza"> MohamedLoothRiza
@@ -1680,7 +1810,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>30</td>
 	</tr>
 	<tr>
-		<td>122</td>
+		<td>132</td>
+		<td>
+			<a href="https://github.com/eyaadh">
+				<img src="https://avatars.githubusercontent.com/u/26605973?s=72&u=674184bd2488b51cc84eaf82a6ab021afd9ab4b9&v=4" width="24" alt="Avatar of eyaadh"> eyaadh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#eyaadh">Copy rank badge</a><br/>
+			eyaadh
+		</td>
+		<td>@baivaru </td>
+		<td><a href="https://twitter.com/eyaadh">eyaadh</a></td>
+		<td>Maldives</td>
+		<td>29</td>
+	</tr>
+	<tr>
+		<td>133</td>
 		<td>
 			<a href="https://github.com/Jehanzaibbhatti">
 				<img src="https://avatars.githubusercontent.com/u/74209185?s=72&u=37fa5f11706b4ffefefdf063245061779f92d9c2&v=4" width="24" alt="Avatar of Jehanzaibbhatti"> Jehanzaibbhatti
@@ -1690,62 +1833,23 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Maldives Airports Company Limited<br/></td>
 		<td><a href="https://twitter.com/jehanzaibbhatti">jehanzaibbhatti</a></td>
 		<td>Maldives</td>
-		<td>30</td>
-	</tr>
-	<tr>
-		<td>123</td>
-		<td>
-			<a href="https://github.com/Ubaidhullah">
-				<img src="https://avatars.githubusercontent.com/u/50635773?s=72&u=b4fbfd99947229e5a0e3d76953578156458d5f34&v=4" width="24" alt="Avatar of Ubaidhullah"> Ubaidhullah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Ubaidhullah">Copy rank badge</a><br/>
-			Ubaidhullah
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
 		<td>29</td>
 	</tr>
 	<tr>
-		<td>124</td>
+		<td>134</td>
 		<td>
-			<a href="https://github.com/ahmedsajidh">
-				<img src="https://avatars.githubusercontent.com/u/48081410?s=72&u=9c9269bfad9ef56de3789657cc335e9b3c83bff3&v=4" width="24" alt="Avatar of ahmedsajidh"> ahmedsajidh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ahmedsajidh">Copy rank badge</a><br/>
-			Sajidh
+			<a href="https://github.com/nullptrz">
+				<img src="https://avatars.githubusercontent.com/u/35647978?s=72&u=11d6705cd9818cc6e5ec02ff61f51d0921e0d42f&v=4" width="24" alt="Avatar of nullptrz"> nullptrz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nullptrz">Copy rank badge</a><br/>
+			Ali Ahsan Saeed
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td>@seastackmv  </td>
+		<td><a href="https://twitter.com/nullptrz">nullptrz</a></td>
 		<td>Maldives</td>
 		<td>28</td>
 	</tr>
 	<tr>
-		<td>125</td>
-		<td>
-			<a href="https://github.com/mushfau">
-				<img src="https://avatars.githubusercontent.com/u/14769830?s=72&u=93d9bdbb4c549abb2e9283b3ff4f47997a8ec802&v=4" width="24" alt="Avatar of mushfau"> mushfau
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mushfau">Copy rank badge</a><br/>
-			mushfau saeed
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mushfau">mushfau</a></td>
-		<td>Addu, Maldives</td>
-		<td>28</td>
-	</tr>
-	<tr>
-		<td>126</td>
-		<td>
-			<a href="https://github.com/cordzyy">
-				<img src="https://avatars.githubusercontent.com/u/93808847?s=72&u=5d20097ef5354be65a17a3db4399d2c12c670810&v=4" width="24" alt="Avatar of cordzyy"> cordzyy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#cordzyy">Copy rank badge</a><br/>
-			Joshua Corda
-		</td>
-		<td>None </td>
-		<td><a href="https://twitter.com/crdzjswa">crdzjswa</a></td>
-		<td>Maldives</td>
-		<td>28</td>
-	</tr>
-	<tr>
-		<td>127</td>
+		<td>135</td>
 		<td>
 			<a href="https://github.com/hafiz006">
 				<img src="https://avatars.githubusercontent.com/u/18334428?s=72&u=8e3fec345cabf3a4a4788c62143d4ddcbfcf3dd8&v=4" width="24" alt="Avatar of hafiz006"> hafiz006
@@ -1758,20 +1862,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>28</td>
 	</tr>
 	<tr>
-		<td>128</td>
+		<td>136</td>
 		<td>
-			<a href="https://github.com/nafeef123">
-				<img src="https://avatars.githubusercontent.com/u/73785016?s=72&v=4" width="24" alt="Avatar of nafeef123"> nafeef123
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nafeef123">Copy rank badge</a><br/>
-			Mafeef123
+			<a href="https://github.com/mushfau">
+				<img src="https://avatars.githubusercontent.com/u/14769830?s=72&u=93d9bdbb4c549abb2e9283b3ff4f47997a8ec802&v=4" width="24" alt="Avatar of mushfau"> mushfau
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mushfau">Copy rank badge</a><br/>
+			mushfau saeed
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td><a href="https://twitter.com/mushfau">mushfau</a></td>
+		<td>Addu, Maldives</td>
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>129</td>
+		<td>137</td>
 		<td>
 			<a href="https://github.com/Vumacc">
 				<img src="https://avatars.githubusercontent.com/u/149380921?s=72&u=a0cecfb7447cd577230f5148d46c594b3afa0752&v=4" width="24" alt="Avatar of Vumacc"> Vumacc
@@ -1784,7 +1888,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>130</td>
+		<td>138</td>
+		<td>
+			<a href="https://github.com/musabshareef">
+				<img src="https://avatars.githubusercontent.com/u/8591554?s=72&u=09e99ddfe8d1fc161ba65ac40dd9c46d993b17f9&v=4" width="24" alt="Avatar of musabshareef"> musabshareef
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#musabshareef">Copy rank badge</a><br/>
+			Musab Shareef
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/SharpGuru">SharpGuru</a></td>
+		<td>Maldives</td>
+		<td>27</td>
+	</tr>
+	<tr>
+		<td>139</td>
 		<td>
 			<a href="https://github.com/santhoshkur-hash">
 				<img src="https://avatars.githubusercontent.com/u/293106180?s=72&u=e7cb090ed7688bc526065da4ce0ae228850c8d39&v=4" width="24" alt="Avatar of santhoshkur-hash"> santhoshkur-hash
@@ -1797,20 +1914,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>131</td>
+		<td>140</td>
 		<td>
-			<a href="https://github.com/wadday">
-				<img src="https://avatars.githubusercontent.com/u/194339?s=72&u=f7a43c738f5ff4727f2743756ef6ae32f134b2ff&v=4" width="24" alt="Avatar of wadday"> wadday
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#wadday">Copy rank badge</a><br/>
-			Wadday hassan
+			<a href="https://github.com/afrazafey">
+				<img src="https://avatars.githubusercontent.com/u/60011066?s=72&u=ae590099edadeb9de9eb7aa8e5734dd0a947e493&v=4" width="24" alt="Avatar of afrazafey"> afrazafey
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#afrazafey">Copy rank badge</a><br/>
+			Ahmed Afraaz
 		</td>
-		<td>@wuemv </td>
+		<td>Alozza </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>26</td>
 	</tr>
 	<tr>
-		<td>132</td>
+		<td>141</td>
 		<td>
 			<a href="https://github.com/muminte333-oss">
 				<img src="https://avatars.githubusercontent.com/u/285199626?s=72&v=4" width="24" alt="Avatar of muminte333-oss"> muminte333-oss
@@ -1823,33 +1940,46 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>26</td>
 	</tr>
 	<tr>
-		<td>133</td>
+		<td>142</td>
 		<td>
-			<a href="https://github.com/rayandevs">
-				<img src="https://avatars.githubusercontent.com/u/226580860?s=72&u=2f67247db7e43d675e0165492bea2df8c357d424&v=4" width="24" alt="Avatar of rayandevs"> rayandevs
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#rayandevs">Copy rank badge</a><br/>
-			Rayan
+			<a href="https://github.com/ahmedsajidh">
+				<img src="https://avatars.githubusercontent.com/u/48081410?s=72&u=9c9269bfad9ef56de3789657cc335e9b3c83bff3&v=4" width="24" alt="Avatar of ahmedsajidh"> ahmedsajidh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ahmedsajidh">Copy rank badge</a><br/>
+			Sajidh
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>26</td>
-	</tr>
-	<tr>
-		<td>134</td>
-		<td>
-			<a href="https://github.com/sykezz">
-				<img src="https://avatars.githubusercontent.com/u/6332979?s=72&u=102ec8e1916e0f34340929bd37b4cd82df663360&v=4" width="24" alt="Avatar of sykezz"> sykezz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#sykezz">Copy rank badge</a><br/>
-			Hussain 'Sykez' Faisal
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/saiikzz">saiikzz</a></td>
-		<td>Malaysia / Maldives</td>
 		<td>25</td>
 	</tr>
 	<tr>
-		<td>135</td>
+		<td>143</td>
+		<td>
+			<a href="https://github.com/lishaan">
+				<img src="https://avatars.githubusercontent.com/u/22313354?s=72&u=a3d6451e35773c313cfb943c3c57e0f9bca989a6&v=4" width="24" alt="Avatar of lishaan"> lishaan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#lishaan">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>@avas-app </td>
+		<td>No Twitter Username</td>
+		<td>Malé, Maldives</td>
+		<td>25</td>
+	</tr>
+	<tr>
+		<td>144</td>
+		<td>
+			<a href="https://github.com/FireNarky">
+				<img src="https://avatars.githubusercontent.com/u/82767554?s=72&u=2ae2c2ed22c4223c4310ce545ed7fb399e233867&v=4" width="24" alt="Avatar of FireNarky"> FireNarky
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#FireNarky">Copy rank badge</a><br/>
+			Naais Mohamed
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Male' Maldives</td>
+		<td>25</td>
+	</tr>
+	<tr>
+		<td>145</td>
 		<td>
 			<a href="https://github.com/rtidhonbe">
 				<img src="https://avatars.githubusercontent.com/u/268432883?s=72&u=dfed7dca38120df7fc6b6f3312fdc7299d83410d&v=4" width="24" alt="Avatar of rtidhonbe"> rtidhonbe
@@ -1862,46 +1992,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>25</td>
 	</tr>
 	<tr>
-		<td>136</td>
-		<td>
-			<a href="https://github.com/Syndrom7">
-				<img src="https://avatars.githubusercontent.com/u/55350262?s=72&u=a45ae04cbeb33aee8ad5b061a4d35c615de452d3&v=4" width="24" alt="Avatar of Syndrom7"> Syndrom7
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Syndrom7">Copy rank badge</a><br/>
-			Hussain Zayan
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>137</td>
-		<td>
-			<a href="https://github.com/byytelope">
-				<img src="https://avatars.githubusercontent.com/u/23423842?s=72&u=5267151743de35ee517d422a988febab9aa09e2c&v=4" width="24" alt="Avatar of byytelope"> byytelope
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#byytelope">Copy rank badge</a><br/>
-			Mohamed Shadhaan
-		</td>
-		<td>@stoneoceanorg  </td>
-		<td><a href="https://twitter.com/byytelope">byytelope</a></td>
-		<td>Hithadhoo, Addu City, Maldives</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>138</td>
-		<td>
-			<a href="https://github.com/hashes02">
-				<img src="https://avatars.githubusercontent.com/u/55350225?s=72&u=6217a1bc26a7e976bb3329fe30849d18fcd94a94&v=4" width="24" alt="Avatar of hashes02"> hashes02
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hashes02">Copy rank badge</a><br/>
-			HASHES
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>139</td>
+		<td>146</td>
 		<td>
 			<a href="https://github.com/alyaanhussain1784-dev">
 				<img src="https://avatars.githubusercontent.com/u/276272359?s=72&u=c46fd87542dab0cff2dc12c19067ed5f445171cb&v=4" width="24" alt="Avatar of alyaanhussain1784-dev"> alyaanhussain1784-dev
@@ -1914,7 +2005,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>24</td>
 	</tr>
 	<tr>
-		<td>140</td>
+		<td>147</td>
 		<td>
 			<a href="https://github.com/xifnumm">
 				<img src="https://avatars.githubusercontent.com/u/61877262?s=72&u=523d65f74b47866829b5169a7aff4b26ca8f6c85&v=4" width="24" alt="Avatar of xifnumm"> xifnumm
@@ -1927,25 +2018,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>23</td>
 	</tr>
 	<tr>
-		<td>141</td>
+		<td>148</td>
 		<td>
-			<a href="https://github.com/lishaan">
-				<img src="https://avatars.githubusercontent.com/u/22313354?s=72&u=a3d6451e35773c313cfb943c3c57e0f9bca989a6&v=4" width="24" alt="Avatar of lishaan"> lishaan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#lishaan">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>@avas-app </td>
-		<td>No Twitter Username</td>
-		<td>Malé, Maldives</td>
-		<td>22</td>
-	</tr>
-	<tr>
-		<td>142</td>
-		<td>
-			<a href="https://github.com/asadhshujau">
-				<img src="https://avatars.githubusercontent.com/u/16648185?s=72&u=c62da6f233b2bfa01b33eafbb221f02cb6470d04&v=4" width="24" alt="Avatar of asadhshujau"> asadhshujau
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#asadhshujau">Copy rank badge</a><br/>
-			Asadh Shujau
+			<a href="https://github.com/ashamnx">
+				<img src="https://avatars.githubusercontent.com/u/3396812?s=72&u=8544985369aacd30b8544ce6e6aade10a8c60a73&v=4" width="24" alt="Avatar of ashamnx"> ashamnx
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ashamnx">Copy rank badge</a><br/>
+			Asham Sabir
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -1953,7 +2031,46 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>143</td>
+		<td>149</td>
+		<td>
+			<a href="https://github.com/Syndrom7">
+				<img src="https://avatars.githubusercontent.com/u/55350262?s=72&u=a45ae04cbeb33aee8ad5b061a4d35c615de452d3&v=4" width="24" alt="Avatar of Syndrom7"> Syndrom7
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Syndrom7">Copy rank badge</a><br/>
+			Hussain Zayan
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>22</td>
+	</tr>
+	<tr>
+		<td>150</td>
+		<td>
+			<a href="https://github.com/Rifu-gif">
+				<img src="https://avatars.githubusercontent.com/u/216264742?s=72&u=3c2b7c045dfbe96ed96eb08325b697bf41b94e01&v=4" width="24" alt="Avatar of Rifu-gif"> Rifu-gif
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Rifu-gif">Copy rank badge</a><br/>
+			Rifga
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>22</td>
+	</tr>
+	<tr>
+		<td>151</td>
+		<td>
+			<a href="https://github.com/cordzyy">
+				<img src="https://avatars.githubusercontent.com/u/93808847?s=72&u=5d20097ef5354be65a17a3db4399d2c12c670810&v=4" width="24" alt="Avatar of cordzyy"> cordzyy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#cordzyy">Copy rank badge</a><br/>
+			Joshua Corda
+		</td>
+		<td>None </td>
+		<td><a href="https://twitter.com/crdzjswa">crdzjswa</a></td>
+		<td>Maldives</td>
+		<td>22</td>
+	</tr>
+	<tr>
+		<td>152</td>
 		<td>
 			<a href="https://github.com/cybr23">
 				<img src="https://avatars.githubusercontent.com/u/127426616?s=72&u=615e1f5e532bd84f01e7d5a0285b98368e0aef20&v=4" width="24" alt="Avatar of cybr23"> cybr23
@@ -1966,20 +2083,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>144</td>
+		<td>153</td>
 		<td>
-			<a href="https://github.com/buchajmal">
-				<img src="https://avatars.githubusercontent.com/u/15813936?s=72&v=4" width="24" alt="Avatar of buchajmal"> buchajmal
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#buchajmal">Copy rank badge</a><br/>
-			Bucha Ajmal
+			<a href="https://github.com/mohamed-humaam">
+				<img src="https://avatars.githubusercontent.com/u/56443384?s=72&u=4193635d61631be59fbfd7c21e39366a2a6e775a&v=4" width="24" alt="Avatar of mohamed-humaam"> mohamed-humaam
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohamed-humaam">Copy rank badge</a><br/>
+			Mohamed Humaam Athif
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
+		<td>Maldives</td>
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>145</td>
+		<td>154</td>
 		<td>
 			<a href="https://github.com/a204n-dev">
 				<img src="https://avatars.githubusercontent.com/u/113350077?s=72&u=90289616dda95dc5e84e40fb48e295330f526409&v=4" width="24" alt="Avatar of a204n-dev"> a204n-dev
@@ -1992,12 +2109,38 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>146</td>
+		<td>155</td>
 		<td>
-			<a href="https://github.com/craaazydev">
-				<img src="https://avatars.githubusercontent.com/u/245793849?s=72&v=4" width="24" alt="Avatar of craaazydev"> craaazydev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#craaazydev">Copy rank badge</a><br/>
-			CraaazyPumpkin
+			<a href="https://github.com/aawim">
+				<img src="https://avatars.githubusercontent.com/u/16396142?s=72&v=4" width="24" alt="Avatar of aawim"> aawim
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#aawim">Copy rank badge</a><br/>
+			Ahmed Sharieph
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>22</td>
+	</tr>
+	<tr>
+		<td>156</td>
+		<td>
+			<a href="https://github.com/sarfarax">
+				<img src="https://avatars.githubusercontent.com/u/1643426?s=72&v=4" width="24" alt="Avatar of sarfarax"> sarfarax
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#sarfarax">Copy rank badge</a><br/>
+			Sarey
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Male', Maldives</td>
+		<td>21</td>
+	</tr>
+	<tr>
+		<td>157</td>
+		<td>
+			<a href="https://github.com/carylcorpuz">
+				<img src="https://avatars.githubusercontent.com/u/274047775?s=72&u=d248018ade1e3a47475890b1209d5890b17fa026&v=4" width="24" alt="Avatar of carylcorpuz"> carylcorpuz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#carylcorpuz">Copy rank badge</a><br/>
+			Caryl Corpuz
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -2005,7 +2148,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>21</td>
 	</tr>
 	<tr>
-		<td>147</td>
+		<td>158</td>
 		<td>
 			<a href="https://github.com/boring-dragon">
 				<img src="https://avatars.githubusercontent.com/u/28459081?s=72&u=ceeabf2f7c6f842ad12492513b5de36e3c6f16c6&v=4" width="24" alt="Avatar of boring-dragon"> boring-dragon
@@ -2018,7 +2161,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>148</td>
+		<td>159</td>
 		<td>
 			<a href="https://github.com/ahmedmansoor">
 				<img src="https://avatars.githubusercontent.com/u/53648329?s=72&u=55f28b8fe63748e3b9d5e4a89b18672973066f7e&v=4" width="24" alt="Avatar of ahmedmansoor"> ahmedmansoor
@@ -2031,7 +2174,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>149</td>
+		<td>160</td>
+		<td>
+			<a href="https://github.com/zihvvn">
+				<img src="https://avatars.githubusercontent.com/u/90699089?s=72&u=1e5c0c830a8685a39dd0d2ac4b47e06869f21c4f&v=4" width="24" alt="Avatar of zihvvn"> zihvvn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#zihvvn">Copy rank badge</a><br/>
+			zihaan
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/zihvvn">zihvvn</a></td>
+		<td>Maldives</td>
+		<td>20</td>
+	</tr>
+	<tr>
+		<td>161</td>
 		<td>
 			<a href="https://github.com/kit-died">
 				<img src="https://avatars.githubusercontent.com/u/10606447?s=72&u=5693166065f530a8dfa6a68e5117729a9598f059&v=4" width="24" alt="Avatar of kit-died"> kit-died
@@ -2044,7 +2200,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>150</td>
+		<td>162</td>
 		<td>
 			<a href="https://github.com/fiz4n">
 				<img src="https://avatars.githubusercontent.com/u/192637926?s=72&u=a7843515121ab4d1c5867c2fabc47f6e46bbec6b&v=4" width="24" alt="Avatar of fiz4n"> fiz4n
@@ -2057,12 +2213,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>151</td>
+		<td>163</td>
 		<td>
-			<a href="https://github.com/carylcorpuz">
-				<img src="https://avatars.githubusercontent.com/u/274047775?s=72&u=d248018ade1e3a47475890b1209d5890b17fa026&v=4" width="24" alt="Avatar of carylcorpuz"> carylcorpuz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#carylcorpuz">Copy rank badge</a><br/>
-			Caryl Corpuz
+			<a href="https://github.com/craaazydev">
+				<img src="https://avatars.githubusercontent.com/u/245793849?s=72&v=4" width="24" alt="Avatar of craaazydev"> craaazydev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#craaazydev">Copy rank badge</a><br/>
+			CraaazyPumpkin
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -2070,20 +2226,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>152</td>
+		<td>164</td>
 		<td>
-			<a href="https://github.com/Raais">
-				<img src="https://avatars.githubusercontent.com/u/64605172?s=72&u=4631cf8d26f257275ee17a718afc04cc18e66774&v=4" width="24" alt="Avatar of Raais"> Raais
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Raais">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/nafeef123">
+				<img src="https://avatars.githubusercontent.com/u/73785016?s=72&v=4" width="24" alt="Avatar of nafeef123"> nafeef123
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nafeef123">Copy rank badge</a><br/>
+			Mafeef123
 		</td>
-		<td>@mtcc-plc </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Malé, Maldives</td>
+		<td>Maldives</td>
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>153</td>
+		<td>165</td>
 		<td>
 			<a href="https://github.com/Husainshafiu">
 				<img src="https://avatars.githubusercontent.com/u/36979030?s=72&u=ede47c83e1ce8f507266b0a08b838d0234453f7b&v=4" width="24" alt="Avatar of Husainshafiu"> Husainshafiu
@@ -2096,7 +2252,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>154</td>
+		<td>166</td>
 		<td>
 			<a href="https://github.com/shxfee">
 				<img src="https://avatars.githubusercontent.com/u/5055537?s=72&u=0bad9e0e376f37c23456f0491c89501564ee931a&v=4" width="24" alt="Avatar of shxfee"> shxfee
@@ -2109,7 +2265,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>155</td>
+		<td>167</td>
+		<td>
+			<a href="https://github.com/hashes02">
+				<img src="https://avatars.githubusercontent.com/u/55350225?s=72&u=6217a1bc26a7e976bb3329fe30849d18fcd94a94&v=4" width="24" alt="Avatar of hashes02"> hashes02
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hashes02">Copy rank badge</a><br/>
+			HASHES
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>19</td>
+	</tr>
+	<tr>
+		<td>168</td>
 		<td>
 			<a href="https://github.com/kolity">
 				<img src="https://avatars.githubusercontent.com/u/252679?s=72&u=ee17b683f185cf02f67d2f1a5a08027aab998a51&v=4" width="24" alt="Avatar of kolity"> kolity
@@ -2122,46 +2291,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>18</td>
 	</tr>
 	<tr>
-		<td>156</td>
+		<td>169</td>
 		<td>
-			<a href="https://github.com/MoosaSharwaan">
-				<img src="https://avatars.githubusercontent.com/u/213915731?s=72&u=d532e7c4f742e75e652ffba7dc688476ee1fa5cf&v=4" width="24" alt="Avatar of MoosaSharwaan"> MoosaSharwaan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#MoosaSharwaan">Copy rank badge</a><br/>
-			MSharwaan
+			<a href="https://github.com/NasrullaAmeen">
+				<img src="https://avatars.githubusercontent.com/u/122364662?s=72&u=a32a61f84d75661eb35aff54c9f3d3c34e9d7422&v=4" width="24" alt="Avatar of NasrullaAmeen"> NasrullaAmeen
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#NasrullaAmeen">Copy rank badge</a><br/>
+			Nasrulla ameen
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>17</td>
+		<td>Male', Rep of Maldives</td>
+		<td>18</td>
 	</tr>
 	<tr>
-		<td>157</td>
-		<td>
-			<a href="https://github.com/mohamed-humaam">
-				<img src="https://avatars.githubusercontent.com/u/56443384?s=72&u=4193635d61631be59fbfd7c21e39366a2a6e775a&v=4" width="24" alt="Avatar of mohamed-humaam"> mohamed-humaam
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohamed-humaam">Copy rank badge</a><br/>
-			Mohamed Humaam Athif
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>17</td>
-	</tr>
-	<tr>
-		<td>158</td>
-		<td>
-			<a href="https://github.com/aawim">
-				<img src="https://avatars.githubusercontent.com/u/16396142?s=72&v=4" width="24" alt="Avatar of aawim"> aawim
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#aawim">Copy rank badge</a><br/>
-			Ahmed Sharieph
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>17</td>
-	</tr>
-	<tr>
-		<td>159</td>
+		<td>170</td>
 		<td>
 			<a href="https://github.com/hasethakuru">
 				<img src="https://avatars.githubusercontent.com/u/51480257?s=72&u=77fc9e829246dc1e530e72db64301494bac995aa&v=4" width="24" alt="Avatar of hasethakuru"> hasethakuru
@@ -2174,20 +2317,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>160</td>
+		<td>171</td>
 		<td>
-			<a href="https://github.com/pixelatedpic">
-				<img src="https://avatars.githubusercontent.com/u/6084021?s=72&u=22887e9741e6c0c2dd7fadb4bee33c9e99bd8388&v=4" width="24" alt="Avatar of pixelatedpic"> pixelatedpic
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#pixelatedpic">Copy rank badge</a><br/>
-			Mohamed Afzal
+			<a href="https://github.com/leewan-09">
+				<img src="https://avatars.githubusercontent.com/u/60838584?s=72&u=b1db4455d64182b1f3cca7c84a32b875ac7440a0&v=4" width="24" alt="Avatar of leewan-09"> leewan-09
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#leewan-09">Copy rank badge</a><br/>
+			Leewan
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/leewan98">leewan98</a></td>
 		<td>Maldives</td>
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>161</td>
+		<td>172</td>
+		<td>
+			<a href="https://github.com/Abaans">
+				<img src="https://avatars.githubusercontent.com/u/68607600?s=72&u=0181b5b18302ea51da6ff45b7913695ddcf29c1c&v=4" width="24" alt="Avatar of Abaans"> Abaans
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Abaans">Copy rank badge</a><br/>
+			Stevu
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/mohamed_abaan">mohamed_abaan</a></td>
+		<td>Maldives</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>173</td>
 		<td>
 			<a href="https://github.com/yorfmeister69">
 				<img src="https://avatars.githubusercontent.com/u/34943866?s=72&v=4" width="24" alt="Avatar of yorfmeister69"> yorfmeister69
@@ -2200,7 +2356,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>162</td>
+		<td>174</td>
 		<td>
 			<a href="https://github.com/ahmedazhan">
 				<img src="https://avatars.githubusercontent.com/u/3864673?s=72&u=d74eedfa7c444b18c8946bb71233328d4d98c2d8&v=4" width="24" alt="Avatar of ahmedazhan"> ahmedazhan
@@ -2213,20 +2369,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>163</td>
-		<td>
-			<a href="https://github.com/Rifu-gif">
-				<img src="https://avatars.githubusercontent.com/u/216264742?s=72&u=3c2b7c045dfbe96ed96eb08325b697bf41b94e01&v=4" width="24" alt="Avatar of Rifu-gif"> Rifu-gif
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Rifu-gif">Copy rank badge</a><br/>
-			Rifga
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>16</td>
-	</tr>
-	<tr>
-		<td>164</td>
+		<td>175</td>
 		<td>
 			<a href="https://github.com/Shahyru">
 				<img src="https://avatars.githubusercontent.com/u/92292396?s=72&u=4e060a26c99960b566ab8945a9607b94233fc56f&v=4" width="24" alt="Avatar of Shahyru"> Shahyru
@@ -2239,33 +2382,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>165</td>
+		<td>176</td>
 		<td>
-			<a href="https://github.com/HassanIyan">
-				<img src="https://avatars.githubusercontent.com/u/91829864?s=72&u=152da3067e9e96faf2b239887388358dc8ca48b9&v=4" width="24" alt="Avatar of HassanIyan"> HassanIyan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#HassanIyan">Copy rank badge</a><br/>
-			Hassan Iyan Abdul Raheem
+			<a href="https://github.com/Adamwaheed">
+				<img src="https://avatars.githubusercontent.com/u/677368?s=72&u=9d5beff4fa223843dc7556b807078fe811565887&v=4" width="24" alt="Avatar of Adamwaheed"> Adamwaheed
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Adamwaheed">Copy rank badge</a><br/>
+			Adam
 		</td>
-		<td>Coffee Dev Pvt Ltd<br/></td>
-		<td><a href="https://twitter.com/h_iyaaan">h_iyaaan</a></td>
+		<td>@hellowoldmv @pension  </td>
+		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>16</td>
+		<td>15</td>
 	</tr>
 	<tr>
-		<td>166</td>
-		<td>
-			<a href="https://github.com/RiyazMansoor">
-				<img src="https://avatars.githubusercontent.com/u/8048540?s=72&v=4" width="24" alt="Avatar of RiyazMansoor"> RiyazMansoor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#RiyazMansoor">Copy rank badge</a><br/>
-			Riyaz Mansoor
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/RiyazMansoor">RiyazMansoor</a></td>
-		<td>Maldives</td>
-		<td>16</td>
-	</tr>
-	<tr>
-		<td>167</td>
+		<td>177</td>
 		<td>
 			<a href="https://github.com/naaih">
 				<img src="https://avatars.githubusercontent.com/u/24250947?s=72&u=f897dfb8c599b1cef53158ea0b4fdec51a705d45&v=4" width="24" alt="Avatar of naaih"> naaih
@@ -2278,59 +2408,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>15</td>
 	</tr>
 	<tr>
-		<td>168</td>
+		<td>178</td>
 		<td>
-			<a href="https://github.com/sarfarax">
-				<img src="https://avatars.githubusercontent.com/u/1643426?s=72&v=4" width="24" alt="Avatar of sarfarax"> sarfarax
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#sarfarax">Copy rank badge</a><br/>
-			Sarey
+			<a href="https://github.com/mfauzaanshareef">
+				<img src="https://avatars.githubusercontent.com/u/149896461?s=72&v=4" width="24" alt="Avatar of mfauzaanshareef"> mfauzaanshareef
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mfauzaanshareef">Copy rank badge</a><br/>
+			Fauzaan Shareef
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>169</td>
-		<td>
-			<a href="https://github.com/FireNarky">
-				<img src="https://avatars.githubusercontent.com/u/82767554?s=72&u=2ae2c2ed22c4223c4310ce545ed7fb399e233867&v=4" width="24" alt="Avatar of FireNarky"> FireNarky
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#FireNarky">Copy rank badge</a><br/>
-			Naais Mohamed
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male' Maldives</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>170</td>
-		<td>
-			<a href="https://github.com/Zobex">
-				<img src="https://avatars.githubusercontent.com/u/131141586?s=72&v=4" width="24" alt="Avatar of Zobex"> Zobex
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Zobex">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
+		<td>Lumentics </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>15</td>
 	</tr>
 	<tr>
-		<td>171</td>
-		<td>
-			<a href="https://github.com/muawwaz">
-				<img src="https://avatars.githubusercontent.com/u/5165168?s=72&u=f7f9aa72382d718ccacc0bc3bb474167d7771ab0&v=4" width="24" alt="Avatar of muawwaz"> muawwaz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#muawwaz">Copy rank badge</a><br/>
-			Muawwaz
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/muawwaz">muawwaz</a></td>
-		<td>Maldives</td>
-		<td>14</td>
-	</tr>
-	<tr>
-		<td>172</td>
+		<td>179</td>
 		<td>
 			<a href="https://github.com/lizumebrahim">
 				<img src="https://avatars.githubusercontent.com/u/170299915?s=72&u=444a072719b254b2a3c7625a624daf33bb14f10b&v=4" width="24" alt="Avatar of lizumebrahim"> lizumebrahim
@@ -2343,7 +2434,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>14</td>
 	</tr>
 	<tr>
-		<td>173</td>
+		<td>180</td>
 		<td>
 			<a href="https://github.com/0mns">
 				<img src="https://avatars.githubusercontent.com/u/38424856?s=72&u=110e3a1be811a00f20a17191913963c32e4945ed&v=4" width="24" alt="Avatar of 0mns"> 0mns
@@ -2356,20 +2447,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>14</td>
 	</tr>
 	<tr>
-		<td>174</td>
-		<td>
-			<a href="https://github.com/mfauzaanshareef">
-				<img src="https://avatars.githubusercontent.com/u/149896461?s=72&v=4" width="24" alt="Avatar of mfauzaanshareef"> mfauzaanshareef
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mfauzaanshareef">Copy rank badge</a><br/>
-			Fauzaan Shareef
-		</td>
-		<td>Lumentics </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>14</td>
-	</tr>
-	<tr>
-		<td>175</td>
+		<td>181</td>
 		<td>
 			<a href="https://github.com/aliziyad">
 				<img src="https://avatars.githubusercontent.com/u/54769551?s=72&v=4" width="24" alt="Avatar of aliziyad"> aliziyad
@@ -2382,7 +2460,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>14</td>
 	</tr>
 	<tr>
-		<td>176</td>
+		<td>182</td>
 		<td>
 			<a href="https://github.com/mohamedzahir-cloud">
 				<img src="https://avatars.githubusercontent.com/u/279412240?s=72&u=7aa59746541ebaaccba67e717a9b1e1c3a2eafe7&v=4" width="24" alt="Avatar of mohamedzahir-cloud"> mohamedzahir-cloud
@@ -2395,7 +2473,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>14</td>
 	</tr>
 	<tr>
-		<td>177</td>
+		<td>183</td>
+		<td>
+			<a href="https://github.com/pixelatedpic">
+				<img src="https://avatars.githubusercontent.com/u/6084021?s=72&u=22887e9741e6c0c2dd7fadb4bee33c9e99bd8388&v=4" width="24" alt="Avatar of pixelatedpic"> pixelatedpic
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#pixelatedpic">Copy rank badge</a><br/>
+			Mohamed Afzal
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>13</td>
+	</tr>
+	<tr>
+		<td>184</td>
+		<td>
+			<a href="https://github.com/rayandevs">
+				<img src="https://avatars.githubusercontent.com/u/226580860?s=72&u=2f67247db7e43d675e0165492bea2df8c357d424&v=4" width="24" alt="Avatar of rayandevs"> rayandevs
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#rayandevs">Copy rank badge</a><br/>
+			Rayan
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>13</td>
+	</tr>
+	<tr>
+		<td>185</td>
 		<td>
 			<a href="https://github.com/UnkindledAshy">
 				<img src="https://avatars.githubusercontent.com/u/64791413?s=72&u=414ec384073d59327bb7ff78052d118e3523e694&v=4" width="24" alt="Avatar of UnkindledAshy"> UnkindledAshy
@@ -2408,7 +2512,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>13</td>
 	</tr>
 	<tr>
-		<td>178</td>
+		<td>186</td>
 		<td>
 			<a href="https://github.com/Maisstori">
 				<img src="https://avatars.githubusercontent.com/u/99835837?s=72&u=78045992d915294ba421b4353771baa39fb84b51&v=4" width="24" alt="Avatar of Maisstori"> Maisstori
@@ -2421,46 +2525,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>13</td>
 	</tr>
 	<tr>
-		<td>179</td>
+		<td>187</td>
 		<td>
-			<a href="https://github.com/hammaadhrasheedh">
-				<img src="https://avatars.githubusercontent.com/u/28826211?s=72&u=89e5b00c8b50730e9c823816fca3bd5cf5f74e8e&v=4" width="24" alt="Avatar of hammaadhrasheedh"> hammaadhrasheedh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hammaadhrasheedh">Copy rank badge</a><br/>
-			Hammaadh Rasheedh
-		</td>
-		<td>Loopcraft </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>12</td>
-	</tr>
-	<tr>
-		<td>180</td>
-		<td>
-			<a href="https://github.com/Abaans">
-				<img src="https://avatars.githubusercontent.com/u/68607600?s=72&u=0181b5b18302ea51da6ff45b7913695ddcf29c1c&v=4" width="24" alt="Avatar of Abaans"> Abaans
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Abaans">Copy rank badge</a><br/>
-			Stevu
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mohamed_abaan">mohamed_abaan</a></td>
-		<td>Maldives</td>
-		<td>12</td>
-	</tr>
-	<tr>
-		<td>181</td>
-		<td>
-			<a href="https://github.com/hussainabeer">
-				<img src="https://avatars.githubusercontent.com/u/50265892?s=72&u=b51c6836c1dfc1e9d6faee29b97be28f71bded1d&v=4" width="24" alt="Avatar of hussainabeer"> hussainabeer
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hussainabeer">Copy rank badge</a><br/>
-			Hussain Abeer
+			<a href="https://github.com/Roak-kenandy">
+				<img src="https://avatars.githubusercontent.com/u/177513834?s=72&u=7b3705babfdfc41f19f1745df691c16c378241c9&v=4" width="24" alt="Avatar of Roak-kenandy"> Roak-kenandy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Roak-kenandy">Copy rank badge</a><br/>
+			Roak Kennady
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>12</td>
+		<td>13</td>
 	</tr>
 	<tr>
-		<td>182</td>
+		<td>188</td>
 		<td>
 			<a href="https://github.com/samynmhd">
 				<img src="https://avatars.githubusercontent.com/u/13913227?s=72&u=e955cc9915d16b53545eb791fd7f65b9684ae308&v=4" width="24" alt="Avatar of samynmhd"> samynmhd
@@ -2473,7 +2551,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>12</td>
 	</tr>
 	<tr>
-		<td>183</td>
+		<td>189</td>
 		<td>
 			<a href="https://github.com/waddey">
 				<img src="https://avatars.githubusercontent.com/u/2647118?s=72&u=f21e123d5e981bfdca539a669273e285b782e540&v=4" width="24" alt="Avatar of waddey"> waddey
@@ -2486,33 +2564,85 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>12</td>
 	</tr>
 	<tr>
-		<td>184</td>
+		<td>190</td>
 		<td>
-			<a href="https://github.com/leewan-09">
-				<img src="https://avatars.githubusercontent.com/u/60838584?s=72&u=b1db4455d64182b1f3cca7c84a32b875ac7440a0&v=4" width="24" alt="Avatar of leewan-09"> leewan-09
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#leewan-09">Copy rank badge</a><br/>
-			Leewan
+			<a href="https://github.com/Zobex">
+				<img src="https://avatars.githubusercontent.com/u/131141586?s=72&v=4" width="24" alt="Avatar of Zobex"> Zobex
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Zobex">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/leewan98">leewan98</a></td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>12</td>
+	</tr>
+	<tr>
+		<td>191</td>
+		<td>
+			<a href="https://github.com/buchajmal">
+				<img src="https://avatars.githubusercontent.com/u/15813936?s=72&v=4" width="24" alt="Avatar of buchajmal"> buchajmal
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#buchajmal">Copy rank badge</a><br/>
+			Bucha Ajmal
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Male', Maldives</td>
+		<td>12</td>
+	</tr>
+	<tr>
+		<td>192</td>
+		<td>
+			<a href="https://github.com/ayol377">
+				<img src="https://avatars.githubusercontent.com/u/73424845?s=72&u=5339a18345c5c492708f3ff07453f53d4caaf5cf&v=4" width="24" alt="Avatar of ayol377"> ayol377
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ayol377">Copy rank badge</a><br/>
+			Ayaal Ali
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>12</td>
+	</tr>
+	<tr>
+		<td>193</td>
+		<td>
+			<a href="https://github.com/RiyazMansoor">
+				<img src="https://avatars.githubusercontent.com/u/8048540?s=72&v=4" width="24" alt="Avatar of RiyazMansoor"> RiyazMansoor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#RiyazMansoor">Copy rank badge</a><br/>
+			Riyaz Mansoor
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/RiyazMansoor">RiyazMansoor</a></td>
+		<td>Maldives</td>
+		<td>12</td>
+	</tr>
+	<tr>
+		<td>194</td>
+		<td>
+			<a href="https://github.com/Z3d0X">
+				<img src="https://avatars.githubusercontent.com/u/75579178?s=72&v=4" width="24" alt="Avatar of Z3d0X"> Z3d0X
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Z3d0X">Copy rank badge</a><br/>
+			ZedoX
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Z3d0X">Z3d0X</a></td>
 		<td>Maldives</td>
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>185</td>
+		<td>195</td>
 		<td>
-			<a href="https://github.com/joodh999">
-				<img src="https://avatars.githubusercontent.com/u/43510882?s=72&u=1acdbd4031aefb7582dbf0ea5fdf7eaed88490a9&v=4" width="24" alt="Avatar of joodh999"> joodh999
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#joodh999">Copy rank badge</a><br/>
-			Joodh999
+			<a href="https://github.com/byytelope">
+				<img src="https://avatars.githubusercontent.com/u/23423842?s=72&u=5267151743de35ee517d422a988febab9aa09e2c&v=4" width="24" alt="Avatar of byytelope"> byytelope
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#byytelope">Copy rank badge</a><br/>
+			Mohamed Shadhaan
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>maldives</td>
+		<td>@stoneoceanorg  </td>
+		<td><a href="https://twitter.com/byytelope">byytelope</a></td>
+		<td>Hithadhoo, Addu City, Maldives</td>
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>186</td>
+		<td>196</td>
 		<td>
 			<a href="https://github.com/modemir00">
 				<img src="https://avatars.githubusercontent.com/u/114283833?s=72&u=4cf3333ccb7202c56b1c060bc8851afe0971e528&v=4" width="24" alt="Avatar of modemir00"> modemir00
@@ -2525,20 +2655,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>187</td>
-		<td>
-			<a href="https://github.com/ayol377">
-				<img src="https://avatars.githubusercontent.com/u/73424845?s=72&u=5339a18345c5c492708f3ff07453f53d4caaf5cf&v=4" width="24" alt="Avatar of ayol377"> ayol377
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ayol377">Copy rank badge</a><br/>
-			Ayaal Ali
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>11</td>
-	</tr>
-	<tr>
-		<td>188</td>
+		<td>197</td>
 		<td>
 			<a href="https://github.com/ShamR9">
 				<img src="https://avatars.githubusercontent.com/u/99185526?s=72&u=883ce716a2363a87604f54f8de66998e9e766193&v=4" width="24" alt="Avatar of ShamR9"> ShamR9
@@ -2551,7 +2668,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>189</td>
+		<td>198</td>
 		<td>
 			<a href="https://github.com/nawaamv">
 				<img src="https://avatars.githubusercontent.com/u/189785512?s=72&v=4" width="24" alt="Avatar of nawaamv"> nawaamv
@@ -2564,20 +2681,59 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>190</td>
+		<td>199</td>
 		<td>
-			<a href="https://github.com/xihuny">
-				<img src="https://avatars.githubusercontent.com/u/16811618?s=72&u=eca65f55197477b6d9cc6851f2ab78d9e15287ce&v=4" width="24" alt="Avatar of xihuny"> xihuny
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xihuny">Copy rank badge</a><br/>
-			Ali
+			<a href="https://github.com/muawwaz">
+				<img src="https://avatars.githubusercontent.com/u/5165168?s=72&u=f7f9aa72382d718ccacc0bc3bb474167d7771ab0&v=4" width="24" alt="Avatar of muawwaz"> muawwaz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#muawwaz">Copy rank badge</a><br/>
+			Muawwaz
 		</td>
-		<td>@devoup-mv </td>
-		<td><a href="https://twitter.com/xihny">xihny</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/muawwaz">muawwaz</a></td>
 		<td>Maldives</td>
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>191</td>
+		<td>200</td>
+		<td>
+			<a href="https://github.com/menixator">
+				<img src="https://avatars.githubusercontent.com/u/3684951?s=72&u=85cb320a0a7736a4eafc73bde8d818e2aaeb272b&v=4" width="24" alt="Avatar of menixator"> menixator
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#menixator">Copy rank badge</a><br/>
+			miljau
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>10</td>
+	</tr>
+	<tr>
+		<td>201</td>
+		<td>
+			<a href="https://github.com/hussainabeer">
+				<img src="https://avatars.githubusercontent.com/u/50265892?s=72&u=b51c6836c1dfc1e9d6faee29b97be28f71bded1d&v=4" width="24" alt="Avatar of hussainabeer"> hussainabeer
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hussainabeer">Copy rank badge</a><br/>
+			Hussain Abeer
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>10</td>
+	</tr>
+	<tr>
+		<td>202</td>
+		<td>
+			<a href="https://github.com/Sadheedh">
+				<img src="https://avatars.githubusercontent.com/u/56693550?s=72&u=9f2d7e8aaa4785984aaed68bc783967d2b719256&v=4" width="24" alt="Avatar of Sadheedh"> Sadheedh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Sadheedh">Copy rank badge</a><br/>
+			Hussain Sadheedh
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>10</td>
+	</tr>
+	<tr>
+		<td>203</td>
 		<td>
 			<a href="https://github.com/tatsiana1982">
 				<img src="https://avatars.githubusercontent.com/u/237817089?s=72&u=7a6388d6d97aa1970566e3f04f686c999d99892f&v=4" width="24" alt="Avatar of tatsiana1982"> tatsiana1982
@@ -2590,20 +2746,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>192</td>
+		<td>204</td>
 		<td>
-			<a href="https://github.com/hanyfu">
-				<img src="https://avatars.githubusercontent.com/u/3472014?s=72&u=af6ce7e64a9044008c73bb134c9dae3e78541aec&v=4" width="24" alt="Avatar of hanyfu"> hanyfu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hanyfu">Copy rank badge</a><br/>
-			Mohamed Haneef
+			<a href="https://github.com/thoahahassan">
+				<img src="https://avatars.githubusercontent.com/u/125342434?s=72&v=4" width="24" alt="Avatar of thoahahassan"> thoahahassan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#thoahahassan">Copy rank badge</a><br/>
+			Thoaha Hassan
 		</td>
-		<td>Www.hanyfu.com </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Male,Maldives</td>
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>193</td>
+		<td>205</td>
 		<td>
 			<a href="https://github.com/MohamedIyadh">
 				<img src="https://avatars.githubusercontent.com/u/62558436?s=72&v=4" width="24" alt="Avatar of MohamedIyadh"> MohamedIyadh
@@ -2616,7 +2772,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>194</td>
+		<td>206</td>
 		<td>
 			<a href="https://github.com/Tuna87">
 				<img src="https://avatars.githubusercontent.com/u/159624384?s=72&v=4" width="24" alt="Avatar of Tuna87"> Tuna87
@@ -2629,7 +2785,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>195</td>
+		<td>207</td>
 		<td>
 			<a href="https://github.com/arunvvijayan">
 				<img src="https://avatars.githubusercontent.com/u/91279720?s=72&u=fcf38ad23f0fa602d9a52071cb7e3e14566a5a79&v=4" width="24" alt="Avatar of arunvvijayan"> arunvvijayan
@@ -2642,7 +2798,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>196</td>
+		<td>208</td>
 		<td>
 			<a href="https://github.com/Isaag1982">
 				<img src="https://avatars.githubusercontent.com/u/187452020?s=72&u=c861027fcd9cfbd459b53a457b3e80509dd55b6e&v=4" width="24" alt="Avatar of Isaag1982"> Isaag1982
@@ -2655,46 +2811,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>197</td>
-		<td>
-			<a href="https://github.com/samaahmukhthar">
-				<img src="https://avatars.githubusercontent.com/u/52910895?s=72&v=4" width="24" alt="Avatar of samaahmukhthar"> samaahmukhthar
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#samaahmukhthar">Copy rank badge</a><br/>
-			Samaah Mukhthar
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
-		<td>10</td>
-	</tr>
-	<tr>
-		<td>198</td>
-		<td>
-			<a href="https://github.com/Z3d0X">
-				<img src="https://avatars.githubusercontent.com/u/75579178?s=72&v=4" width="24" alt="Avatar of Z3d0X"> Z3d0X
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Z3d0X">Copy rank badge</a><br/>
-			ZedoX
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Z3d0X">Z3d0X</a></td>
-		<td>Maldives</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>199</td>
-		<td>
-			<a href="https://github.com/Anjum9694">
-				<img src="https://avatars.githubusercontent.com/u/31078090?s=72&u=dffd7e6171936be059c67a3c3c0ce08a5eaaa0c1&v=4" width="24" alt="Avatar of Anjum9694"> Anjum9694
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Anjum9694">Copy rank badge</a><br/>
-			Anjum9694
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male' Maldives</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>200</td>
+		<td>209</td>
 		<td>
 			<a href="https://github.com/MohamedSibaaq">
 				<img src="https://avatars.githubusercontent.com/u/57758632?s=72&u=bc3dfa923b2a745d786b762fa6fcca97474f04fa&v=4" width="24" alt="Avatar of MohamedSibaaq"> MohamedSibaaq
@@ -2707,12 +2824,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>9</td>
 	</tr>
 	<tr>
-		<td>201</td>
+		<td>210</td>
 		<td>
-			<a href="https://github.com/poisonshell">
-				<img src="https://avatars.githubusercontent.com/u/3797278?s=72&v=4" width="24" alt="Avatar of poisonshell"> poisonshell
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#poisonshell">Copy rank badge</a><br/>
-			aMMu
+			<a href="https://github.com/shahjaufar">
+				<img src="https://avatars.githubusercontent.com/u/717113?s=72&v=4" width="24" alt="Avatar of shahjaufar"> shahjaufar
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shahjaufar">Copy rank badge</a><br/>
+			Hussain Shah Jaufar
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -2720,7 +2837,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>9</td>
 	</tr>
 	<tr>
-		<td>202</td>
+		<td>211</td>
 		<td>
 			<a href="https://github.com/Rahma765">
 				<img src="https://avatars.githubusercontent.com/u/125785957?s=72&u=2937fd129853a44289c41982edb09587d810e323&v=4" width="24" alt="Avatar of Rahma765"> Rahma765
@@ -2733,20 +2850,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>9</td>
 	</tr>
 	<tr>
-		<td>203</td>
-		<td>
-			<a href="https://github.com/Enxyphered">
-				<img src="https://avatars.githubusercontent.com/u/13829948?s=72&u=d323f088a806178db5d95f8afc851399859e4fba&v=4" width="24" alt="Avatar of Enxyphered"> Enxyphered
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Enxyphered">Copy rank badge</a><br/>
-			Ahmed Shaamil
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>204</td>
+		<td>212</td>
 		<td>
 			<a href="https://github.com/mdforhadreza-bd">
 				<img src="https://avatars.githubusercontent.com/u/311747640?s=72&u=452d8517028553e324510e8e839de8b821120f38&v=4" width="24" alt="Avatar of mdforhadreza-bd"> mdforhadreza-bd
@@ -2759,38 +2863,38 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>9</td>
 	</tr>
 	<tr>
-		<td>205</td>
+		<td>213</td>
 		<td>
-			<a href="https://github.com/shahydlegacyofficial-creator">
-				<img src="https://avatars.githubusercontent.com/u/293713553?s=72&u=6945fcb1df1995d041e7b9dd5387b57be0c37f65&v=4" width="24" alt="Avatar of shahydlegacyofficial-creator"> shahydlegacyofficial-creator
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shahydlegacyofficial-creator">Copy rank badge</a><br/>
-			Shahyd Legacy
+			<a href="https://github.com/ikreyms">
+				<img src="https://avatars.githubusercontent.com/u/89922794?s=72&v=4" width="24" alt="Avatar of ikreyms"> ikreyms
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ikreyms">Copy rank badge</a><br/>
+			Mohamed Ikram
 		</td>
-		<td>Legacy Studios </td>
-		<td><a href="https://twitter.com/shahydlegacy">shahydlegacy</a></td>
-		<td>Maldives</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ikreyms">ikreyms</a></td>
+		<td>Maale, Maldives</td>
 		<td>9</td>
 	</tr>
 	<tr>
-		<td>206</td>
+		<td>214</td>
 		<td>
-			<a href="https://github.com/fazofazaal">
-				<img src="https://avatars.githubusercontent.com/u/24852995?s=72&u=326d66fef14d06abbd3bc777e74ce863a7c334ce&v=4" width="24" alt="Avatar of fazofazaal"> fazofazaal
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fazofazaal">Copy rank badge</a><br/>
-			Hussain Fazaal
+			<a href="https://github.com/amambe">
+				<img src="https://avatars.githubusercontent.com/u/55146802?s=72&u=8d32969785d8ac177e785995491011783308cfe5&v=4" width="24" alt="Avatar of amambe"> amambe
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#amambe">Copy rank badge</a><br/>
+			Ahmed Aman Ibrahim
 		</td>
-		<td>@tradenetcorp  </td>
-		<td><a href="https://twitter.com/fazofazaal">fazofazaal</a></td>
-		<td>Malé, Maldives</td>
+		<td>Loopcraft </td>
+		<td>No Twitter Username</td>
+		<td>Male', Maldives</td>
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>207</td>
+		<td>215</td>
 		<td>
-			<a href="https://github.com/thoaif">
-				<img src="https://avatars.githubusercontent.com/u/20909409?s=72&u=fb95b9d0dac0b85803fedf2f99a31d5167ea0bef&v=4" width="24" alt="Avatar of thoaif"> thoaif
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#thoaif">Copy rank badge</a><br/>
-			Ibrahim Thoaif Ahmed
+			<a href="https://github.com/Aisha1098">
+				<img src="https://avatars.githubusercontent.com/u/112175138?s=72&u=5dae3a531f5474b5ddde3ad1b886c0526be46cfa&v=4" width="24" alt="Avatar of Aisha1098"> Aisha1098
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Aisha1098">Copy rank badge</a><br/>
+			Aishath Suha
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -2798,20 +2902,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>208</td>
+		<td>216</td>
 		<td>
-			<a href="https://github.com/dhirimetaa">
-				<img src="https://avatars.githubusercontent.com/u/38581995?s=72&u=6ae91825dfcf1e60790c250f9aaed806107d6223&v=4" width="24" alt="Avatar of dhirimetaa"> dhirimetaa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhirimetaa">Copy rank badge</a><br/>
-			Dhirimetaa
+			<a href="https://github.com/HassanIyan">
+				<img src="https://avatars.githubusercontent.com/u/91829864?s=72&u=152da3067e9e96faf2b239887388358dc8ca48b9&v=4" width="24" alt="Avatar of HassanIyan"> HassanIyan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#HassanIyan">Copy rank badge</a><br/>
+			Hassan Iyan Abdul Raheem
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td>Coffee Dev Pvt Ltd<br/></td>
+		<td><a href="https://twitter.com/h_iyaaan">h_iyaaan</a></td>
 		<td>Maldives</td>
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>209</td>
+		<td>217</td>
 		<td>
 			<a href="https://github.com/Shahdhan">
 				<img src="https://avatars.githubusercontent.com/u/147442842?s=72&u=cf40b180b047fe99e9a37a7cb143a5aab9d29e30&v=4" width="24" alt="Avatar of Shahdhan"> Shahdhan
@@ -2824,7 +2928,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>210</td>
+		<td>218</td>
 		<td>
 			<a href="https://github.com/shaffan09">
 				<img src="https://avatars.githubusercontent.com/u/79358793?s=72&u=9511992af708c30d95e3041dc8bbe0f197cac86e&v=4" width="24" alt="Avatar of shaffan09"> shaffan09
@@ -2837,20 +2941,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>211</td>
-		<td>
-			<a href="https://github.com/musabshareef">
-				<img src="https://avatars.githubusercontent.com/u/8591554?s=72&u=09e99ddfe8d1fc161ba65ac40dd9c46d993b17f9&v=4" width="24" alt="Avatar of musabshareef"> musabshareef
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#musabshareef">Copy rank badge</a><br/>
-			Musab Shareef
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/SharpGuru">SharpGuru</a></td>
-		<td>Maldives</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>212</td>
+		<td>219</td>
 		<td>
 			<a href="https://github.com/pabotikinvestment">
 				<img src="https://avatars.githubusercontent.com/u/327640462?s=72&u=359d096a8c589d7aabc59ccd5e799c9c96369300&v=4" width="24" alt="Avatar of pabotikinvestment"> pabotikinvestment
@@ -2863,7 +2954,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>213</td>
+		<td>220</td>
 		<td>
 			<a href="https://github.com/BahyTheDev">
 				<img src="https://avatars.githubusercontent.com/u/97871059?s=72&u=effc0bf64230581dbdfa5ef528ebf611223a44c0&v=4" width="24" alt="Avatar of BahyTheDev"> BahyTheDev
@@ -2876,20 +2967,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>214</td>
+		<td>221</td>
 		<td>
-			<a href="https://github.com/Roak-kenandy">
-				<img src="https://avatars.githubusercontent.com/u/177513834?s=72&u=7b3705babfdfc41f19f1745df691c16c378241c9&v=4" width="24" alt="Avatar of Roak-kenandy"> Roak-kenandy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Roak-kenandy">Copy rank badge</a><br/>
-			Roak Kennady
+			<a href="https://github.com/greworm">
+				<img src="https://avatars.githubusercontent.com/u/13983346?s=72&u=22f116ea8abe4c3f223a8d5dd2dd8f63a43a9119&v=4" width="24" alt="Avatar of greworm"> greworm
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#greworm">Copy rank badge</a><br/>
+			Grey Worm
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>maldives / male'</td>
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>215</td>
+		<td>222</td>
 		<td>
 			<a href="https://github.com/a293546-maker">
 				<img src="https://avatars.githubusercontent.com/u/312864386?s=72&u=58769164bfcea79a01b5085af8e5de19525dd37f&v=4" width="24" alt="Avatar of a293546-maker"> a293546-maker
@@ -2902,20 +2993,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>216</td>
-		<td>
-			<a href="https://github.com/fathihfaiz">
-				<img src="https://avatars.githubusercontent.com/u/37175747?s=72&v=4" width="24" alt="Avatar of fathihfaiz"> fathihfaiz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fathihfaiz">Copy rank badge</a><br/>
-			Ahmed Fathih Faiz
-		</td>
-		<td>@hdfc </td>
-		<td>No Twitter Username</td>
-		<td>Male' City, Maldives</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>217</td>
+		<td>223</td>
 		<td>
 			<a href="https://github.com/nazan">
 				<img src="https://avatars.githubusercontent.com/u/683005?s=72&v=4" width="24" alt="Avatar of nazan"> nazan
@@ -2928,7 +3006,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>218</td>
+		<td>224</td>
 		<td>
 			<a href="https://github.com/aboobakurusuheyl">
 				<img src="https://avatars.githubusercontent.com/u/29430273?s=72&v=4" width="24" alt="Avatar of aboobakurusuheyl"> aboobakurusuheyl
@@ -2941,7 +3019,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>219</td>
+		<td>225</td>
 		<td>
 			<a href="https://github.com/LyshaJaufar">
 				<img src="https://avatars.githubusercontent.com/u/63420202?s=72&u=54be17ef8d28d804dd3468d350266b96296c2511&v=4" width="24" alt="Avatar of LyshaJaufar"> LyshaJaufar
@@ -2954,7 +3032,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>220</td>
+		<td>226</td>
 		<td>
 			<a href="https://github.com/shiham">
 				<img src="https://avatars.githubusercontent.com/u/2444752?s=72&u=6fb1c5eaf6309a220dc2200bf456e0d3e99723ac&v=4" width="24" alt="Avatar of shiham"> shiham
@@ -2967,7 +3045,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>221</td>
+		<td>227</td>
 		<td>
 			<a href="https://github.com/wuksoy">
 				<img src="https://avatars.githubusercontent.com/u/26558536?s=72&v=4" width="24" alt="Avatar of wuksoy"> wuksoy
@@ -2980,7 +3058,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>222</td>
+		<td>228</td>
 		<td>
 			<a href="https://github.com/mahujoomhussain-alt">
 				<img src="https://avatars.githubusercontent.com/u/228360746?s=72&u=218838edde9cde827c6480aa056ca818de3437dd&v=4" width="24" alt="Avatar of mahujoomhussain-alt"> mahujoomhussain-alt
@@ -2993,7 +3071,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>223</td>
+		<td>229</td>
+		<td>
+			<a href="https://github.com/hanyfu">
+				<img src="https://avatars.githubusercontent.com/u/3472014?s=72&u=af6ce7e64a9044008c73bb134c9dae3e78541aec&v=4" width="24" alt="Avatar of hanyfu"> hanyfu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hanyfu">Copy rank badge</a><br/>
+			Mohamed Haneef
+		</td>
+		<td>Www.hanyfu.com </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>7</td>
+	</tr>
+	<tr>
+		<td>230</td>
 		<td>
 			<a href="https://github.com/muse2k21">
 				<img src="https://avatars.githubusercontent.com/u/118947783?s=72&u=3feb92d64a6c63aaa1b746c4b8e34a3c2b56aca7&v=4" width="24" alt="Avatar of muse2k21"> muse2k21
@@ -3006,33 +3097,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>224</td>
+		<td>231</td>
 		<td>
-			<a href="https://github.com/Adamwaheed">
-				<img src="https://avatars.githubusercontent.com/u/677368?s=72&u=9d5beff4fa223843dc7556b807078fe811565887&v=4" width="24" alt="Avatar of Adamwaheed"> Adamwaheed
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Adamwaheed">Copy rank badge</a><br/>
-			Adam
+			<a href="https://github.com/thoaif">
+				<img src="https://avatars.githubusercontent.com/u/20909409?s=72&u=7b98e4971a0d6935a411e51c71b9786397560483&v=4" width="24" alt="Avatar of thoaif"> thoaif
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#thoaif">Copy rank badge</a><br/>
+			Ibrahim Thoaif Ahmed
 		</td>
-		<td>@hellowoldmv @pension  </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>225</td>
+		<td>232</td>
 		<td>
-			<a href="https://github.com/DaniAsh551">
-				<img src="https://avatars.githubusercontent.com/u/20218355?s=72&u=86564abbe415486367a9c398ed49d97519b26490&v=4" width="24" alt="Avatar of DaniAsh551"> DaniAsh551
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#DaniAsh551">Copy rank badge</a><br/>
-			Dani
+			<a href="https://github.com/jaaahh">
+				<img src="https://avatars.githubusercontent.com/u/32325488?s=72&u=170d9c40282cd4a4073aa9f565374527c8d324f2&v=4" width="24" alt="Avatar of jaaahh"> jaaahh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#jaaahh">Copy rank badge</a><br/>
+			Jaah
 		</td>
-		<td>No Company</td>
+		<td>@urbanpiper  </td>
 		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
+		<td>Maldives</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>226</td>
+		<td>233</td>
 		<td>
 			<a href="https://github.com/rafahath-ibrahim">
 				<img src="https://avatars.githubusercontent.com/u/70164973?s=72&u=97433f166aded571614e5a860f34766d65534584&v=4" width="24" alt="Avatar of rafahath-ibrahim"> rafahath-ibrahim
@@ -3045,33 +3136,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>227</td>
+		<td>234</td>
 		<td>
-			<a href="https://github.com/afrazafey">
-				<img src="https://avatars.githubusercontent.com/u/60011066?s=72&u=ae590099edadeb9de9eb7aa8e5734dd0a947e493&v=4" width="24" alt="Avatar of afrazafey"> afrazafey
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#afrazafey">Copy rank badge</a><br/>
-			Ahmed Afraaz
+			<a href="https://github.com/dhirimetaa">
+				<img src="https://avatars.githubusercontent.com/u/38581995?s=72&u=6ae91825dfcf1e60790c250f9aaed806107d6223&v=4" width="24" alt="Avatar of dhirimetaa"> dhirimetaa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhirimetaa">Copy rank badge</a><br/>
+			Dhirimetaa
 		</td>
-		<td>Alozza </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>228</td>
+		<td>235</td>
 		<td>
-			<a href="https://github.com/fighcell">
-				<img src="https://avatars.githubusercontent.com/u/10566776?s=72&v=4" width="24" alt="Avatar of fighcell"> fighcell
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fighcell">Copy rank badge</a><br/>
-			Faisal
+			<a href="https://github.com/Mootss">
+				<img src="https://avatars.githubusercontent.com/u/75674471?s=72&u=254574fe4ba0f237f6baa0c04120e45f27f90986&v=4" width="24" alt="Avatar of Mootss"> Mootss
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Mootss">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>maldives</td>
+		<td>Maldives</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>229</td>
+		<td>236</td>
 		<td>
 			<a href="https://github.com/shrvn12120">
 				<img src="https://avatars.githubusercontent.com/u/57077347?s=72&u=6a5b82419d2d6f68dacd830fea09239c6fd92222&v=4" width="24" alt="Avatar of shrvn12120"> shrvn12120
@@ -3084,12 +3175,25 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>230</td>
+		<td>237</td>
 		<td>
-			<a href="https://github.com/Mootss">
-				<img src="https://avatars.githubusercontent.com/u/75674471?s=72&u=2b2fbd2fd99296d0f3e785eebf7713dbc1486c7b&v=4" width="24" alt="Avatar of Mootss"> Mootss
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Mootss">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/fighcell">
+				<img src="https://avatars.githubusercontent.com/u/10566776?s=72&v=4" width="24" alt="Avatar of fighcell"> fighcell
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#fighcell">Copy rank badge</a><br/>
+			Faisal
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>maldives</td>
+		<td>6</td>
+	</tr>
+	<tr>
+		<td>238</td>
+		<td>
+			<a href="https://github.com/AceNo9029">
+				<img src="https://avatars.githubusercontent.com/u/62338524?s=72&u=46860b956c9c5bf379fbf9173fb0825c127b5d9f&v=4" width="24" alt="Avatar of AceNo9029"> AceNo9029
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AceNo9029">Copy rank badge</a><br/>
+			Ace
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -3097,20 +3201,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>231</td>
+		<td>239</td>
 		<td>
-			<a href="https://github.com/AishathMusheera">
-				<img src="https://avatars.githubusercontent.com/u/148782092?s=72&v=4" width="24" alt="Avatar of AishathMusheera"> AishathMusheera
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AishathMusheera">Copy rank badge</a><br/>
-			MusheeraMusse
+			<a href="https://github.com/kalaiselvan-pj">
+				<img src="https://avatars.githubusercontent.com/u/147171038?s=72&u=453803d57fd57c1fa09804c315c45291b07e85bc&v=4" width="24" alt="Avatar of kalaiselvan-pj"> kalaiselvan-pj
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#kalaiselvan-pj">Copy rank badge</a><br/>
+			Kalaiselvan Pugazhenthi
 		</td>
-		<td>No Company</td>
+		<td>Medianet </td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Maldives </td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>232</td>
+		<td>240</td>
 		<td>
 			<a href="https://github.com/xahy">
 				<img src="https://avatars.githubusercontent.com/u/2995938?s=72&u=15839e13c09d12a1b3bbfa47ae83ab869c9d78bb&v=4" width="24" alt="Avatar of xahy"> xahy
@@ -3123,7 +3227,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>233</td>
+		<td>241</td>
+		<td>
+			<a href="https://github.com/glomyst">
+				<img src="https://avatars.githubusercontent.com/u/5370064?s=72&u=c2a64d4c28af3f2e72f6834220512bb139ff6a17&v=4" width="24" alt="Avatar of glomyst"> glomyst
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#glomyst">Copy rank badge</a><br/>
+			Afsah Nasir
+		</td>
+		<td>@sdfcmv  </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td>242</td>
 		<td>
 			<a href="https://github.com/mfzl">
 				<img src="https://avatars.githubusercontent.com/u/1782950?s=72&u=f51ec3d0ad19050b03a7843bb643d22565010506&v=4" width="24" alt="Avatar of mfzl"> mfzl
@@ -3136,7 +3253,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>234</td>
+		<td>243</td>
+		<td>
+			<a href="https://github.com/hammaadhrasheedh">
+				<img src="https://avatars.githubusercontent.com/u/28826211?s=72&u=89e5b00c8b50730e9c823816fca3bd5cf5f74e8e&v=4" width="24" alt="Avatar of hammaadhrasheedh"> hammaadhrasheedh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#hammaadhrasheedh">Copy rank badge</a><br/>
+			Hammaadh Rasheedh
+		</td>
+		<td>Loopcraft </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td>244</td>
 		<td>
 			<a href="https://github.com/n4t5ru">
 				<img src="https://avatars.githubusercontent.com/u/87759334?s=72&u=2ab749a6848580b4f2f9c6f14bfc296c34a4f236&v=4" width="24" alt="Avatar of n4t5ru"> n4t5ru
@@ -3149,7 +3279,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>235</td>
+		<td>245</td>
 		<td>
 			<a href="https://github.com/lonum1rus">
 				<img src="https://avatars.githubusercontent.com/u/4954165?s=72&u=4ae1081da9bd6ba70fa7c04e0a8ac43ad536d152&v=4" width="24" alt="Avatar of lonum1rus"> lonum1rus
@@ -3162,20 +3292,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>236</td>
+		<td>246</td>
 		<td>
-			<a href="https://github.com/jaaahh">
-				<img src="https://avatars.githubusercontent.com/u/32325488?s=72&u=170d9c40282cd4a4073aa9f565374527c8d324f2&v=4" width="24" alt="Avatar of jaaahh"> jaaahh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#jaaahh">Copy rank badge</a><br/>
-			Jaah
+			<a href="https://github.com/msheeraz">
+				<img src="https://avatars.githubusercontent.com/u/11903958?s=72&v=4" width="24" alt="Avatar of msheeraz"> msheeraz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#msheeraz">Copy rank badge</a><br/>
+			No Name
 		</td>
-		<td>@urbanpiper  </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Maldives 🇲🇻 </td>
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>237</td>
+		<td>247</td>
 		<td>
 			<a href="https://github.com/Inbavaran">
 				<img src="https://avatars.githubusercontent.com/u/317057149?s=72&u=d5ab8762632398fbfff71902c80eca5e09fa31c2&v=4" width="24" alt="Avatar of Inbavaran"> Inbavaran
@@ -3188,7 +3318,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>238</td>
+		<td>248</td>
 		<td>
 			<a href="https://github.com/amico5053">
 				<img src="https://avatars.githubusercontent.com/u/110600449?s=72&u=672412b13cc3fce34f2a3c97a4bf4c78293c7a5f&v=4" width="24" alt="Avatar of amico5053"> amico5053
@@ -3201,7 +3331,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>239</td>
+		<td>249</td>
 		<td>
 			<a href="https://github.com/itsMaadh">
 				<img src="https://avatars.githubusercontent.com/u/41133253?s=72&u=68c33eabecd2ffe967b6ff8f43f63ffe2110341d&v=4" width="24" alt="Avatar of itsMaadh"> itsMaadh
@@ -3214,20 +3344,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>240</td>
+		<td>250</td>
 		<td>
-			<a href="https://github.com/dhivehi">
-				<img src="https://avatars.githubusercontent.com/u/18715293?s=72&u=656cdfdcf7cc47d52cc207a9b84afab01e533393&v=4" width="24" alt="Avatar of dhivehi"> dhivehi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhivehi">Copy rank badge</a><br/>
-			DhivehiMv
+			<a href="https://github.com/Anjum9694">
+				<img src="https://avatars.githubusercontent.com/u/31078090?s=72&u=dffd7e6171936be059c67a3c3c0ce08a5eaaa0c1&v=4" width="24" alt="Avatar of Anjum9694"> Anjum9694
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Anjum9694">Copy rank badge</a><br/>
+			Anjum9694
 		</td>
-		<td>Dhivehimv </td>
-		<td><a href="https://twitter.com/DhivehiMv">DhivehiMv</a></td>
-		<td>Maldives</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Male' Maldives</td>
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>241</td>
+		<td>251</td>
 		<td>
 			<a href="https://github.com/Wibblist">
 				<img src="https://avatars.githubusercontent.com/u/61879722?s=72&u=9a63038766f453da8990fd4c16178409cbc56661&v=4" width="24" alt="Avatar of Wibblist"> Wibblist
@@ -3240,20 +3370,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>242</td>
-		<td>
-			<a href="https://github.com/amambe">
-				<img src="https://avatars.githubusercontent.com/u/55146802?s=72&u=8d32969785d8ac177e785995491011783308cfe5&v=4" width="24" alt="Avatar of amambe"> amambe
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#amambe">Copy rank badge</a><br/>
-			Ahmed Aman Ibrahim
-		</td>
-		<td>Loopcraft </td>
-		<td>No Twitter Username</td>
-		<td>Male', Maldives</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>243</td>
+		<td>252</td>
 		<td>
 			<a href="https://github.com/QuantumByteWizard">
 				<img src="https://avatars.githubusercontent.com/u/164793932?s=72&u=d31de20fec51749fd475e58b020b1aba8fafd75f&v=4" width="24" alt="Avatar of QuantumByteWizard"> QuantumByteWizard
@@ -3266,7 +3383,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>244</td>
+		<td>253</td>
+		<td>
+			<a href="https://github.com/joodh999">
+				<img src="https://avatars.githubusercontent.com/u/43510882?s=72&u=1acdbd4031aefb7582dbf0ea5fdf7eaed88490a9&v=4" width="24" alt="Avatar of joodh999"> joodh999
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#joodh999">Copy rank badge</a><br/>
+			Joodh999
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>maldives</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>254</td>
 		<td>
 			<a href="https://github.com/tickinterval">
 				<img src="https://avatars.githubusercontent.com/u/63548293?s=72&u=f1d2b9a95548cd59404a90ae6cee52a95c4ea33e&v=4" width="24" alt="Avatar of tickinterval"> tickinterval
@@ -3279,20 +3409,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>245</td>
-		<td>
-			<a href="https://github.com/CWRIEmv">
-				<img src="https://avatars.githubusercontent.com/u/211042608?s=72&u=ddd108a8c711af1e821d25e927cf4fbcf3b4702c&v=4" width="24" alt="Avatar of CWRIEmv"> CWRIEmv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#CWRIEmv">Copy rank badge</a><br/>
-			CWRIEmv Ecovation
-		</td>
-		<td>Cwriemv Ecovation </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>246</td>
+		<td>255</td>
 		<td>
 			<a href="https://github.com/navidei">
 				<img src="https://avatars.githubusercontent.com/u/1954760?s=72&u=9af29ee31ad849a9c4f70e55a437fc61802c33ab&v=4" width="24" alt="Avatar of navidei"> navidei
@@ -3305,7 +3422,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>247</td>
+		<td>256</td>
 		<td>
 			<a href="https://github.com/aboryhan">
 				<img src="https://avatars.githubusercontent.com/u/9850115?s=72&v=4" width="24" alt="Avatar of aboryhan"> aboryhan
@@ -3318,25 +3435,25 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>248</td>
+		<td>257</td>
 		<td>
-			<a href="https://github.com/s7862-ui">
-				<img src="https://avatars.githubusercontent.com/u/241906874?s=72&v=4" width="24" alt="Avatar of s7862-ui"> s7862-ui
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#s7862-ui">Copy rank badge</a><br/>
-			KAIS
+			<a href="https://github.com/CWRIEmv">
+				<img src="https://avatars.githubusercontent.com/u/211042608?s=72&u=ddd108a8c711af1e821d25e927cf4fbcf3b4702c&v=4" width="24" alt="Avatar of CWRIEmv"> CWRIEmv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#CWRIEmv">Copy rank badge</a><br/>
+			CWRIEmv Ecovation
 		</td>
-		<td>No Company</td>
+		<td>Cwriemv Ecovation </td>
 		<td>No Twitter Username</td>
-		<td>Maldives, Addu</td>
+		<td>Maldives</td>
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>249</td>
+		<td>258</td>
 		<td>
-			<a href="https://github.com/AceNo9029">
-				<img src="https://avatars.githubusercontent.com/u/62338524?s=72&u=46860b956c9c5bf379fbf9173fb0825c127b5d9f&v=4" width="24" alt="Avatar of AceNo9029"> AceNo9029
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AceNo9029">Copy rank badge</a><br/>
-			Ace
+			<a href="https://github.com/jinseyn">
+				<img src="https://avatars.githubusercontent.com/u/293205579?s=72&v=4" width="24" alt="Avatar of jinseyn"> jinseyn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#jinseyn">Copy rank badge</a><br/>
+			Ismail Shareef
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -3344,7 +3461,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>250</td>
+		<td>259</td>
 		<td>
 			<a href="https://github.com/sinaanhaadi">
 				<img src="https://avatars.githubusercontent.com/u/45877589?s=72&u=f512707b0176a5fcab6dad1e0113213f6066fd23&v=4" width="24" alt="Avatar of sinaanhaadi"> sinaanhaadi
@@ -3357,33 +3474,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>251</td>
-		<td>
-			<a href="https://github.com/mfirag7">
-				<img src="https://avatars.githubusercontent.com/u/240008938?s=72&u=7646400d7afac50efed465aec2c8697b03b028bd&v=4" width="24" alt="Avatar of mfirag7"> mfirag7
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mfirag7">Copy rank badge</a><br/>
-			Mohamed Firag
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>252</td>
-		<td>
-			<a href="https://github.com/Glaisher">
-				<img src="https://avatars.githubusercontent.com/u/8582355?s=72&v=4" width="24" alt="Avatar of Glaisher"> Glaisher
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Glaisher">Copy rank badge</a><br/>
-			Mohamed Yooshau
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>253</td>
+		<td>260</td>
 		<td>
 			<a href="https://github.com/ajaaibu">
 				<img src="https://avatars.githubusercontent.com/u/1146627?s=72&u=86739ebb2c42eec93322ccaa7ef5b097a0154518&v=4" width="24" alt="Avatar of ajaaibu"> ajaaibu
@@ -3396,7 +3487,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>254</td>
+		<td>261</td>
 		<td>
 			<a href="https://github.com/mohamed-azhar">
 				<img src="https://avatars.githubusercontent.com/u/17266828?s=72&u=6f8e022ddf5da7dd030b03e64d6ed6a2ddaa0774&v=4" width="24" alt="Avatar of mohamed-azhar"> mohamed-azhar
@@ -3409,7 +3500,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>255</td>
+		<td>262</td>
+		<td>
+			<a href="https://github.com/naxeem">
+				<img src="https://avatars.githubusercontent.com/u/1323610?s=72&u=adad01ea5bb9e681a3a4bbfbc621840d83320930&v=4" width="24" alt="Avatar of naxeem"> naxeem
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#naxeem">Copy rank badge</a><br/>
+			Ahmed Naxeem
+		</td>
+		<td>Pension Office </td>
+		<td><a href="https://twitter.com/naxeem">naxeem</a></td>
+		<td>Maldives</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>263</td>
 		<td>
 			<a href="https://github.com/infosecjunky">
 				<img src="https://avatars.githubusercontent.com/u/909969?s=72&u=11f5cd8e310ab71853233ad9037d12b79257f3f7&v=4" width="24" alt="Avatar of infosecjunky"> infosecjunky
@@ -3422,33 +3526,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>256</td>
+		<td>264</td>
 		<td>
-			<a href="https://github.com/mbting">
-				<img src="https://avatars.githubusercontent.com/u/1910765?s=72&v=4" width="24" alt="Avatar of mbting"> mbting
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mbting">Copy rank badge</a><br/>
-			Ibrahim Naeem
+			<a href="https://github.com/thaanu">
+				<img src="https://avatars.githubusercontent.com/u/6123245?s=72&u=3d5bb024bb9ccfa6bf0aa45a6d6fc72677b2ee4a&v=4" width="24" alt="Avatar of thaanu"> thaanu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#thaanu">Copy rank badge</a><br/>
+			Ahmed Shan
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Codered </td>
+		<td><a href="https://twitter.com/thaanu16">thaanu16</a></td>
+		<td>Male', Maldives</td>
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>257</td>
-		<td>
-			<a href="https://github.com/ieegan">
-				<img src="https://avatars.githubusercontent.com/u/1476380?s=72&u=a48ffbcee6cdfd61c9717c6bd5e471e92f7e0f51&v=4" width="24" alt="Avatar of ieegan"> ieegan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ieegan">Copy rank badge</a><br/>
-			Ibrahim Eegan
-		</td>
-		<td>Paper Idea </td>
-		<td>No Twitter Username</td>
-		<td>Male' Maldives</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>258</td>
+		<td>265</td>
 		<td>
 			<a href="https://github.com/ghafoors">
 				<img src="https://avatars.githubusercontent.com/u/28779195?s=72&u=00fa2dfd9c565fd799a2feb02864266f714d74a2&v=4" width="24" alt="Avatar of ghafoors"> ghafoors
@@ -3461,7 +3552,33 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>259</td>
+		<td>266</td>
+		<td>
+			<a href="https://github.com/ieegan">
+				<img src="https://avatars.githubusercontent.com/u/1476380?s=72&u=a48ffbcee6cdfd61c9717c6bd5e471e92f7e0f51&v=4" width="24" alt="Avatar of ieegan"> ieegan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ieegan">Copy rank badge</a><br/>
+			Ibrahim Eegan
+		</td>
+		<td>Paper Idea </td>
+		<td>No Twitter Username</td>
+		<td>Male' Maldives</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>267</td>
+		<td>
+			<a href="https://github.com/IYR3775">
+				<img src="https://avatars.githubusercontent.com/u/66664082?s=72&u=4ba23efdf1dc272a57dc5cbbae90f15003a5f3fd&v=4" width="24" alt="Avatar of IYR3775"> IYR3775
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#IYR3775">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>Pwetzel Develepment & @nuggies-bot<br/><br/></td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>268</td>
 		<td>
 			<a href="https://github.com/ahmed4000">
 				<img src="https://avatars.githubusercontent.com/u/8081173?s=72&u=0c9a043b10f56aa5202f94ac6ec837e9d711e61f&v=4" width="24" alt="Avatar of ahmed4000"> ahmed4000
@@ -3474,7 +3591,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>260</td>
+		<td>269</td>
 		<td>
 			<a href="https://github.com/Nauf-e">
 				<img src="https://avatars.githubusercontent.com/u/326988893?s=72&v=4" width="24" alt="Avatar of Nauf-e"> Nauf-e
@@ -3487,33 +3604,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>261</td>
-		<td>
-			<a href="https://github.com/nimedhaxiaomi-spec">
-				<img src="https://avatars.githubusercontent.com/u/262215995?s=72&v=4" width="24" alt="Avatar of nimedhaxiaomi-spec"> nimedhaxiaomi-spec
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nimedhaxiaomi-spec">Copy rank badge</a><br/>
-			Nimedha Perera Bentara Mudalige
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives </td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>262</td>
-		<td>
-			<a href="https://github.com/AbulFaizzz">
-				<img src="https://avatars.githubusercontent.com/u/137286432?s=72&u=9330ee29460cf25714399115b35b8e991141a772&v=4" width="24" alt="Avatar of AbulFaizzz"> AbulFaizzz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AbulFaizzz">Copy rank badge</a><br/>
-			ABUL FAIZ
-		</td>
-		<td>Zero Fee Pvt Ltd<br/></td>
-		<td>No Twitter Username</td>
-		<td>Mal'e,Maldives</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>263</td>
+		<td>270</td>
 		<td>
 			<a href="https://github.com/FileDroper">
 				<img src="https://avatars.githubusercontent.com/u/261244011?s=72&v=4" width="24" alt="Avatar of FileDroper"> FileDroper
@@ -3526,33 +3617,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>264</td>
+		<td>271</td>
 		<td>
-			<a href="https://github.com/shaisalym">
-				<img src="https://avatars.githubusercontent.com/u/124811568?s=72&u=bdc9cfcf74d011023bcd633c1714b1bfd7b1a1aa&v=4" width="24" alt="Avatar of shaisalym"> shaisalym
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shaisalym">Copy rank badge</a><br/>
-			shai
+			<a href="https://github.com/nimedhaxiaomi-spec">
+				<img src="https://avatars.githubusercontent.com/u/262215995?s=72&v=4" width="24" alt="Avatar of nimedhaxiaomi-spec"> nimedhaxiaomi-spec
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#nimedhaxiaomi-spec">Copy rank badge</a><br/>
+			Nimedha Perera Bentara Mudalige
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Maldives </td>
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>265</td>
-		<td>
-			<a href="https://github.com/bm210">
-				<img src="https://avatars.githubusercontent.com/u/151315795?s=72&u=1a3ecd150389538d7b3def6abbfe3c9016a0efd1&v=4" width="24" alt="Avatar of bm210"> bm210
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#bm210">Copy rank badge</a><br/>
-			mon
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>maldives :P</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>266</td>
+		<td>272</td>
 		<td>
 			<a href="https://github.com/iNahvi">
 				<img src="https://avatars.githubusercontent.com/u/78526228?s=72&u=6aa84e3dd7eff7bb1e490403a514224a80bdf222&v=4" width="24" alt="Avatar of iNahvi"> iNahvi
@@ -3565,7 +3643,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>267</td>
+		<td>273</td>
+		<td>
+			<a href="https://github.com/bm210">
+				<img src="https://avatars.githubusercontent.com/u/151315795?s=72&u=1a3ecd150389538d7b3def6abbfe3c9016a0efd1&v=4" width="24" alt="Avatar of bm210"> bm210
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#bm210">Copy rank badge</a><br/>
+			mon
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>maldives :P</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>274</td>
 		<td>
 			<a href="https://github.com/AuShaX">
 				<img src="https://avatars.githubusercontent.com/u/17538698?s=72&v=4" width="24" alt="Avatar of AuShaX"> AuShaX
@@ -3578,7 +3669,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>268</td>
+		<td>275</td>
 		<td>
 			<a href="https://github.com/AhmedIzyan">
 				<img src="https://avatars.githubusercontent.com/u/334404584?s=72&v=4" width="24" alt="Avatar of AhmedIzyan"> AhmedIzyan
@@ -3591,20 +3682,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>269</td>
-		<td>
-			<a href="https://github.com/shayaan-mv">
-				<img src="https://avatars.githubusercontent.com/u/269952373?s=72&v=4" width="24" alt="Avatar of shayaan-mv"> shayaan-mv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shayaan-mv">Copy rank badge</a><br/>
-			Shayaan
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>270</td>
+		<td>276</td>
 		<td>
 			<a href="https://github.com/maldivestransfers">
 				<img src="https://avatars.githubusercontent.com/u/336797686?s=72&v=4" width="24" alt="Avatar of maldivestransfers"> maldivestransfers
@@ -3617,7 +3695,46 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>271</td>
+		<td>277</td>
+		<td>
+			<a href="https://github.com/AishathMusheera">
+				<img src="https://avatars.githubusercontent.com/u/148782092?s=72&v=4" width="24" alt="Avatar of AishathMusheera"> AishathMusheera
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#AishathMusheera">Copy rank badge</a><br/>
+			MusheeraMusse
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>278</td>
+		<td>
+			<a href="https://github.com/shayaan-mv">
+				<img src="https://avatars.githubusercontent.com/u/269952373?s=72&v=4" width="24" alt="Avatar of shayaan-mv"> shayaan-mv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shayaan-mv">Copy rank badge</a><br/>
+			Shayaan
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>279</td>
+		<td>
+			<a href="https://github.com/s7862-ui">
+				<img src="https://avatars.githubusercontent.com/u/241906874?s=72&v=4" width="24" alt="Avatar of s7862-ui"> s7862-ui
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#s7862-ui">Copy rank badge</a><br/>
+			KAIS
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives, Addu</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>280</td>
 		<td>
 			<a href="https://github.com/themaldives1">
 				<img src="https://avatars.githubusercontent.com/u/338189508?s=72&v=4" width="24" alt="Avatar of themaldives1"> themaldives1
@@ -3630,12 +3747,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>272</td>
+		<td>281</td>
 		<td>
-			<a href="https://github.com/Nahthu">
-				<img src="https://avatars.githubusercontent.com/u/15633978?s=72&v=4" width="24" alt="Avatar of Nahthu"> Nahthu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Nahthu">Copy rank badge</a><br/>
-			Magic
+			<a href="https://github.com/mfirag7">
+				<img src="https://avatars.githubusercontent.com/u/240008938?s=72&u=7646400d7afac50efed465aec2c8697b03b028bd&v=4" width="24" alt="Avatar of mfirag7"> mfirag7
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mfirag7">Copy rank badge</a><br/>
+			Mohamed Firag
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -3643,7 +3760,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>273</td>
+		<td>282</td>
+		<td>
+			<a href="https://github.com/rezorn">
+				<img src="https://avatars.githubusercontent.com/u/18434356?s=72&u=56f14277790a2ba5cb6dbe173905d38640d5467e&v=4" width="24" alt="Avatar of rezorn"> rezorn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#rezorn">Copy rank badge</a><br/>
+			Ihmas Abdul Salaam
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Hulhumale', Maldives</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>283</td>
 		<td>
 			<a href="https://github.com/aharen">
 				<img src="https://avatars.githubusercontent.com/u/46440?s=72&u=b8bad09f6559c54fdb85fdccbb58d3bc1f5eadf6&v=4" width="24" alt="Avatar of aharen"> aharen
@@ -3656,7 +3786,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>274</td>
+		<td>284</td>
+		<td>
+			<a href="https://github.com/Glaisher">
+				<img src="https://avatars.githubusercontent.com/u/8582355?s=72&v=4" width="24" alt="Avatar of Glaisher"> Glaisher
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Glaisher">Copy rank badge</a><br/>
+			Mohamed Yooshau
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>285</td>
 		<td>
 			<a href="https://github.com/thewhiteharlot">
 				<img src="https://avatars.githubusercontent.com/u/49533379?s=72&u=9da8923b6613b2e5156c1eed96d8208baef6d516&v=4" width="24" alt="Avatar of thewhiteharlot"> thewhiteharlot
@@ -3669,7 +3812,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>275</td>
+		<td>286</td>
 		<td>
 			<a href="https://github.com/D3CRYPT360">
 				<img src="https://avatars.githubusercontent.com/u/70775520?s=72&u=b39f894352c104b0a6c4b6f77f898df5e38ec9bd&v=4" width="24" alt="Avatar of D3CRYPT360"> D3CRYPT360
@@ -3682,38 +3825,25 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>276</td>
+		<td>287</td>
 		<td>
-			<a href="https://github.com/mohamed-aiman">
-				<img src="https://avatars.githubusercontent.com/u/14019247?s=72&v=4" width="24" alt="Avatar of mohamed-aiman"> mohamed-aiman
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohamed-aiman">Copy rank badge</a><br/>
-			Mohamed Aiman
+			<a href="https://github.com/beneyraheem">
+				<img src="https://avatars.githubusercontent.com/u/25450228?s=72&u=de4c617f2cb9d4b5834370b76dfff4a7e9d7743e&v=4" width="24" alt="Avatar of beneyraheem"> beneyraheem
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#beneyraheem">Copy rank badge</a><br/>
+			Beney Raheem
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mohamed_aiman">mohamed_aiman</a></td>
+		<td>@maldives-immigratio  </td>
+		<td><a href="https://twitter.com/beneyraheem">beneyraheem</a></td>
 		<td>Maldives</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>277</td>
+		<td>288</td>
 		<td>
-			<a href="https://github.com/thaanu">
-				<img src="https://avatars.githubusercontent.com/u/6123245?s=72&u=3d5bb024bb9ccfa6bf0aa45a6d6fc72677b2ee4a&v=4" width="24" alt="Avatar of thaanu"> thaanu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#thaanu">Copy rank badge</a><br/>
-			Ahmed Shan
-		</td>
-		<td>Codered </td>
-		<td><a href="https://twitter.com/thaanu16">thaanu16</a></td>
-		<td>Male', Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>278</td>
-		<td>
-			<a href="https://github.com/ashamnx">
-				<img src="https://avatars.githubusercontent.com/u/3396812?s=72&u=8544985369aacd30b8544ce6e6aade10a8c60a73&v=4" width="24" alt="Avatar of ashamnx"> ashamnx
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ashamnx">Copy rank badge</a><br/>
-			Asham Sabir
+			<a href="https://github.com/mbting">
+				<img src="https://avatars.githubusercontent.com/u/1910765?s=72&v=4" width="24" alt="Avatar of mbting"> mbting
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mbting">Copy rank badge</a><br/>
+			Ibrahim Naeem
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -3721,7 +3851,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>279</td>
+		<td>289</td>
 		<td>
 			<a href="https://github.com/nahil1">
 				<img src="https://avatars.githubusercontent.com/u/15139156?s=72&v=4" width="24" alt="Avatar of nahil1"> nahil1
@@ -3734,20 +3864,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>280</td>
-		<td>
-			<a href="https://github.com/shamoonis">
-				<img src="https://avatars.githubusercontent.com/u/12333544?s=72&u=1425639326379c383e339154e4b6d28cf2bce19d&v=4" width="24" alt="Avatar of shamoonis"> shamoonis
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shamoonis">Copy rank badge</a><br/>
-			Sammu Mufeed
-		</td>
-		<td>@creous </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>281</td>
+		<td>290</td>
 		<td>
 			<a href="https://github.com/Shujaau">
 				<img src="https://avatars.githubusercontent.com/u/61938966?s=72&u=3e7e8221ab3b8e8d14035b792159d3f1adf919d6&v=4" width="24" alt="Avatar of Shujaau"> Shujaau
@@ -3760,33 +3877,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>282</td>
+		<td>291</td>
 		<td>
-			<a href="https://github.com/IYR3775">
-				<img src="https://avatars.githubusercontent.com/u/66664082?s=72&u=4ba23efdf1dc272a57dc5cbbae90f15003a5f3fd&v=4" width="24" alt="Avatar of IYR3775"> IYR3775
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#IYR3775">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/poisonshell">
+				<img src="https://avatars.githubusercontent.com/u/3797278?s=72&v=4" width="24" alt="Avatar of poisonshell"> poisonshell
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#poisonshell">Copy rank badge</a><br/>
+			aMMu
 		</td>
-		<td>Pwetzel Develepment & @nuggies-bot<br/><br/></td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>283</td>
-		<td>
-			<a href="https://github.com/mohermedsharyph">
-				<img src="https://avatars.githubusercontent.com/u/25811817?s=72&u=0330fc42c97e17a6d4cb3c7673f216680048a85c&v=4" width="24" alt="Avatar of mohermedsharyph"> mohermedsharyph
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohermedsharyph">Copy rank badge</a><br/>
-			Sharyph
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/sharyph_">sharyph_</a></td>
-		<td>Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>284</td>
+		<td>292</td>
 		<td>
 			<a href="https://github.com/s082407-max">
 				<img src="https://avatars.githubusercontent.com/u/326987791?s=72&v=4" width="24" alt="Avatar of s082407-max"> s082407-max
@@ -3799,46 +3903,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>285</td>
-		<td>
-			<a href="https://github.com/Ismailibrahim">
-				<img src="https://avatars.githubusercontent.com/u/14038160?s=72&u=46314dd3042771e424a4115c0728e45527862035&v=4" width="24" alt="Avatar of Ismailibrahim"> Ismailibrahim
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Ismailibrahim">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>286</td>
-		<td>
-			<a href="https://github.com/dhukhanJr17">
-				<img src="https://avatars.githubusercontent.com/u/218839521?s=72&v=4" width="24" alt="Avatar of dhukhanJr17"> dhukhanJr17
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhukhanJr17">Copy rank badge</a><br/>
-			RI
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>287</td>
-		<td>
-			<a href="https://github.com/mhaisham">
-				<img src="https://avatars.githubusercontent.com/u/1680838?s=72&u=eafcc938c316df2b78cec10f691d2dc9c5d0c8d2&v=4" width="24" alt="Avatar of mhaisham"> mhaisham
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mhaisham">Copy rank badge</a><br/>
-			Mohamed Haisham Hamid
-		</td>
-		<td>Ooredoo Maldives </td>
-		<td><a href="https://twitter.com/_MohamedHaisham">_MohamedHaisham</a></td>
-		<td>Male, Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>288</td>
+		<td>293</td>
 		<td>
 			<a href="https://github.com/afras-kc">
 				<img src="https://avatars.githubusercontent.com/u/26007743?s=72&v=4" width="24" alt="Avatar of afras-kc"> afras-kc
@@ -3851,12 +3916,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>289</td>
+		<td>294</td>
 		<td>
-			<a href="https://github.com/madeinmoscow">
-				<img src="https://avatars.githubusercontent.com/u/125305076?s=72&u=2479549b8731620fc548ef861e9db209ac3a2821&v=4" width="24" alt="Avatar of madeinmoscow"> madeinmoscow
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#madeinmoscow">Copy rank badge</a><br/>
-			mov
+			<a href="https://github.com/dhukhanJr17">
+				<img src="https://avatars.githubusercontent.com/u/218839521?s=72&v=4" width="24" alt="Avatar of dhukhanJr17"> dhukhanJr17
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhukhanJr17">Copy rank badge</a><br/>
+			RI
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -3864,7 +3929,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>290</td>
+		<td>295</td>
 		<td>
 			<a href="https://github.com/itnishantha">
 				<img src="https://avatars.githubusercontent.com/u/33018059?s=72&u=2c14fc601a5df345feacab74011532a56a57d407&v=4" width="24" alt="Avatar of itnishantha"> itnishantha
@@ -3877,7 +3942,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>291</td>
+		<td>296</td>
 		<td>
 			<a href="https://github.com/irwinpyyrjuwt">
 				<img src="https://avatars.githubusercontent.com/u/332359387?s=72&v=4" width="24" alt="Avatar of irwinpyyrjuwt"> irwinpyyrjuwt
@@ -3890,20 +3955,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>292</td>
-		<td>
-			<a href="https://github.com/coltondh8z">
-				<img src="https://avatars.githubusercontent.com/u/332595040?s=72&v=4" width="24" alt="Avatar of coltondh8z"> coltondh8z
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#coltondh8z">Copy rank badge</a><br/>
-			Fathima Naseem
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Male, Maldives</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>293</td>
+		<td>297</td>
 		<td>
 			<a href="https://github.com/perryw83wzbx">
 				<img src="https://avatars.githubusercontent.com/u/332558596?s=72&v=4" width="24" alt="Avatar of perryw83wzbx"> perryw83wzbx
@@ -3916,7 +3968,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>294</td>
+		<td>298</td>
 		<td>
 			<a href="https://github.com/exponent-mv">
 				<img src="https://avatars.githubusercontent.com/u/171316902?s=72&u=a497bf7e3d355b53529c4709a47568e72420a956&v=4" width="24" alt="Avatar of exponent-mv"> exponent-mv
@@ -3929,20 +3981,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>295</td>
+		<td>299</td>
 		<td>
-			<a href="https://github.com/prashant-katarkar">
-				<img src="https://avatars.githubusercontent.com/u/242619635?s=72&v=4" width="24" alt="Avatar of prashant-katarkar"> prashant-katarkar
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#prashant-katarkar">Copy rank badge</a><br/>
-			Prashant K
+			<a href="https://github.com/husham1905">
+				<img src="https://avatars.githubusercontent.com/u/69977426?s=72&v=4" width="24" alt="Avatar of husham1905"> husham1905
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#husham1905">Copy rank badge</a><br/>
+			Husham Abdul Shakoor
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/hushamshakoor">hushamshakoor</a></td>
 		<td>Maldives</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>296</td>
+		<td>300</td>
 		<td>
 			<a href="https://github.com/nashidnooreen-wq">
 				<img src="https://avatars.githubusercontent.com/u/249987488?s=72&u=0386b895dbfd9ea16bb0e537f7f45c157d3b2716&v=4" width="24" alt="Avatar of nashidnooreen-wq"> nashidnooreen-wq
@@ -3955,7 +4007,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>297</td>
+		<td>301</td>
 		<td>
 			<a href="https://github.com/hollisvsuyqhd">
 				<img src="https://avatars.githubusercontent.com/u/331667224?s=72&v=4" width="24" alt="Avatar of hollisvsuyqhd"> hollisvsuyqhd
@@ -3968,7 +4020,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>298</td>
+		<td>302</td>
 		<td>
 			<a href="https://github.com/AmeenWaheedh">
 				<img src="https://avatars.githubusercontent.com/u/160253600?s=72&v=4" width="24" alt="Avatar of AmeenWaheedh"> AmeenWaheedh
@@ -3981,7 +4033,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>299</td>
+		<td>303</td>
 		<td>
 			<a href="https://github.com/ulricn2pi66">
 				<img src="https://avatars.githubusercontent.com/u/331341337?s=72&v=4" width="24" alt="Avatar of ulricn2pi66"> ulricn2pi66
@@ -3994,7 +4046,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>300</td>
+		<td>304</td>
 		<td>
 			<a href="https://github.com/wade98nqihtp">
 				<img src="https://avatars.githubusercontent.com/u/331020256?s=72&v=4" width="24" alt="Avatar of wade98nqihtp"> wade98nqihtp
@@ -4007,7 +4059,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>301</td>
+		<td>305</td>
 		<td>
 			<a href="https://github.com/cedriclnk5">
 				<img src="https://avatars.githubusercontent.com/u/330916716?s=72&v=4" width="24" alt="Avatar of cedriclnk5"> cedriclnk5
@@ -4020,7 +4072,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>302</td>
+		<td>306</td>
+		<td>
+			<a href="https://github.com/iMaF">
+				<img src="https://avatars.githubusercontent.com/u/1787796?s=72&u=e63f5aa6cc9b415a83530ff8c389c22a785b40e8&v=4" width="24" alt="Avatar of iMaF"> iMaF
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#iMaF">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/iMaF">iMaF</a></td>
+		<td>Maldives</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>307</td>
 		<td>
 			<a href="https://github.com/vanceaeb8v3">
 				<img src="https://avatars.githubusercontent.com/u/328865094?s=72&v=4" width="24" alt="Avatar of vanceaeb8v3"> vanceaeb8v3
@@ -4033,7 +4098,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>303</td>
+		<td>308</td>
 		<td>
 			<a href="https://github.com/true8pzzf">
 				<img src="https://avatars.githubusercontent.com/u/331355407?s=72&v=4" width="24" alt="Avatar of true8pzzf"> true8pzzf
@@ -4046,7 +4111,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>304</td>
+		<td>309</td>
 		<td>
 			<a href="https://github.com/west-verafacwi">
 				<img src="https://avatars.githubusercontent.com/u/331676796?s=72&v=4" width="24" alt="Avatar of west-verafacwi"> west-verafacwi
@@ -4059,7 +4124,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>305</td>
+		<td>310</td>
 		<td>
 			<a href="https://github.com/rocketscientist">
 				<img src="https://avatars.githubusercontent.com/u/28474884?s=72&u=14ccb55229466fed219882f065b5614f67ba7f6d&v=4" width="24" alt="Avatar of rocketscientist"> rocketscientist
@@ -4072,7 +4137,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>306</td>
+		<td>311</td>
+		<td>
+			<a href="https://github.com/vexaofficial111-ship-it">
+				<img src="https://avatars.githubusercontent.com/u/347376051?s=72&v=4" width="24" alt="Avatar of vexaofficial111-ship-it"> vexaofficial111-ship-it
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#vexaofficial111-ship-it">Copy rank badge</a><br/>
+			vexa
+		</td>
+		<td>Vexa </td>
+		<td>No Twitter Username</td>
+		<td>Maldives </td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>312</td>
 		<td>
 			<a href="https://github.com/muhannad0">
 				<img src="https://avatars.githubusercontent.com/u/7235837?s=72&u=6205af279538e91c04291cbbca077aecd13145e3&v=4" width="24" alt="Avatar of muhannad0"> muhannad0
@@ -4085,59 +4163,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>307</td>
+		<td>313</td>
 		<td>
-			<a href="https://github.com/glomyst">
-				<img src="https://avatars.githubusercontent.com/u/5370064?s=72&u=c2a64d4c28af3f2e72f6834220512bb139ff6a17&v=4" width="24" alt="Avatar of glomyst"> glomyst
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#glomyst">Copy rank badge</a><br/>
-			Afsah Nasir
+			<a href="https://github.com/DaniAsh551">
+				<img src="https://avatars.githubusercontent.com/u/20218355?s=72&u=86564abbe415486367a9c398ed49d97519b26490&v=4" width="24" alt="Avatar of DaniAsh551"> DaniAsh551
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#DaniAsh551">Copy rank badge</a><br/>
+			Dani
 		</td>
-		<td>@sdfcmv  </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Maldives</td>
+		<td>Male', Maldives</td>
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>308</td>
-		<td>
-			<a href="https://github.com/naxeem">
-				<img src="https://avatars.githubusercontent.com/u/1323610?s=72&u=adad01ea5bb9e681a3a4bbfbc621840d83320930&v=4" width="24" alt="Avatar of naxeem"> naxeem
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#naxeem">Copy rank badge</a><br/>
-			Ahmed Naxeem
-		</td>
-		<td>Pension Office </td>
-		<td><a href="https://twitter.com/naxeem">naxeem</a></td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>309</td>
-		<td>
-			<a href="https://github.com/beneyraheem">
-				<img src="https://avatars.githubusercontent.com/u/25450228?s=72&u=de4c617f2cb9d4b5834370b76dfff4a7e9d7743e&v=4" width="24" alt="Avatar of beneyraheem"> beneyraheem
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#beneyraheem">Copy rank badge</a><br/>
-			Beney Raheem
-		</td>
-		<td>@maldives-immigratio  </td>
-		<td><a href="https://twitter.com/beneyraheem">beneyraheem</a></td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>310</td>
-		<td>
-			<a href="https://github.com/ixzy24">
-				<img src="https://avatars.githubusercontent.com/u/239321?s=72&u=15e5fc832807162aaef81348d0cd99a95f7944e2&v=4" width="24" alt="Avatar of ixzy24"> ixzy24
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ixzy24">Copy rank badge</a><br/>
-			Fahudh Haneef
-		</td>
-		<td>Allix Studio </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>311</td>
+		<td>314</td>
 		<td>
 			<a href="https://github.com/haabnaseem">
 				<img src="https://avatars.githubusercontent.com/u/7299846?s=72&v=4" width="24" alt="Avatar of haabnaseem"> haabnaseem
@@ -4150,7 +4189,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>312</td>
+		<td>315</td>
 		<td>
 			<a href="https://github.com/NeXsHeLL">
 				<img src="https://avatars.githubusercontent.com/u/7778786?s=72&v=4" width="24" alt="Avatar of NeXsHeLL"> NeXsHeLL
@@ -4163,7 +4202,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>313</td>
+		<td>316</td>
+		<td>
+			<a href="https://github.com/mohermedsharyph">
+				<img src="https://avatars.githubusercontent.com/u/25811817?s=72&u=0330fc42c97e17a6d4cb3c7673f216680048a85c&v=4" width="24" alt="Avatar of mohermedsharyph"> mohermedsharyph
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mohermedsharyph">Copy rank badge</a><br/>
+			Sharyph
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/sharyph_">sharyph_</a></td>
+		<td>Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>317</td>
 		<td>
 			<a href="https://github.com/subbe">
 				<img src="https://avatars.githubusercontent.com/u/3587988?s=72&v=4" width="24" alt="Avatar of subbe"> subbe
@@ -4176,7 +4228,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>314</td>
+		<td>318</td>
 		<td>
 			<a href="https://github.com/munazmv">
 				<img src="https://avatars.githubusercontent.com/u/14258783?s=72&u=e01d5a1aa7fc828b4880aead17a03cb33ae50dcb&v=4" width="24" alt="Avatar of munazmv"> munazmv
@@ -4189,7 +4241,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>315</td>
+		<td>319</td>
 		<td>
 			<a href="https://github.com/guoliangshuai">
 				<img src="https://avatars.githubusercontent.com/u/18160285?s=72&u=a9de51312406bdbb4b3309a91be3b340d750f287&v=4" width="24" alt="Avatar of guoliangshuai"> guoliangshuai
@@ -4202,12 +4254,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>316</td>
+		<td>320</td>
 		<td>
-			<a href="https://github.com/xeeks91">
-				<img src="https://avatars.githubusercontent.com/u/9363947?s=72&v=4" width="24" alt="Avatar of xeeks91"> xeeks91
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#xeeks91">Copy rank badge</a><br/>
-			Mohamed Xeehan
+			<a href="https://github.com/Ismailibrahim">
+				<img src="https://avatars.githubusercontent.com/u/14038160?s=72&u=46314dd3042771e424a4115c0728e45527862035&v=4" width="24" alt="Avatar of Ismailibrahim"> Ismailibrahim
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Ismailibrahim">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -4215,7 +4267,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>317</td>
+		<td>321</td>
+		<td>
+			<a href="https://github.com/mhaisham">
+				<img src="https://avatars.githubusercontent.com/u/1680838?s=72&u=eafcc938c316df2b78cec10f691d2dc9c5d0c8d2&v=4" width="24" alt="Avatar of mhaisham"> mhaisham
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#mhaisham">Copy rank badge</a><br/>
+			Mohamed Haisham Hamid
+		</td>
+		<td>Ooredoo Maldives </td>
+		<td><a href="https://twitter.com/_MohamedHaisham">_MohamedHaisham</a></td>
+		<td>Male, Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>322</td>
 		<td>
 			<a href="https://github.com/oldmanscreaming">
 				<img src="https://avatars.githubusercontent.com/u/43919778?s=72&u=2f611a321f67ae0fb00444c94d347935f4ca7a8c&v=4" width="24" alt="Avatar of oldmanscreaming"> oldmanscreaming
@@ -4228,7 +4293,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>318</td>
+		<td>323</td>
 		<td>
 			<a href="https://github.com/Shaafee">
 				<img src="https://avatars.githubusercontent.com/u/24899217?s=72&u=1d64a63562cff9fb6a1b7cb9ebd65bf094d29b6c&v=4" width="24" alt="Avatar of Shaafee"> Shaafee
@@ -4241,7 +4306,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>319</td>
+		<td>324</td>
 		<td>
 			<a href="https://github.com/Anoo555">
 				<img src="https://avatars.githubusercontent.com/u/39137780?s=72&v=4" width="24" alt="Avatar of Anoo555"> Anoo555
@@ -4254,7 +4319,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>320</td>
+		<td>325</td>
 		<td>
 			<a href="https://github.com/werty80">
 				<img src="https://avatars.githubusercontent.com/u/206037787?s=72&u=682f6633f9461847dc29438b0a77a544a73832a3&v=4" width="24" alt="Avatar of werty80"> werty80
@@ -4267,7 +4332,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>321</td>
+		<td>326</td>
 		<td>
 			<a href="https://github.com/sharuvan">
 				<img src="https://avatars.githubusercontent.com/u/24350164?s=72&v=4" width="24" alt="Avatar of sharuvan"> sharuvan
@@ -4280,20 +4345,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>322</td>
-		<td>
-			<a href="https://github.com/papagreco">
-				<img src="https://avatars.githubusercontent.com/u/238991637?s=72&v=4" width="24" alt="Avatar of papagreco"> papagreco
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#papagreco">Copy rank badge</a><br/>
-			Xoxlioi Boubouristoi
-		</td>
-		<td>Opekepe </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>323</td>
+		<td>327</td>
 		<td>
 			<a href="https://github.com/Hazum">
 				<img src="https://avatars.githubusercontent.com/u/104855172?s=72&u=0f8e783b4b652acbea2f016cb2d991872d70e1bd&v=4" width="24" alt="Avatar of Hazum"> Hazum
@@ -4306,7 +4358,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>324</td>
+		<td>328</td>
 		<td>
 			<a href="https://github.com/jinansharyf">
 				<img src="https://avatars.githubusercontent.com/u/103042472?s=72&v=4" width="24" alt="Avatar of jinansharyf"> jinansharyf
@@ -4319,7 +4371,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>325</td>
+		<td>329</td>
 		<td>
 			<a href="https://github.com/aveylmaldives">
 				<img src="https://avatars.githubusercontent.com/u/290456163?s=72&u=a5f598503c6db637d25609b592f0cb11949be154&v=4" width="24" alt="Avatar of aveylmaldives"> aveylmaldives
@@ -4332,7 +4384,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>326</td>
+		<td>330</td>
+		<td>
+			<a href="https://github.com/shaisalym">
+				<img src="https://avatars.githubusercontent.com/u/124811568?s=72&u=bdc9cfcf74d011023bcd633c1714b1bfd7b1a1aa&v=4" width="24" alt="Avatar of shaisalym"> shaisalym
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#shaisalym">Copy rank badge</a><br/>
+			shai
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>331</td>
 		<td>
 			<a href="https://github.com/d2clicks">
 				<img src="https://avatars.githubusercontent.com/u/107039055?s=72&u=f29dbacd8cc1ab0775435fc49d681ab612859e70&v=4" width="24" alt="Avatar of d2clicks"> d2clicks
@@ -4345,7 +4410,20 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>327</td>
+		<td>332</td>
+		<td>
+			<a href="https://github.com/skyngo">
+				<img src="https://avatars.githubusercontent.com/u/155916131?s=72&u=5c82564ac7f579a3e71911e3db3753de5e758f4c&v=4" width="24" alt="Avatar of skyngo"> skyngo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#skyngo">Copy rank badge</a><br/>
+			Society for Kaashidhoo Youth 
+		</td>
+		<td>Society For Kaashidhoo Youth<br/><br/></td>
+		<td>No Twitter Username</td>
+		<td>Male', Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>333</td>
 		<td>
 			<a href="https://github.com/dhimv">
 				<img src="https://avatars.githubusercontent.com/u/211498074?s=72&u=5a503c047060b572ae1bbfa76960d84775795357&v=4" width="24" alt="Avatar of dhimv"> dhimv
@@ -4358,7 +4436,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>328</td>
+		<td>334</td>
 		<td>
 			<a href="https://github.com/ruzocards-official">
 				<img src="https://avatars.githubusercontent.com/u/247305365?s=72&v=4" width="24" alt="Avatar of ruzocards-official"> ruzocards-official
@@ -4371,20 +4449,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>329</td>
-		<td>
-			<a href="https://github.com/veo-devs">
-				<img src="https://avatars.githubusercontent.com/u/293123658?s=72&u=cf9a3c2c5a6b97e9df1710cda5a6eed5385d9b64&v=4" width="24" alt="Avatar of veo-devs"> veo-devs
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#veo-devs">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>330</td>
+		<td>335</td>
 		<td>
 			<a href="https://github.com/DMS-1960">
 				<img src="https://avatars.githubusercontent.com/u/334930351?s=72&v=4" width="24" alt="Avatar of DMS-1960"> DMS-1960
@@ -4397,25 +4462,12 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>331</td>
+		<td>336</td>
 		<td>
-			<a href="https://github.com/yourcasualaviator">
-				<img src="https://avatars.githubusercontent.com/u/240974891?s=72&u=5a112d797349fd3d7c96a2216763f59a4a681f09&v=4" width="24" alt="Avatar of yourcasualaviator"> yourcasualaviator
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#yourcasualaviator">Copy rank badge</a><br/>
-			DawudAviationYT
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Addu, Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>332</td>
-		<td>
-			<a href="https://github.com/Imaan231">
-				<img src="https://avatars.githubusercontent.com/u/261620367?s=72&v=4" width="24" alt="Avatar of Imaan231"> Imaan231
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Imaan231">Copy rank badge</a><br/>
-			Im'aan
+			<a href="https://github.com/veo-devs">
+				<img src="https://avatars.githubusercontent.com/u/293123658?s=72&u=cf9a3c2c5a6b97e9df1710cda5a6eed5385d9b64&v=4" width="24" alt="Avatar of veo-devs"> veo-devs
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#veo-devs">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -4423,20 +4475,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>333</td>
-		<td>
-			<a href="https://github.com/islandeative">
-				<img src="https://avatars.githubusercontent.com/u/339312277?s=72&u=38f2681135691ea03f6f5564c92cc08cf3a0d183&v=4" width="24" alt="Avatar of islandeative"> islandeative
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#islandeative">Copy rank badge</a><br/>
-			islandeative
-		</td>
-		<td>Islandeative Inc </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>334</td>
+		<td>337</td>
 		<td>
 			<a href="https://github.com/nishamnisham">
 				<img src="https://avatars.githubusercontent.com/u/60507434?s=72&u=9f4bd1fd8bee07c3ce88c845756d7bba5af001f6&v=4" width="24" alt="Avatar of nishamnisham"> nishamnisham
@@ -4449,20 +4488,59 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>335</td>
+		<td>338</td>
 		<td>
-			<a href="https://github.com/seaplanemv">
-				<img src="https://avatars.githubusercontent.com/u/244510821?s=72&v=4" width="24" alt="Avatar of seaplanemv"> seaplanemv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#seaplanemv">Copy rank badge</a><br/>
-			IT Service Manager
+			<a href="https://github.com/islandeative">
+				<img src="https://avatars.githubusercontent.com/u/339312277?s=72&u=38f2681135691ea03f6f5564c92cc08cf3a0d183&v=4" width="24" alt="Avatar of islandeative"> islandeative
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#islandeative">Copy rank badge</a><br/>
+			islandeative
 		</td>
-		<td>Maldivian Seaplane Pvt Ltd<br/></td>
+		<td>Islandeative Inc </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>336</td>
+		<td>339</td>
+		<td>
+			<a href="https://github.com/Imaan231">
+				<img src="https://avatars.githubusercontent.com/u/261620367?s=72&v=4" width="24" alt="Avatar of Imaan231"> Imaan231
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#Imaan231">Copy rank badge</a><br/>
+			Im'aan
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>340</td>
+		<td>
+			<a href="https://github.com/ammattey">
+				<img src="https://avatars.githubusercontent.com/u/359704124?s=72&u=71340a627fa86de169fe189b26783d6c25a2d512&v=4" width="24" alt="Avatar of ammattey"> ammattey
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#ammattey">Copy rank badge</a><br/>
+			Ammar Bin Ibrahim
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>341</td>
+		<td>
+			<a href="https://github.com/lmbmabdullah">
+				<img src="https://avatars.githubusercontent.com/u/46244617?s=72&v=4" width="24" alt="Avatar of lmbmabdullah"> lmbmabdullah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#lmbmabdullah">Copy rank badge</a><br/>
+			Looth Mohamed
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>342</td>
 		<td>
 			<a href="https://github.com/visitshopmv">
 				<img src="https://avatars.githubusercontent.com/u/251785252?s=72&v=4" width="24" alt="Avatar of visitshopmv"> visitshopmv
@@ -4475,7 +4553,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>337</td>
+		<td>343</td>
 		<td>
 			<a href="https://github.com/SgtUmbrella">
 				<img src="https://avatars.githubusercontent.com/u/231568374?s=72&u=7558666b4805f855363ce2ec629e9cebda52480c&v=4" width="24" alt="Avatar of SgtUmbrella"> SgtUmbrella
@@ -4488,7 +4566,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>338</td>
+		<td>344</td>
 		<td>
 			<a href="https://github.com/mohamedsolih-summer">
 				<img src="https://avatars.githubusercontent.com/u/343408095?s=72&u=11a1bb6304c0a84d6d0f875b6145e27b2dedb3e1&v=4" width="24" alt="Avatar of mohamedsolih-summer"> mohamedsolih-summer
@@ -4501,7 +4579,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>339</td>
+		<td>345</td>
 		<td>
 			<a href="https://github.com/sumonmiahcml4-hub">
 				<img src="https://avatars.githubusercontent.com/u/251651812?s=72&v=4" width="24" alt="Avatar of sumonmiahcml4-hub"> sumonmiahcml4-hub
@@ -4514,33 +4592,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>340</td>
-		<td>
-			<a href="https://github.com/TheGreaterCoder">
-				<img src="https://avatars.githubusercontent.com/u/321668666?s=72&v=4" width="24" alt="Avatar of TheGreaterCoder"> TheGreaterCoder
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#TheGreaterCoder">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>Vision.mv </td>
-		<td>No Twitter Username</td>
-		<td>Greater Malé region</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>341</td>
-		<td>
-			<a href="https://github.com/eisblume-admin">
-				<img src="https://avatars.githubusercontent.com/u/286218840?s=72&u=40b8186a116b14654440da2bb40945e441e798aa&v=4" width="24" alt="Avatar of eisblume-admin"> eisblume-admin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#eisblume-admin">Copy rank badge</a><br/>
-			Eisblume Admin
-		</td>
-		<td>Eisblume </td>
-		<td>No Twitter Username</td>
-		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>342</td>
+		<td>346</td>
 		<td>
 			<a href="https://github.com/BREATHEmv">
 				<img src="https://avatars.githubusercontent.com/u/335829457?s=72&u=442abe0a3a89942a4c89753861ac76a597f820d9&v=4" width="24" alt="Avatar of BREATHEmv"> BREATHEmv
@@ -4553,7 +4605,59 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>343</td>
+		<td>347</td>
+		<td>
+			<a href="https://github.com/aydinmarshall">
+				<img src="https://avatars.githubusercontent.com/u/298439294?s=72&v=4" width="24" alt="Avatar of aydinmarshall"> aydinmarshall
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#aydinmarshall">Copy rank badge</a><br/>
+			Amed
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives </td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>348</td>
+		<td>
+			<a href="https://github.com/TheGreaterCoder">
+				<img src="https://avatars.githubusercontent.com/u/321668666?s=72&v=4" width="24" alt="Avatar of TheGreaterCoder"> TheGreaterCoder
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#TheGreaterCoder">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>Vision.mv </td>
+		<td>No Twitter Username</td>
+		<td>Greater Malé region</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>349</td>
+		<td>
+			<a href="https://github.com/dhonkys-crypto">
+				<img src="https://avatars.githubusercontent.com/u/253968333?s=72&v=4" width="24" alt="Avatar of dhonkys-crypto"> dhonkys-crypto
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#dhonkys-crypto">Copy rank badge</a><br/>
+			Dnk 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Maldives </td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>350</td>
+		<td>
+			<a href="https://github.com/eisblume-admin">
+				<img src="https://avatars.githubusercontent.com/u/286218840?s=72&u=40b8186a116b14654440da2bb40945e441e798aa&v=4" width="24" alt="Avatar of eisblume-admin"> eisblume-admin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#eisblume-admin">Copy rank badge</a><br/>
+			Eisblume Admin
+		</td>
+		<td>Eisblume </td>
+		<td>No Twitter Username</td>
+		<td>Maldives</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>351</td>
 		<td>
 			<a href="https://github.com/Rajendratma">
 				<img src="https://avatars.githubusercontent.com/u/264075617?s=72&u=83bd7e704fed1c95fc138e84f4c308ddb031fcc0&v=4" width="24" alt="Avatar of Rajendratma"> Rajendratma
@@ -4566,7 +4670,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>344</td>
+		<td>352</td>
 		<td>
 			<a href="https://github.com/ZoniqueHoldings">
 				<img src="https://avatars.githubusercontent.com/u/345933354?s=72&v=4" width="24" alt="Avatar of ZoniqueHoldings"> ZoniqueHoldings
@@ -4579,7 +4683,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>345</td>
+		<td>353</td>
 		<td>
 			<a href="https://github.com/Ahmed-Mubaarak">
 				<img src="https://avatars.githubusercontent.com/u/324201271?s=72&v=4" width="24" alt="Avatar of Ahmed-Mubaarak"> Ahmed-Mubaarak
@@ -4592,7 +4696,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>346</td>
+		<td>354</td>
 		<td>
 			<a href="https://github.com/masiyath">
 				<img src="https://avatars.githubusercontent.com/u/305881556?s=72&v=4" width="24" alt="Avatar of masiyath"> masiyath
@@ -4605,7 +4709,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>347</td>
+		<td>355</td>
 		<td>
 			<a href="https://github.com/mvtechguy">
 				<img src="https://avatars.githubusercontent.com/u/89780635?s=72&v=4" width="24" alt="Avatar of mvtechguy"> mvtechguy
@@ -4618,7 +4722,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>348</td>
+		<td>356</td>
 		<td>
 			<a href="https://github.com/ahmedmihadh">
 				<img src="https://avatars.githubusercontent.com/u/267310935?s=72&v=4" width="24" alt="Avatar of ahmedmihadh"> ahmedmihadh
@@ -4631,7 +4735,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>349</td>
+		<td>357</td>
 		<td>
 			<a href="https://github.com/maasihhassan-arch">
 				<img src="https://avatars.githubusercontent.com/u/273227860?s=72&v=4" width="24" alt="Avatar of maasihhassan-arch"> maasihhassan-arch
@@ -4644,7 +4748,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>350</td>
+		<td>358</td>
 		<td>
 			<a href="https://github.com/palmbeams">
 				<img src="https://avatars.githubusercontent.com/u/251636638?s=72&u=62f1e0d1416156f258f594af61cb4868d8e6936d&v=4" width="24" alt="Avatar of palmbeams"> palmbeams
@@ -4657,7 +4761,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>351</td>
+		<td>359</td>
 		<td>
 			<a href="https://github.com/ad1txx1">
 				<img src="https://avatars.githubusercontent.com/u/103532463?s=72&u=3fcfa85b37890e2b23f37a61e5f8e70041c440d0&v=4" width="24" alt="Avatar of ad1txx1"> ad1txx1
@@ -4670,7 +4774,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>352</td>
+		<td>360</td>
 		<td>
 			<a href="https://github.com/LightRaysQ">
 				<img src="https://avatars.githubusercontent.com/u/83274131?s=72&u=d736dec37f7a78174b27026e338bf236c8609814&v=4" width="24" alt="Avatar of LightRaysQ"> LightRaysQ
@@ -4683,7 +4787,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>353</td>
+		<td>361</td>
 		<td>
 			<a href="https://github.com/hucein-shammaz">
 				<img src="https://avatars.githubusercontent.com/u/344205099?s=72&u=73861e53c7ac794e68506d5d635311cb984ce4a6&v=4" width="24" alt="Avatar of hucein-shammaz"> hucein-shammaz
@@ -4696,7 +4800,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>354</td>
+		<td>362</td>
 		<td>
 			<a href="https://github.com/cowdyy">
 				<img src="https://avatars.githubusercontent.com/u/266109185?s=72&v=4" width="24" alt="Avatar of cowdyy"> cowdyy
@@ -4709,7 +4813,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>355</td>
+		<td>363</td>
 		<td>
 			<a href="https://github.com/maldivesboatclub">
 				<img src="https://avatars.githubusercontent.com/u/287676336?s=72&v=4" width="24" alt="Avatar of maldivesboatclub"> maldivesboatclub
@@ -4722,7 +4826,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>356</td>
+		<td>364</td>
 		<td>
 			<a href="https://github.com/leggit-mv">
 				<img src="https://avatars.githubusercontent.com/u/193298978?s=72&v=4" width="24" alt="Avatar of leggit-mv"> leggit-mv
@@ -4735,7 +4839,7 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>357</td>
+		<td>365</td>
 		<td>
 			<a href="https://github.com/techshamaldives">
 				<img src="https://avatars.githubusercontent.com/u/132570650?s=72&u=7c6c5f12e773a8471eabf66de4eb04a59bbb25fd&v=4" width="24" alt="Avatar of techshamaldives"> techshamaldives
@@ -4745,19 +4849,6 @@ There are `801 users`  in Maldives. You need at least `0 followers` to be on thi
 		<td>Techsha Maldives </td>
 		<td>No Twitter Username</td>
 		<td>Maldives</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>358</td>
-		<td>
-			<a href="https://github.com/maldivesfishing">
-				<img src="https://avatars.githubusercontent.com/u/338187847?s=72&v=4" width="24" alt="Avatar of maldivesfishing"> maldivesfishing
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/maldives.md#maldivesfishing">Copy rank badge</a><br/>
-			Maldives Fishing
-		</td>
-		<td>Marvel Filmy </td>
-		<td>No Twitter Username</td>
-		<td>Andhaleebuge, Ga.Maamendhoo, Maldives</td>
 		<td>1</td>
 	</tr>
 </table>
