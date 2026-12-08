@@ -5,11 +5,11 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/7/79/Flag_of_Nigeria.svg" alt="Nigeria">
 </a>
 
-The `public contributions` by users in Nigeria on `2026/10/26 2:38 PM UTC`. This list contains users from `Nigeria` and cities `Lagos` `Ibadan` `Abuja` `Port-harcourt` `Benin-city` `Ilorin` `Kano`.
+The `public contributions` by users in Nigeria on `2026/12/8 8:40 AM UTC`. This list contains users from `Nigeria` and cities `Lagos` `Ibadan` `Abuja` `Port-harcourt` `Benin-city` `Ilorin` `Kano`.
 
 There are `138 countries` and `675 cities` can be found [here](https://github.com/xiv3r/top-github-users-ranking).
 
-There are `992 users`  in Nigeria. You need at least `80 followers` to be on this list.
+There are `992 users`  in Nigeria. You need at least `79 followers` to be on this list.
 
 🏅 Looking for a shareable ranking badge? Visit the [Nigeria GitHub user ranking page](https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md) to view the country rankings and copy the ready-made badge snippet for your GitHub profile or README.
 
@@ -117,7 +117,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Freelancer </td>
 		<td><a href="https://twitter.com/wealthometer_10">wealthometer_10</a></td>
 		<td>Nigeria</td>
-		<td>91165</td>
+		<td>139626</td>
 	</tr>
 	<tr>
 		<td>2</td>
@@ -130,20 +130,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/Shigosag">Shigosag</a></td>
 		<td>Nigeria</td>
-		<td>14780</td>
+		<td>20979</td>
 	</tr>
 	<tr>
 		<td>3</td>
 		<td>
-			<a href="https://github.com/AIEraDev">
-				<img src="https://avatars.githubusercontent.com/u/80651195?s=72&u=4289fa071306f91a7a95466b83c91c788e5cc756&v=4" width="24" alt="Avatar of AIEraDev"> AIEraDev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AIEraDev">Copy rank badge</a><br/>
-			Abdulkabir Musa
+			<a href="https://github.com/Abiorh001">
+				<img src="https://avatars.githubusercontent.com/u/111014145?s=72&u=684b2a5c5cc6932c0e13abfa5dcc637efe196e0f&v=4" width="24" alt="Avatar of Abiorh001"> Abiorh001
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Abiorh001">Copy rank badge</a><br/>
+			Abiola  Adeshina
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/AIEraDev">AIEraDev</a></td>
-		<td>Nigeria.</td>
-		<td>5856</td>
+		<td>@omnirexflora-labs  </td>
+		<td><a href="https://twitter.com/abiorhmangana">abiorhmangana</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>6490</td>
 	</tr>
 	<tr>
 		<td>4</td>
@@ -156,75 +156,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>5461</td>
+		<td>5464</td>
 	</tr>
 	<tr>
 		<td>5</td>
 		<td>
-			<a href="https://github.com/Abiorh001">
-				<img src="https://avatars.githubusercontent.com/u/111014145?s=72&u=684b2a5c5cc6932c0e13abfa5dcc637efe196e0f&v=4" width="24" alt="Avatar of Abiorh001"> Abiorh001
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Abiorh001">Copy rank badge</a><br/>
-			Abiola  Adeshina
+			<a href="https://github.com/influx6">
+				<img src="https://avatars.githubusercontent.com/u/131629?s=72&u=077ae20589d63892f7e7a4f4782067125356b4f6&v=4" width="24" alt="Avatar of influx6"> influx6
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#influx6">Copy rank badge</a><br/>
+			Ewetumo Alexander
 		</td>
-		<td>@omnirexflora-labs  </td>
-		<td><a href="https://twitter.com/abiorhmangana">abiorhmangana</a></td>
+		<td>@ewe-studios  </td>
+		<td><a href="https://twitter.com/influx6">influx6</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>5131</td>
+		<td>5281</td>
 	</tr>
 	<tr>
 		<td>6</td>
-		<td>
-			<a href="https://github.com/DominusKelvin">
-				<img src="https://avatars.githubusercontent.com/u/24433274?s=72&u=08a3c9e98876b28d25eefc7dfb20a588232246c7&v=4" width="24" alt="Avatar of DominusKelvin"> DominusKelvin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DominusKelvin">Copy rank badge</a><br/>
-			Kelvin Oghenerhoro Omereshone
-		</td>
-		<td>@sailscastshq  </td>
-		<td><a href="https://twitter.com/dominus_kelvin">dominus_kelvin</a></td>
-		<td>Nigeria</td>
-		<td>4824</td>
-	</tr>
-	<tr>
-		<td>7</td>
-		<td>
-			<a href="https://github.com/gokedev">
-				<img src="https://avatars.githubusercontent.com/u/177251760?s=72&v=4" width="24" alt="Avatar of gokedev"> gokedev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gokedev">Copy rank badge</a><br/>
-			Agbaje Stephen
-		</td>
-		<td>Anywhere  </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>4763</td>
-	</tr>
-	<tr>
-		<td>8</td>
-		<td>
-			<a href="https://github.com/Saber1Y">
-				<img src="https://avatars.githubusercontent.com/u/117592060?s=72&u=6e616c431f39f68a57fee4ee2f00f9e5e066412d&v=4" width="24" alt="Avatar of Saber1Y"> Saber1Y
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Saber1Y">Copy rank badge</a><br/>
-			Akintobi Ayodeji
-		</td>
-		<td>@shoply  </td>
-		<td><a href="https://twitter.com/Sabercodes123">Sabercodes123</a></td>
-		<td>Nigeria</td>
-		<td>4334</td>
-	</tr>
-	<tr>
-		<td>9</td>
-		<td>
-			<a href="https://github.com/Adedoyin-Emmanuel">
-				<img src="https://avatars.githubusercontent.com/u/88517758?s=72&u=91c8f5c46ab7d51342ee981adcaafb2a999b0a42&v=4" width="24" alt="Avatar of Adedoyin-Emmanuel"> Adedoyin-Emmanuel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Adedoyin-Emmanuel">Copy rank badge</a><br/>
-			Adedoyin Emmanuel Adeniyi
-		</td>
-		<td>@natively-ai </td>
-		<td><a href="https://twitter.com/Emmysoft_Tm">Emmysoft_Tm</a></td>
-		<td>Lagos state Nigeria</td>
-		<td>4205</td>
-	</tr>
-	<tr>
-		<td>10</td>
 		<td>
 			<a href="https://github.com/Oluwaseyi89">
 				<img src="https://avatars.githubusercontent.com/u/96322419?s=72&u=0876c51ceb1aafb44f6cf3953b95ea2622b4d571&v=4" width="24" alt="Avatar of Oluwaseyi89"> Oluwaseyi89
@@ -234,10 +182,101 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>3432</td>
+		<td>4917</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>
+			<a href="https://github.com/DominusKelvin">
+				<img src="https://avatars.githubusercontent.com/u/24433274?s=72&u=08a3c9e98876b28d25eefc7dfb20a588232246c7&v=4" width="24" alt="Avatar of DominusKelvin"> DominusKelvin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DominusKelvin">Copy rank badge</a><br/>
+			Kelvin Oghenerhoro Omereshone
+		</td>
+		<td>@sailscastshq  </td>
+		<td><a href="https://twitter.com/dominus_kelvin">dominus_kelvin</a></td>
+		<td>Nigeria</td>
+		<td>4781</td>
+	</tr>
+	<tr>
+		<td>8</td>
+		<td>
+			<a href="https://github.com/AIEraDev">
+				<img src="https://avatars.githubusercontent.com/u/80651195?s=72&u=4289fa071306f91a7a95466b83c91c788e5cc756&v=4" width="24" alt="Avatar of AIEraDev"> AIEraDev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AIEraDev">Copy rank badge</a><br/>
+			Abdulkabir Musa
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/AIEraDev">AIEraDev</a></td>
+		<td>Nigeria.</td>
+		<td>4697</td>
+	</tr>
+	<tr>
+		<td>9</td>
+		<td>
+			<a href="https://github.com/gokedev">
+				<img src="https://avatars.githubusercontent.com/u/177251760?s=72&v=4" width="24" alt="Avatar of gokedev"> gokedev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gokedev">Copy rank badge</a><br/>
+			Agbaje Stephen
+		</td>
+		<td>Anywhere  </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>4670</td>
+	</tr>
+	<tr>
+		<td>10</td>
+		<td>
+			<a href="https://github.com/Saber1Y">
+				<img src="https://avatars.githubusercontent.com/u/117592060?s=72&u=6e616c431f39f68a57fee4ee2f00f9e5e066412d&v=4" width="24" alt="Avatar of Saber1Y"> Saber1Y
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Saber1Y">Copy rank badge</a><br/>
+			Akintobi Ayodeji
+		</td>
+		<td>@shoply  </td>
+		<td><a href="https://twitter.com/Sabercodes123">Sabercodes123</a></td>
+		<td>Nigeria</td>
+		<td>4597</td>
 	</tr>
 	<tr>
 		<td>11</td>
+		<td>
+			<a href="https://github.com/Adedoyin-Emmanuel">
+				<img src="https://avatars.githubusercontent.com/u/88517758?s=72&u=91c8f5c46ab7d51342ee981adcaafb2a999b0a42&v=4" width="24" alt="Avatar of Adedoyin-Emmanuel"> Adedoyin-Emmanuel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Adedoyin-Emmanuel">Copy rank badge</a><br/>
+			Adedoyin Emmanuel Adeniyi
+		</td>
+		<td>@natively-ai </td>
+		<td><a href="https://twitter.com/Emmysoft_Tm">Emmysoft_Tm</a></td>
+		<td>Lagos state Nigeria</td>
+		<td>4305</td>
+	</tr>
+	<tr>
+		<td>12</td>
+		<td>
+			<a href="https://github.com/webong">
+				<img src="https://avatars.githubusercontent.com/u/30173059?s=72&u=2ebd45d5eadfdd3021aa5de2be6b528835339c90&v=4" width="24" alt="Avatar of webong"> webong
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#webong">Copy rank badge</a><br/>
+			Wisdom Ebong
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/wisdomaebong">wisdomaebong</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>3690</td>
+	</tr>
+	<tr>
+		<td>13</td>
+		<td>
+			<a href="https://github.com/idowuseyi">
+				<img src="https://avatars.githubusercontent.com/u/106804924?s=72&u=fa99f13f9117f988b4d16226481f799ec6dc2c63&v=4" width="24" alt="Avatar of idowuseyi"> idowuseyi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#idowuseyi">Copy rank badge</a><br/>
+			Oluwaseyi Idowu
+		</td>
+		<td>Ko Content Studios </td>
+		<td><a href="https://twitter.com/idowuseyi22">idowuseyi22</a></td>
+		<td>Ibadan, Nigeria 200132</td>
+		<td>3445</td>
+	</tr>
+	<tr>
+		<td>14</td>
 		<td>
 			<a href="https://github.com/jbnikky13">
 				<img src="https://avatars.githubusercontent.com/u/79281031?s=72&u=6b8e6e5f80829f8ab2315253f971b2e4088baf81&v=4" width="24" alt="Avatar of jbnikky13"> jbnikky13
@@ -247,10 +286,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Pharmiq  </td>
 		<td>No Twitter Username</td>
 		<td>Nigeria </td>
-		<td>3273</td>
+		<td>3347</td>
 	</tr>
 	<tr>
-		<td>12</td>
+		<td>15</td>
+		<td>
+			<a href="https://github.com/FeezyHendrix">
+				<img src="https://avatars.githubusercontent.com/u/27918971?s=72&u=cc831d2da80465c6cf02493943873ef9ed2f7fcd&v=4" width="24" alt="Avatar of FeezyHendrix"> FeezyHendrix
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#FeezyHendrix">Copy rank badge</a><br/>
+			HNDRX
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/feezyhendrix">feezyhendrix</a></td>
+		<td>Lagos, Nigeria.</td>
+		<td>2889</td>
+	</tr>
+	<tr>
+		<td>16</td>
 		<td>
 			<a href="https://github.com/kromate">
 				<img src="https://avatars.githubusercontent.com/u/52849936?s=72&u=bce00945fbd5c631a8ddf3f06166f401f2198017&v=4" width="24" alt="Avatar of kromate"> kromate
@@ -260,10 +312,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@taaskly </td>
 		<td><a href="https://twitter.com/kromate_24">kromate_24</a></td>
 		<td>Nigeria</td>
-		<td>2840</td>
+		<td>2864</td>
 	</tr>
 	<tr>
-		<td>13</td>
+		<td>17</td>
+		<td>
+			<a href="https://github.com/terhemeniorwua-png">
+				<img src="https://avatars.githubusercontent.com/u/254873030?s=72&u=576e2f65f20581854808e37af7a3e6aba8251415&v=4" width="24" alt="Avatar of terhemeniorwua-png"> terhemeniorwua-png
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#terhemeniorwua-png">Copy rank badge</a><br/>
+			Philip Iorwua
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/PIorwua12080">PIorwua12080</a></td>
+		<td>Nigeria</td>
+		<td>2861</td>
+	</tr>
+	<tr>
+		<td>18</td>
 		<td>
 			<a href="https://github.com/opeolluwa">
 				<img src="https://avatars.githubusercontent.com/u/67811147?s=72&u=d726e7d724fcd6c2999e39a163b8646ae3336f23&v=4" width="24" alt="Avatar of opeolluwa"> opeolluwa
@@ -273,10 +338,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@tranqbay  </td>
 		<td><a href="https://twitter.com/_opeolluwa">_opeolluwa</a></td>
 		<td>Abeokuta, Nigeria</td>
-		<td>2439</td>
+		<td>2823</td>
 	</tr>
 	<tr>
-		<td>14</td>
+		<td>19</td>
 		<td>
 			<a href="https://github.com/zeemscript">
 				<img src="https://avatars.githubusercontent.com/u/150973162?s=72&u=31f1e1bf30ac1b30115a2c15f64571113ee4db56&v=4" width="24" alt="Avatar of zeemscript"> zeemscript
@@ -284,38 +349,12 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 			Sakariyah Abdulhazeem
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/zeemscript">zeemscript</a></td>
 		<td>Nigeria</td>
-		<td>2233</td>
+		<td>2741</td>
 	</tr>
 	<tr>
-		<td>15</td>
-		<td>
-			<a href="https://github.com/codetesla51">
-				<img src="https://avatars.githubusercontent.com/u/149274873?s=72&u=922ff9ddffa2162bcf09baf7af92909cc349e4ba&v=4" width="24" alt="Avatar of codetesla51"> codetesla51
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codetesla51">Copy rank badge</a><br/>
-			OLADELE Usman
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>2184</td>
-	</tr>
-	<tr>
-		<td>16</td>
-		<td>
-			<a href="https://github.com/ALIPHATICHYD">
-				<img src="https://avatars.githubusercontent.com/u/105937740?s=72&u=d41ff5d541c1774c78be05c742f40bd08d5946b0&v=4" width="24" alt="Avatar of ALIPHATICHYD"> ALIPHATICHYD
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ALIPHATICHYD">Copy rank badge</a><br/>
-			ALIPHATIC D. ‎فؤاد
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ALIPHATIC_F">ALIPHATIC_F</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>2162</td>
-	</tr>
-	<tr>
-		<td>17</td>
+		<td>20</td>
 		<td>
 			<a href="https://github.com/dammy001">
 				<img src="https://avatars.githubusercontent.com/u/30652791?s=72&u=00b59143661ae5a3e6b36e4c7ea2bf3493818721&v=4" width="24" alt="Avatar of dammy001"> dammy001
@@ -325,59 +364,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/laravel00">laravel00</a></td>
 		<td>Lagos Nigeria</td>
-		<td>2149</td>
-	</tr>
-	<tr>
-		<td>18</td>
-		<td>
-			<a href="https://github.com/appcypher">
-				<img src="https://avatars.githubusercontent.com/u/20358651?s=72&u=2f27bb68d4f74a1564df0be631a47619b44b64cb&v=4" width="24" alt="Avatar of appcypher"> appcypher
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#appcypher">Copy rank badge</a><br/>
-			Stephen Akinyemi
-		</td>
-		<td>@superradcompany </td>
-		<td><a href="https://twitter.com/theappcypher">theappcypher</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>2010</td>
-	</tr>
-	<tr>
-		<td>19</td>
-		<td>
-			<a href="https://github.com/bytegen-dev">
-				<img src="https://avatars.githubusercontent.com/u/105110746?s=72&u=db8e12abcf862cc6765c6e16846772332c0b9956&v=4" width="24" alt="Avatar of bytegen-dev"> bytegen-dev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bytegen-dev">Copy rank badge</a><br/>
-			Isaac.
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/bytegen_dev">bytegen_dev</a></td>
-		<td>lagos</td>
-		<td>1946</td>
-	</tr>
-	<tr>
-		<td>20</td>
-		<td>
-			<a href="https://github.com/Mastersam07">
-				<img src="https://avatars.githubusercontent.com/u/31275429?s=72&u=67f00bc7779b7129494f23dfc1b2f56b2f8f9374&v=4" width="24" alt="Avatar of Mastersam07"> Mastersam07
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Mastersam07">Copy rank badge</a><br/>
-			Samuel Abada
-		</td>
-		<td>@nexlabstudio </td>
-		<td><a href="https://twitter.com/mastersam_">mastersam_</a></td>
-		<td>Nigeria</td>
-		<td>1845</td>
+		<td>2702</td>
 	</tr>
 	<tr>
 		<td>21</td>
 		<td>
-			<a href="https://github.com/Nwokike">
-				<img src="https://avatars.githubusercontent.com/u/194400238?s=72&u=b651bcb49a25df65f064b5ac747e672fc16cefd0&v=4" width="24" alt="Avatar of Nwokike"> Nwokike
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nwokike">Copy rank badge</a><br/>
-			Onyeka Nwokike
+			<a href="https://github.com/bahdcoder">
+				<img src="https://avatars.githubusercontent.com/u/19477966?s=72&u=6c1d03fb0135510e98be1e38034597f9d4d685f0&v=4" width="24" alt="Avatar of bahdcoder"> bahdcoder
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bahdcoder">Copy rank badge</a><br/>
+			Frantz Kati
 		</td>
-		<td>Https://kiri.ng </td>
-		<td><a href="https://twitter.com/aham_bu_onyeka">aham_bu_onyeka</a></td>
-		<td>Enugu, Nigeria </td>
-		<td>1843</td>
+		<td>@tenseijs </td>
+		<td><a href="https://twitter.com/bahdcoder">bahdcoder</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>2597</td>
 	</tr>
 	<tr>
 		<td>22</td>
@@ -390,98 +390,98 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/Mr_Bolorunduro">Mr_Bolorunduro</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>1764</td>
+		<td>2532</td>
 	</tr>
 	<tr>
 		<td>23</td>
 		<td>
-			<a href="https://github.com/Pero4l">
-				<img src="https://avatars.githubusercontent.com/u/188460679?s=72&u=fdf6a961d961865fe886beba554a9e903d9e474d&v=4" width="24" alt="Avatar of Pero4l"> Pero4l
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pero4l">Copy rank badge</a><br/>
-			Peter Abahim 
+			<a href="https://github.com/ALIPHATICHYD">
+				<img src="https://avatars.githubusercontent.com/u/105937740?s=72&u=d41ff5d541c1774c78be05c742f40bd08d5946b0&v=4" width="24" alt="Avatar of ALIPHATICHYD"> ALIPHATICHYD
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ALIPHATICHYD">Copy rank badge</a><br/>
+			ALIPHATIC D. ‎فؤاد
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Pero4l">Pero4l</a></td>
-		<td>Jos Nigeria</td>
-		<td>1625</td>
+		<td><a href="https://twitter.com/ALIPHATIC_F">ALIPHATIC_F</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>2311</td>
 	</tr>
 	<tr>
 		<td>24</td>
 		<td>
-			<a href="https://github.com/JesseJohn7">
-				<img src="https://avatars.githubusercontent.com/u/143970775?s=72&u=e509acb0692c856022ca4a6e78b2a76bdb9a5552&v=4" width="24" alt="Avatar of JesseJohn7"> JesseJohn7
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JesseJohn7">Copy rank badge</a><br/>
-			Billionaire Dev 
+			<a href="https://github.com/Nwokike">
+				<img src="https://avatars.githubusercontent.com/u/194400238?s=72&u=b651bcb49a25df65f064b5ac747e672fc16cefd0&v=4" width="24" alt="Avatar of Nwokike"> Nwokike
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nwokike">Copy rank badge</a><br/>
+			Onyeka Nwokike
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Jesse_can_code">Jesse_can_code</a></td>
-		<td>Nigeria</td>
-		<td>1591</td>
+		<td>Https://kiri.ng </td>
+		<td><a href="https://twitter.com/aham_bu_onyeka">aham_bu_onyeka</a></td>
+		<td>Enugu, Nigeria </td>
+		<td>2306</td>
 	</tr>
 	<tr>
 		<td>25</td>
 		<td>
-			<a href="https://github.com/victorcodess">
-				<img src="https://avatars.githubusercontent.com/u/84178696?s=72&u=ab34c0f942957f67cc3de465ce2001f48604bf98&v=4" width="24" alt="Avatar of victorcodess"> victorcodess
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#victorcodess">Copy rank badge</a><br/>
-			Victor Williams
+			<a href="https://github.com/appcypher">
+				<img src="https://avatars.githubusercontent.com/u/20358651?s=72&u=2f27bb68d4f74a1564df0be631a47619b44b64cb&v=4" width="24" alt="Avatar of appcypher"> appcypher
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#appcypher">Copy rank badge</a><br/>
+			Stephen Akinyemi
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/victorwill__">victorwill__</a></td>
+		<td>@superradcompany </td>
+		<td><a href="https://twitter.com/theappcypher">theappcypher</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>1587</td>
+		<td>2272</td>
 	</tr>
 	<tr>
 		<td>26</td>
 		<td>
-			<a href="https://github.com/Ayobami6">
-				<img src="https://avatars.githubusercontent.com/u/91608325?s=72&u=b6fc8fee10416c8b60ed7ac20451be388cbd0c15&v=4" width="24" alt="Avatar of Ayobami6"> Ayobami6
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayobami6">Copy rank badge</a><br/>
-			Ayobami Alaran A.
+			<a href="https://github.com/codetesla51">
+				<img src="https://avatars.githubusercontent.com/u/149274873?s=72&u=922ff9ddffa2162bcf09baf7af92909cc349e4ba&v=4" width="24" alt="Avatar of codetesla51"> codetesla51
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codetesla51">Copy rank badge</a><br/>
+			OLADELE Usman
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/ayobamialaran">ayobamialaran</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1582</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>2155</td>
 	</tr>
 	<tr>
 		<td>27</td>
 		<td>
-			<a href="https://github.com/Itzadetunji">
-				<img src="https://avatars.githubusercontent.com/u/55273527?s=72&u=309e6b6c7c57649150310003971e7e33172accc6&v=4" width="24" alt="Avatar of Itzadetunji"> Itzadetunji
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Itzadetunji">Copy rank badge</a><br/>
-			Adetunji Adeyinka
+			<a href="https://github.com/Mastersam07">
+				<img src="https://avatars.githubusercontent.com/u/31275429?s=72&u=67f00bc7779b7129494f23dfc1b2f56b2f8f9374&v=4" width="24" alt="Avatar of Mastersam07"> Mastersam07
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Mastersam07">Copy rank badge</a><br/>
+			Samuel Abada
 		</td>
-		<td>Migranium </td>
-		<td><a href="https://twitter.com/Itzadetunji1">Itzadetunji1</a></td>
-		<td>Lagos</td>
-		<td>1533</td>
+		<td>@nexlabstudio </td>
+		<td><a href="https://twitter.com/mastersam_">mastersam_</a></td>
+		<td>Nigeria</td>
+		<td>2081</td>
 	</tr>
 	<tr>
 		<td>28</td>
 		<td>
-			<a href="https://github.com/Ifechukwudaniel">
-				<img src="https://avatars.githubusercontent.com/u/47566579?s=72&u=22ac1251337c405cce5f1f58b384f7afbb4d99f6&v=4" width="24" alt="Avatar of Ifechukwudaniel"> Ifechukwudaniel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifechukwudaniel">Copy rank badge</a><br/>
-			ifechukwudaniel.eth
+			<a href="https://github.com/bytegen-dev">
+				<img src="https://avatars.githubusercontent.com/u/105110746?s=72&u=141a0a15eda8e983787932aaedbc90b1fde3e7e2&v=4" width="24" alt="Avatar of bytegen-dev"> bytegen-dev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bytegen-dev">Copy rank badge</a><br/>
+			Isaac.
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/dev_dahniel">dev_dahniel</a></td>
-		<td>Nigeria</td>
-		<td>1530</td>
+		<td><a href="https://twitter.com/bytegen_dev">bytegen_dev</a></td>
+		<td>lagos</td>
+		<td>2042</td>
 	</tr>
 	<tr>
 		<td>29</td>
 		<td>
-			<a href="https://github.com/adelowo">
-				<img src="https://avatars.githubusercontent.com/u/12677701?s=72&u=73e74ebc672d888eeee85bb6ff611c7e72080eb1&v=4" width="24" alt="Avatar of adelowo"> adelowo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adelowo">Copy rank badge</a><br/>
-			Lanre Adelowo
+			<a href="https://github.com/OlaOluwalekan">
+				<img src="https://avatars.githubusercontent.com/u/81148417?s=72&v=4" width="24" alt="Avatar of OlaOluwalekan"> OlaOluwalekan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OlaOluwalekan">Copy rank badge</a><br/>
+			Olalekan Bello
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/lanreadelowo">lanreadelowo</a></td>
+		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>1413</td>
+		<td>1808</td>
 	</tr>
 	<tr>
 		<td>30</td>
@@ -494,166 +494,75 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/timidan_x">timidan_x</a></td>
 		<td>Akure,Nigeria</td>
-		<td>1401</td>
+		<td>1746</td>
 	</tr>
 	<tr>
 		<td>31</td>
 		<td>
-			<a href="https://github.com/Timonwa">
-				<img src="https://avatars.githubusercontent.com/u/63044364?s=72&u=f98587b2736a82788486041a10a7104e27b2f85c&v=4" width="24" alt="Avatar of Timonwa"> Timonwa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timonwa">Copy rank badge</a><br/>
-			Timonwa Akintokun
+			<a href="https://github.com/Emmanuellsensai">
+				<img src="https://avatars.githubusercontent.com/u/86744981?s=72&u=1f43b21895f4caa60c321fcc0da20cfa865fe3db&v=4" width="24" alt="Avatar of Emmanuellsensai"> Emmanuellsensai
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Emmanuellsensai">Copy rank badge</a><br/>
+			Usang Emmanuel 
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/timonwa_">timonwa_</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1345</td>
+		<td>@kolapp-tech </td>
+		<td><a href="https://twitter.com/emmanuellsensai">emmanuellsensai</a></td>
+		<td>Lagos</td>
+		<td>1697</td>
 	</tr>
 	<tr>
 		<td>32</td>
 		<td>
-			<a href="https://github.com/Xor-el">
-				<img src="https://avatars.githubusercontent.com/u/12124088?s=72&u=82faa86333c9b7ebb0e12e675e81ba548016587d&v=4" width="24" alt="Avatar of Xor-el"> Xor-el
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Xor-el">Copy rank badge</a><br/>
-			Ugochukwu Mmaduekwe
+			<a href="https://github.com/Ayobami6">
+				<img src="https://avatars.githubusercontent.com/u/91608325?s=72&u=b6fc8fee10416c8b60ed7ac20451be388cbd0c15&v=4" width="24" alt="Avatar of Ayobami6"> Ayobami6
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayobami6">Copy rank badge</a><br/>
+			Ayobami Alaran A.
 		</td>
-		<td>@pascalcoin  </td>
-		<td>No Twitter Username</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ayobamialaran">ayobamialaran</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>1327</td>
+		<td>1688</td>
 	</tr>
 	<tr>
 		<td>33</td>
 		<td>
-			<a href="https://github.com/Eatosin">
-				<img src="https://avatars.githubusercontent.com/u/89821134?s=72&u=5aeae426fe204e437de050a3533db94e3db9f035&v=4" width="24" alt="Avatar of Eatosin"> Eatosin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Eatosin">Copy rank badge</a><br/>
-			Owadokun Tosin Tobi 
+			<a href="https://github.com/victorcodess">
+				<img src="https://avatars.githubusercontent.com/u/84178696?s=72&u=ab34c0f942957f67cc3de465ce2001f48604bf98&v=4" width="24" alt="Avatar of victorcodess"> victorcodess
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#victorcodess">Copy rank badge</a><br/>
+			Victor Williams
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/TosinOwadokun">TosinOwadokun</a></td>
-		<td>Lagos </td>
-		<td>1323</td>
+		<td><a href="https://twitter.com/victorwill__">victorwill__</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>1678</td>
 	</tr>
 	<tr>
 		<td>34</td>
 		<td>
-			<a href="https://github.com/Vicante-Studio">
-				<img src="https://avatars.githubusercontent.com/u/201077996?s=72&u=b8a12b353b4fb0b00278d9895e3fb442fdf1e486&v=4" width="24" alt="Avatar of Vicante-Studio"> Vicante-Studio
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vicante-Studio">Copy rank badge</a><br/>
-			Victory Batubo
+			<a href="https://github.com/JesseJohn7">
+				<img src="https://avatars.githubusercontent.com/u/143970775?s=72&u=e509acb0692c856022ca4a6e78b2a76bdb9a5552&v=4" width="24" alt="Avatar of JesseJohn7"> JesseJohn7
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JesseJohn7">Copy rank badge</a><br/>
+			Billionaire Dev 
 		</td>
-		<td>Vicante Studio </td>
-		<td><a href="https://twitter.com/vicante_builds">vicante_builds</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Jesse_can_code">Jesse_can_code</a></td>
 		<td>Nigeria</td>
-		<td>1309</td>
+		<td>1643</td>
 	</tr>
 	<tr>
 		<td>35</td>
 		<td>
-			<a href="https://github.com/webong">
-				<img src="https://avatars.githubusercontent.com/u/30173059?s=72&u=2ebd45d5eadfdd3021aa5de2be6b528835339c90&v=4" width="24" alt="Avatar of webong"> webong
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#webong">Copy rank badge</a><br/>
-			Wisdom Ebong
+			<a href="https://github.com/uncoooloj">
+				<img src="https://avatars.githubusercontent.com/u/54636985?s=72&u=1d6630003d5670febc250af2c50bd4bc98376313&v=4" width="24" alt="Avatar of uncoooloj"> uncoooloj
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#uncoooloj">Copy rank badge</a><br/>
+			Ojimaojo Udale-Ameh
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/wisdomaebong">wisdomaebong</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1264</td>
+		<td><a href="https://twitter.com/uncooloj">uncooloj</a></td>
+		<td>Nigeria</td>
+		<td>1643</td>
 	</tr>
 	<tr>
 		<td>36</td>
-		<td>
-			<a href="https://github.com/fasakinhenry">
-				<img src="https://avatars.githubusercontent.com/u/138019892?s=72&u=d18ac87ee06aeeb5b8aee910aa164fcd5512e8de&v=4" width="24" alt="Avatar of fasakinhenry"> fasakinhenry
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fasakinhenry">Copy rank badge</a><br/>
-			Fasakin Henry
-		</td>
-		<td>@henqsoft </td>
-		<td><a href="https://twitter.com/henqsoft">henqsoft</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1260</td>
-	</tr>
-	<tr>
-		<td>37</td>
-		<td>
-			<a href="https://github.com/DavidTimi1">
-				<img src="https://avatars.githubusercontent.com/u/112693972?s=72&u=d95382d01b3570acaff16f52d82024d70c168dc5&v=4" width="24" alt="Avatar of DavidTimi1"> DavidTimi1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DavidTimi1">Copy rank badge</a><br/>
-			David Uwagbale (Dev_id)
-		</td>
-		<td>@liquidramp </td>
-		<td><a href="https://twitter.com/DavidTimi_1">DavidTimi_1</a></td>
-		<td>Nigeria </td>
-		<td>1237</td>
-	</tr>
-	<tr>
-		<td>38</td>
-		<td>
-			<a href="https://github.com/phoenixdahdev">
-				<img src="https://avatars.githubusercontent.com/u/142177584?s=72&u=67f11e49dd9e8eae281a11a1b6a53575a6c6bea3&v=4" width="24" alt="Avatar of phoenixdahdev"> phoenixdahdev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#phoenixdahdev">Copy rank badge</a><br/>
-			Ayomikun Araoye
-		</td>
-		<td>Freelancer </td>
-		<td><a href="https://twitter.com/phoenixdahdev">phoenixdahdev</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1223</td>
-	</tr>
-	<tr>
-		<td>39</td>
-		<td>
-			<a href="https://github.com/Eshy10">
-				<img src="https://avatars.githubusercontent.com/u/52670459?s=72&u=1d2abb98a2371dc1faf3dfb59f06d6e1ba8e9a8f&v=4" width="24" alt="Avatar of Eshy10"> Eshy10
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Eshy10">Copy rank badge</a><br/>
-			Adeshola Adewale
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>1159</td>
-	</tr>
-	<tr>
-		<td>40</td>
-		<td>
-			<a href="https://github.com/TropicolX">
-				<img src="https://avatars.githubusercontent.com/u/68024640?s=72&u=145a0a55fca89f25dcaa323865c2651074f1a243&v=4" width="24" alt="Avatar of TropicolX"> TropicolX
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TropicolX">Copy rank badge</a><br/>
-			Oluwabusayo Jacobs
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/TropicolX">TropicolX</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1142</td>
-	</tr>
-	<tr>
-		<td>41</td>
-		<td>
-			<a href="https://github.com/terhemeniorwua-png">
-				<img src="https://avatars.githubusercontent.com/u/254873030?s=72&u=576e2f65f20581854808e37af7a3e6aba8251415&v=4" width="24" alt="Avatar of terhemeniorwua-png"> terhemeniorwua-png
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#terhemeniorwua-png">Copy rank badge</a><br/>
-			Philip Iorwua
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/PIorwua12080">PIorwua12080</a></td>
-		<td>Nigeria</td>
-		<td>1142</td>
-	</tr>
-	<tr>
-		<td>42</td>
-		<td>
-			<a href="https://github.com/Juadebfm">
-				<img src="https://avatars.githubusercontent.com/u/97069600?s=72&u=0127eb701d8e82407aad0525104881071a71c197&v=4" width="24" alt="Avatar of Juadebfm"> Juadebfm
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Juadebfm">Copy rank badge</a><br/>
-			Julius Adebowale Gabriel
-		</td>
-		<td>Remote/hybrid </td>
-		<td><a href="https://twitter.com/Juadeb1">Juadeb1</a></td>
-		<td>Lagos, Nigeria.</td>
-		<td>1136</td>
-	</tr>
-	<tr>
-		<td>43</td>
 		<td>
 			<a href="https://github.com/emarkees">
 				<img src="https://avatars.githubusercontent.com/u/85732251?s=72&u=672d3d6ce60ad8466ce0a72b4c4cd04272fb5aaa&v=4" width="24" alt="Avatar of emarkees"> emarkees
@@ -663,23 +572,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Full-stack Developer </td>
 		<td><a href="https://twitter.com/McEmarkees">McEmarkees</a></td>
 		<td>Nigeria</td>
-		<td>1126</td>
+		<td>1639</td>
 	</tr>
 	<tr>
-		<td>44</td>
+		<td>37</td>
 		<td>
-			<a href="https://github.com/OlaOluwalekan">
-				<img src="https://avatars.githubusercontent.com/u/81148417?s=72&v=4" width="24" alt="Avatar of OlaOluwalekan"> OlaOluwalekan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OlaOluwalekan">Copy rank badge</a><br/>
-			Olalekan Bello
+			<a href="https://github.com/Timonwa">
+				<img src="https://avatars.githubusercontent.com/u/63044364?s=72&u=f98587b2736a82788486041a10a7104e27b2f85c&v=4" width="24" alt="Avatar of Timonwa"> Timonwa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timonwa">Copy rank badge</a><br/>
+			Timonwa Akintokun
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/timonwa_">timonwa_</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>1109</td>
+		<td>1618</td>
 	</tr>
 	<tr>
-		<td>45</td>
+		<td>38</td>
 		<td>
 			<a href="https://github.com/fellyph">
 				<img src="https://avatars.githubusercontent.com/u/330792?s=72&u=ca4d70244a8cc6cc65a929f2f33238876fbc3fff&v=4" width="24" alt="Avatar of fellyph"> fellyph
@@ -689,309 +598,49 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@automattic </td>
 		<td><a href="https://twitter.com/fellyph">fellyph</a></td>
 		<td>Lagos, Portugal</td>
-		<td>1076</td>
+		<td>1564</td>
 	</tr>
 	<tr>
-		<td>46</td>
+		<td>39</td>
 		<td>
-			<a href="https://github.com/steph-crown">
-				<img src="https://avatars.githubusercontent.com/u/49078472?s=72&u=d753ad44825af15d76a2d30f0554fc5fd1781214&v=4" width="24" alt="Avatar of steph-crown"> steph-crown
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#steph-crown">Copy rank badge</a><br/>
-			Stephen Emmanuel
+			<a href="https://github.com/Eatosin">
+				<img src="https://avatars.githubusercontent.com/u/89821134?s=72&u=5aeae426fe204e437de050a3533db94e3db9f035&v=4" width="24" alt="Avatar of Eatosin"> Eatosin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Eatosin">Copy rank badge</a><br/>
+			Owadokun Tosin Tobi 
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/stephcrown06">stephcrown06</a></td>
-		<td>Lagos</td>
-		<td>1062</td>
+		<td><a href="https://twitter.com/TosinOwadokun">TosinOwadokun</a></td>
+		<td>Lagos </td>
+		<td>1442</td>
 	</tr>
 	<tr>
-		<td>47</td>
+		<td>40</td>
 		<td>
-			<a href="https://github.com/JayWebtech">
-				<img src="https://avatars.githubusercontent.com/u/45628811?s=72&u=78d48e0404aa61ddaad780e55fc620e118f27ae4&v=4" width="24" alt="Avatar of JayWebtech"> JayWebtech
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JayWebtech">Copy rank badge</a><br/>
-			Adamu Jethro
-		</td>
-		<td>Software Developer </td>
-		<td><a href="https://twitter.com/jaykosai">jaykosai</a></td>
-		<td>Nigeria</td>
-		<td>1058</td>
-	</tr>
-	<tr>
-		<td>48</td>
-		<td>
-			<a href="https://github.com/FeezyHendrix">
-				<img src="https://avatars.githubusercontent.com/u/27918971?s=72&u=cc831d2da80465c6cf02493943873ef9ed2f7fcd&v=4" width="24" alt="Avatar of FeezyHendrix"> FeezyHendrix
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#FeezyHendrix">Copy rank badge</a><br/>
-			HNDRX
+			<a href="https://github.com/adelowo">
+				<img src="https://avatars.githubusercontent.com/u/12677701?s=72&u=73e74ebc672d888eeee85bb6ff611c7e72080eb1&v=4" width="24" alt="Avatar of adelowo"> adelowo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adelowo">Copy rank badge</a><br/>
+			Lanre Adelowo
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/feezyhendrix">feezyhendrix</a></td>
-		<td>Lagos, Nigeria.</td>
-		<td>1057</td>
+		<td><a href="https://twitter.com/lanreadelowo">lanreadelowo</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>1428</td>
 	</tr>
 	<tr>
-		<td>49</td>
+		<td>41</td>
 		<td>
-			<a href="https://github.com/zieeco">
-				<img src="https://avatars.githubusercontent.com/u/59397159?s=72&u=b94d0705b01e828ca96a7b370c1e94a3106050e9&v=4" width="24" alt="Avatar of zieeco"> zieeco
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#zieeco">Copy rank badge</a><br/>
-			zieeco
+			<a href="https://github.com/Xor-el">
+				<img src="https://avatars.githubusercontent.com/u/12124088?s=72&u=82faa86333c9b7ebb0e12e675e81ba548016587d&v=4" width="24" alt="Avatar of Xor-el"> Xor-el
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Xor-el">Copy rank badge</a><br/>
+			Ugochukwu Mmaduekwe
 		</td>
-		<td>Available For Hire </td>
-		<td><a href="https://twitter.com/zieecodes">zieecodes</a></td>
-		<td>Lagos Nigeria</td>
-		<td>1051</td>
-	</tr>
-	<tr>
-		<td>50</td>
-		<td>
-			<a href="https://github.com/princecodes247">
-				<img src="https://avatars.githubusercontent.com/u/70610428?s=72&u=8c1e3a1a499f6b893a12dcef9be1924d705d5d43&v=4" width="24" alt="Avatar of princecodes247"> princecodes247
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#princecodes247">Copy rank badge</a><br/>
-			Prince Gbalam
-		</td>
-		<td>Deel </td>
-		<td><a href="https://twitter.com/princecodes247">princecodes247</a></td>
-		<td>Bayelsa, Nigeria</td>
-		<td>1044</td>
-	</tr>
-	<tr>
-		<td>51</td>
-		<td>
-			<a href="https://github.com/GideonBature">
-				<img src="https://avatars.githubusercontent.com/u/83569891?s=72&u=9ed4fa1b620d8811494cef27aa8a3bdc5988168e&v=4" width="24" alt="Avatar of GideonBature"> GideonBature
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#GideonBature">Copy rank badge</a><br/>
-			Gideon Bature
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/0xGideonBature">0xGideonBature</a></td>
-		<td>Nigeria</td>
-		<td>1039</td>
-	</tr>
-	<tr>
-		<td>52</td>
-		<td>
-			<a href="https://github.com/boxpositron">
-				<img src="https://avatars.githubusercontent.com/u/10262596?s=72&u=f6cd7249d5e1d99da593e852b35eddeffe2d0897&v=4" width="24" alt="Avatar of boxpositron"> boxpositron
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#boxpositron">Copy rank badge</a><br/>
-			David Ibia
-		</td>
-		<td>@boxmarshall  @reoclo <br/></td>
-		<td><a href="https://twitter.com/boxpositron">boxpositron</a></td>
-		<td>Nigeria</td>
-		<td>1025</td>
-	</tr>
-	<tr>
-		<td>53</td>
-		<td>
-			<a href="https://github.com/abdulboyprogramming-arch">
-				<img src="https://avatars.githubusercontent.com/u/227305340?s=72&u=ca264d31415f49055af5d8e1544eabb832ba12a3&v=4" width="24" alt="Avatar of abdulboyprogramming-arch"> abdulboyprogramming-arch
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abdulboyprogramming-arch">Copy rank badge</a><br/>
-			Abdulrahman Adeeyo
-		</td>
-		<td>Abdulboy Programming Enterprise <br/></td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>1014</td>
-	</tr>
-	<tr>
-		<td>54</td>
-		<td>
-			<a href="https://github.com/dax-side">
-				<img src="https://avatars.githubusercontent.com/u/101389494?s=72&u=f5e966e0bca338fbac03eeba55674b7c7f116a48&v=4" width="24" alt="Avatar of dax-side"> dax-side
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dax-side">Copy rank badge</a><br/>
-			Damola Adegbite
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria (Open to remote)</td>
-		<td>1014</td>
-	</tr>
-	<tr>
-		<td>55</td>
-		<td>
-			<a href="https://github.com/Wizdave97">
-				<img src="https://avatars.githubusercontent.com/u/31099392?s=72&u=7c0e9fdcf5a8949c62add698b25e80a8c0289d21&v=4" width="24" alt="Avatar of Wizdave97"> Wizdave97
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Wizdave97">Copy rank badge</a><br/>
-			David Salami
-		</td>
-		<td>Polytope Labs </td>
-		<td><a href="https://twitter.com/david_of_earth">david_of_earth</a></td>
-		<td>Lagos , Nigeria</td>
-		<td>1013</td>
-	</tr>
-	<tr>
-		<td>56</td>
-		<td>
-			<a href="https://github.com/mcfriend99">
-				<img src="https://avatars.githubusercontent.com/u/9520048?s=72&u=c93a88539fa1671e3e1e174a52f39c8a563efc82&v=4" width="24" alt="Avatar of mcfriend99"> mcfriend99
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mcfriend99">Copy rank badge</a><br/>
-			Ore Richard Muyiwa
-		</td>
-		<td>Mcfriends Limited </td>
+		<td>@pascalcoin  </td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>1013</td>
+		<td>1363</td>
 	</tr>
 	<tr>
-		<td>57</td>
-		<td>
-			<a href="https://github.com/EmmanuelAdah">
-				<img src="https://avatars.githubusercontent.com/u/197259482?s=72&u=bdc3d1ab781429b6f86f2047bd6266017b23af84&v=4" width="24" alt="Avatar of EmmanuelAdah"> EmmanuelAdah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#EmmanuelAdah">Copy rank badge</a><br/>
-			Emmanuel Adah
-		</td>
-		<td>Semicolon.africa </td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>1006</td>
-	</tr>
-	<tr>
-		<td>58</td>
-		<td>
-			<a href="https://github.com/mosidrum">
-				<img src="https://avatars.githubusercontent.com/u/97716175?s=72&u=4358503069dcbe20009c6751a16fead6e7d4177b&v=4" width="24" alt="Avatar of mosidrum"> mosidrum
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mosidrum">Copy rank badge</a><br/>
-			Isaac Ayodele
-		</td>
-		<td>Full-stack Engineer </td>
-		<td><a href="https://twitter.com/mosidrum">mosidrum</a></td>
-		<td>Lagos Nigeria</td>
-		<td>989</td>
-	</tr>
-	<tr>
-		<td>59</td>
-		<td>
-			<a href="https://github.com/chukwudi34">
-				<img src="https://avatars.githubusercontent.com/u/100300891?s=72&u=e5eb0ea16c328d092c0e91434bd8b90eddcac3d0&v=4" width="24" alt="Avatar of chukwudi34"> chukwudi34
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chukwudi34">Copy rank badge</a><br/>
-			Chukwudi Nwafor
-		</td>
-		<td>Software Developer </td>
-		<td><a href="https://twitter.com/chukwudinw43943">chukwudinw43943</a></td>
-		<td>Nigeria</td>
-		<td>979</td>
-	</tr>
-	<tr>
-		<td>60</td>
-		<td>
-			<a href="https://github.com/elshaddaioheha">
-				<img src="https://avatars.githubusercontent.com/u/105729599?s=72&u=809c98b05aac51ee27c7aeb5161435f022fa10a3&v=4" width="24" alt="Avatar of elshaddaioheha"> elshaddaioheha
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elshaddaioheha">Copy rank badge</a><br/>
-			Oheha Ebibi
-		</td>
-		<td>Bolojar Technologies </td>
-		<td><a href="https://twitter.com/0hehaebib1">0hehaebib1</a></td>
-		<td>Lagos</td>
-		<td>966</td>
-	</tr>
-	<tr>
-		<td>61</td>
-		<td>
-			<a href="https://github.com/onifadjosh">
-				<img src="https://avatars.githubusercontent.com/u/76881421?s=72&u=627fe29414a2065ff399fb0ade10b580e0912650&v=4" width="24" alt="Avatar of onifadjosh"> onifadjosh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#onifadjosh">Copy rank badge</a><br/>
-			Joshua Oluwapamilerin Onifade
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/onifadjosh">onifadjosh</a></td>
-		<td>Osogbo, Osun state, Nigeria</td>
-		<td>965</td>
-	</tr>
-	<tr>
-		<td>62</td>
-		<td>
-			<a href="https://github.com/Resolutefemi">
-				<img src="https://avatars.githubusercontent.com/u/198766034?s=72&u=9b0953ce996cd66df972679b8f2632407a1cafc6&v=4" width="24" alt="Avatar of Resolutefemi"> Resolutefemi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Resolutefemi">Copy rank badge</a><br/>
-			Ariyo Oluwafemi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Resolutefemi">Resolutefemi</a></td>
-		<td>Nigeria</td>
-		<td>961</td>
-	</tr>
-	<tr>
-		<td>63</td>
-		<td>
-			<a href="https://github.com/LifeJiggy">
-				<img src="https://avatars.githubusercontent.com/u/141562589?s=72&u=3ac8b12d89cf6c9e7d113a2249b42cc3e9c9628a&v=4" width="24" alt="Avatar of LifeJiggy"> LifeJiggy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#LifeJiggy">Copy rank badge</a><br/>
-			ArkhAngelLifeJiggy 
-		</td>
-		<td>@tcp-ecosystem </td>
-		<td><a href="https://twitter.com/ArkhLifeJiggy">ArkhLifeJiggy</a></td>
-		<td>Nigeria </td>
-		<td>951</td>
-	</tr>
-	<tr>
-		<td>64</td>
-		<td>
-			<a href="https://github.com/adetuyiTolu">
-				<img src="https://avatars.githubusercontent.com/u/19608533?s=72&u=17956466325b01afcec669c1ecc4d8a7961a89ec&v=4" width="24" alt="Avatar of adetuyiTolu"> adetuyiTolu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adetuyiTolu">Copy rank badge</a><br/>
-			Adetuyi Tolu Emmanuel
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>947</td>
-	</tr>
-	<tr>
-		<td>65</td>
-		<td>
-			<a href="https://github.com/heyrapto">
-				<img src="https://avatars.githubusercontent.com/u/155694747?s=72&u=84dba09733f09bc20e0a075d1d95d570858d0397&v=4" width="24" alt="Avatar of heyrapto"> heyrapto
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#heyrapto">Copy rank badge</a><br/>
-			Caleb Kale!
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/heyrapto">heyrapto</a></td>
-		<td>Nigeria </td>
-		<td>926</td>
-	</tr>
-	<tr>
-		<td>66</td>
-		<td>
-			<a href="https://github.com/lupppig">
-				<img src="https://avatars.githubusercontent.com/u/68339180?s=72&u=3118fd13ead7967b21e558cc80015616aef5e5e3&v=4" width="24" alt="Avatar of lupppig"> lupppig
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#lupppig">Copy rank badge</a><br/>
-			ka yim
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>925</td>
-	</tr>
-	<tr>
-		<td>67</td>
-		<td>
-			<a href="https://github.com/iyanuloluwa-Miracle">
-				<img src="https://avatars.githubusercontent.com/u/88966134?s=72&u=1a314bc069a78b5c595005c5f46ec6372a499d99&v=4" width="24" alt="Avatar of iyanuloluwa-Miracle"> iyanuloluwa-Miracle
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iyanuloluwa-Miracle">Copy rank badge</a><br/>
-			Dina Iyanuloluwa
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Dina_iyanex">Dina_iyanex</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>922</td>
-	</tr>
-	<tr>
-		<td>68</td>
-		<td>
-			<a href="https://github.com/gray-adeyi">
-				<img src="https://avatars.githubusercontent.com/u/34634214?s=72&u=c7d617c63005d21b36c3c9cc07f4e193cafdd071&v=4" width="24" alt="Avatar of gray-adeyi"> gray-adeyi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gray-adeyi">Copy rank badge</a><br/>
-			Gbenga Adeyi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/jigani99">jigani99</a></td>
-		<td>Lagos Nigeria.</td>
-		<td>918</td>
-	</tr>
-	<tr>
-		<td>69</td>
+		<td>42</td>
 		<td>
 			<a href="https://github.com/prudentbird">
 				<img src="https://avatars.githubusercontent.com/u/103217462?s=72&u=8839bcafe3f6649f9a8ebe98a3d26aa2c7c2a525&v=4" width="24" alt="Avatar of prudentbird"> prudentbird
@@ -1001,309 +650,88 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Ajared </td>
 		<td><a href="https://twitter.com/prudentbird">prudentbird</a></td>
 		<td>Port Harcourt, Nigeria</td>
-		<td>906</td>
+		<td>1348</td>
 	</tr>
 	<tr>
-		<td>70</td>
+		<td>43</td>
 		<td>
-			<a href="https://github.com/bahdcoder">
-				<img src="https://avatars.githubusercontent.com/u/19477966?s=72&u=6c1d03fb0135510e98be1e38034597f9d4d685f0&v=4" width="24" alt="Avatar of bahdcoder"> bahdcoder
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bahdcoder">Copy rank badge</a><br/>
-			Frantz Kati
-		</td>
-		<td>@tenseijs </td>
-		<td><a href="https://twitter.com/bahdcoder">bahdcoder</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>903</td>
-	</tr>
-	<tr>
-		<td>71</td>
-		<td>
-			<a href="https://github.com/daboss2003">
-				<img src="https://avatars.githubusercontent.com/u/134000749?s=72&v=4" width="24" alt="Avatar of daboss2003"> daboss2003
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#daboss2003">Copy rank badge</a><br/>
-			Oluwafemi samson olawale 
+			<a href="https://github.com/Ifechukwudaniel">
+				<img src="https://avatars.githubusercontent.com/u/47566579?s=72&u=22ac1251337c405cce5f1f58b384f7afbb4d99f6&v=4" width="24" alt="Avatar of Ifechukwudaniel"> Ifechukwudaniel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifechukwudaniel">Copy rank badge</a><br/>
+			ifechukwudaniel.eth
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Ilorin Kwara State Nigeria </td>
-		<td>891</td>
+		<td><a href="https://twitter.com/dev_dahniel">dev_dahniel</a></td>
+		<td>Nigeria</td>
+		<td>1314</td>
 	</tr>
 	<tr>
-		<td>72</td>
+		<td>44</td>
 		<td>
-			<a href="https://github.com/engripaye">
-				<img src="https://avatars.githubusercontent.com/u/155247530?s=72&u=9deb4f20532e56f449eae108db6c17fced5747a7&v=4" width="24" alt="Avatar of engripaye"> engripaye
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#engripaye">Copy rank badge</a><br/>
-			Engr. Ipaye Babatunde
+			<a href="https://github.com/mosidrum">
+				<img src="https://avatars.githubusercontent.com/u/97716175?s=72&u=4358503069dcbe20009c6751a16fead6e7d4177b&v=4" width="24" alt="Avatar of mosidrum"> mosidrum
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mosidrum">Copy rank badge</a><br/>
+			Isaac Ayodele
 		</td>
-		<td>@cupanda </td>
-		<td><a href="https://twitter.com/engripaye1">engripaye1</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>881</td>
+		<td>Full-stack Engineer </td>
+		<td><a href="https://twitter.com/mosidrum">mosidrum</a></td>
+		<td>Lagos Nigeria</td>
+		<td>1274</td>
 	</tr>
 	<tr>
-		<td>73</td>
+		<td>45</td>
 		<td>
-			<a href="https://github.com/odytrice">
-				<img src="https://avatars.githubusercontent.com/u/537022?s=72&u=2566feba71ac9b2f438130ce0aa474124dc92b20&v=4" width="24" alt="Avatar of odytrice"> odytrice
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#odytrice">Copy rank badge</a><br/>
-			Ody Mbegbu
+			<a href="https://github.com/Eshy10">
+				<img src="https://avatars.githubusercontent.com/u/52670459?s=72&u=1d2abb98a2371dc1faf3dfb59f06d6e1ba8e9a8f&v=4" width="24" alt="Avatar of Eshy10"> Eshy10
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Eshy10">Copy rank badge</a><br/>
+			Adeshola Adewale
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>865</td>
+		<td>1265</td>
 	</tr>
 	<tr>
-		<td>74</td>
+		<td>46</td>
 		<td>
-			<a href="https://github.com/babblebey">
-				<img src="https://avatars.githubusercontent.com/u/25631971?s=72&u=f4597764b2c31478a516d97bb9ecd019b5e62ae7&v=4" width="24" alt="Avatar of babblebey"> babblebey
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#babblebey">Copy rank badge</a><br/>
-			Olabode Lawal-Shittabey
-		</td>
-		<td>@itbeyco @semantic-release @hearts @jargonsdev<br/>@fircleco<br/></td>
-		<td><a href="https://twitter.com/babblebey">babblebey</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>861</td>
-	</tr>
-	<tr>
-		<td>75</td>
-		<td>
-			<a href="https://github.com/samuelogboye">
-				<img src="https://avatars.githubusercontent.com/u/125566090?s=72&u=e2c0d74c67d94c172a5b023f9f11457c822065e2&v=4" width="24" alt="Avatar of samuelogboye"> samuelogboye
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#samuelogboye">Copy rank badge</a><br/>
-			Samuel Ogboye
+			<a href="https://github.com/Pero4l">
+				<img src="https://avatars.githubusercontent.com/u/188460679?s=72&u=fdf6a961d961865fe886beba554a9e903d9e474d&v=4" width="24" alt="Avatar of Pero4l"> Pero4l
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pero4l">Copy rank badge</a><br/>
+			Peter Abahim 
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/samuel_ogboye">samuel_ogboye</a></td>
-		<td>Nigeria</td>
-		<td>856</td>
+		<td><a href="https://twitter.com/Pero4l">Pero4l</a></td>
+		<td>Jos Nigeria</td>
+		<td>1218</td>
 	</tr>
 	<tr>
-		<td>76</td>
+		<td>47</td>
 		<td>
-			<a href="https://github.com/Danztee">
-				<img src="https://avatars.githubusercontent.com/u/101122783?s=72&u=3cec63217aa1810f95054b11a5f01d348cf96d39&v=4" width="24" alt="Avatar of Danztee"> Danztee
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Danztee">Copy rank badge</a><br/>
-			Daniel Olowoniyi
+			<a href="https://github.com/Itzadetunji">
+				<img src="https://avatars.githubusercontent.com/u/55273527?s=72&u=309e6b6c7c57649150310003971e7e33172accc6&v=4" width="24" alt="Avatar of Itzadetunji"> Itzadetunji
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Itzadetunji">Copy rank badge</a><br/>
+			Adetunji Adeyinka
 		</td>
-		<td>Alveum </td>
-		<td><a href="https://twitter.com/iamdanztee">iamdanztee</a></td>
-		<td>Kwara,  Nigeria</td>
-		<td>849</td>
-	</tr>
-	<tr>
-		<td>77</td>
-		<td>
-			<a href="https://github.com/kufre-abasi">
-				<img src="https://avatars.githubusercontent.com/u/78207057?s=72&u=756e45d0fe998cd2b1aa23ddbf54e3cd9dcf598a&v=4" width="24" alt="Avatar of kufre-abasi"> kufre-abasi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kufre-abasi">Copy rank badge</a><br/>
-			Kufre-abasi Bassey
-		</td>
-		<td>@minimask-labs </td>
-		<td><a href="https://twitter.com/KufreabasiBass1">KufreabasiBass1</a></td>
-		<td>Nigeria</td>
-		<td>796</td>
-	</tr>
-	<tr>
-		<td>78</td>
-		<td>
-			<a href="https://github.com/dtekluva">
-				<img src="https://avatars.githubusercontent.com/u/31896598?s=72&u=99afee379e30c6a444e64b02331f4b522b7f13d3&v=4" width="24" alt="Avatar of dtekluva"> dtekluva
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dtekluva">Copy rank badge</a><br/>
-			Inyang Kpongette
-		</td>
-		<td>Wyre Energy Ltd </td>
-		<td><a href="https://twitter.com/dteluva">dteluva</a></td>
-		<td>Lagos,  Nigeria.</td>
-		<td>790</td>
-	</tr>
-	<tr>
-		<td>79</td>
-		<td>
-			<a href="https://github.com/brytebee">
-				<img src="https://avatars.githubusercontent.com/u/27709832?s=72&u=e969150965df7e59b75f7b49900fc6aee7810117&v=4" width="24" alt="Avatar of brytebee"> brytebee
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#brytebee">Copy rank badge</a><br/>
-			Bright Atsighi
-		</td>
-		<td>Job Hunters </td>
-		<td><a href="https://twitter.com/brytebee">brytebee</a></td>
-		<td>Kaduna, Nigeria</td>
-		<td>789</td>
-	</tr>
-	<tr>
-		<td>80</td>
-		<td>
-			<a href="https://github.com/nwhator">
-				<img src="https://avatars.githubusercontent.com/u/74368087?s=72&u=8dd46d951023ac30b467631ec1d5f315d105f7d9&v=4" width="24" alt="Avatar of nwhator"> nwhator
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nwhator">Copy rank badge</a><br/>
-			Promise Nwhator
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/p_nwhator">p_nwhator</a></td>
-		<td>Nigeria</td>
-		<td>786</td>
-	</tr>
-	<tr>
-		<td>81</td>
-		<td>
-			<a href="https://github.com/moses-kolawole">
-				<img src="https://avatars.githubusercontent.com/u/216851060?s=72&u=c39cf97271fd44dfa09afb25463622a1fe2d8571&v=4" width="24" alt="Avatar of moses-kolawole"> moses-kolawole
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#moses-kolawole">Copy rank badge</a><br/>
-			Moses Kolawole
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>781</td>
-	</tr>
-	<tr>
-		<td>82</td>
-		<td>
-			<a href="https://github.com/Success1050">
-				<img src="https://avatars.githubusercontent.com/u/147873990?s=72&u=cd8b2df1e9feffc74dc6c024c10dfdf67f417f4a&v=4" width="24" alt="Avatar of Success1050"> Success1050
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Success1050">Copy rank badge</a><br/>
-			Ekwunife Emmanuel Success
-		</td>
-		<td>Success Tech </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>774</td>
-	</tr>
-	<tr>
-		<td>83</td>
-		<td>
-			<a href="https://github.com/habibthadev">
-				<img src="https://avatars.githubusercontent.com/u/109099706?s=72&u=9c9a7ff490e63b4c78659b7ffed06c257d62b5f7&v=4" width="24" alt="Avatar of habibthadev"> habibthadev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#habibthadev">Copy rank badge</a><br/>
-			Habib Opeyemi Adebayo
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/habibthadev">habibthadev</a></td>
-		<td>Nigeria </td>
-		<td>773</td>
-	</tr>
-	<tr>
-		<td>84</td>
-		<td>
-			<a href="https://github.com/mtellect">
-				<img src="https://avatars.githubusercontent.com/u/29234654?s=72&u=dbcf6a375cc742bfd0e32b9997454d6258a749e9&v=4" width="24" alt="Avatar of mtellect"> mtellect
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mtellect">Copy rank badge</a><br/>
-			Maugost (MG)
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/imaugost">imaugost</a></td>
-		<td>Nigeria</td>
-		<td>770</td>
-	</tr>
-	<tr>
-		<td>85</td>
-		<td>
-			<a href="https://github.com/bolorundurovj">
-				<img src="https://avatars.githubusercontent.com/u/20609046?s=72&u=652a5c5a1ab4abb9f29be92f2d63e379eb4fcc70&v=4" width="24" alt="Avatar of bolorundurovj"> bolorundurovj
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bolorundurovj">Copy rank badge</a><br/>
-			Bolorunduro Valiant-Joshua
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/bolorundurovb">bolorundurovb</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>761</td>
-	</tr>
-	<tr>
-		<td>86</td>
-		<td>
-			<a href="https://github.com/HarunaDev">
-				<img src="https://avatars.githubusercontent.com/u/68681820?s=72&u=dbde1ab2547ba363501afd1017a6cf9b48920768&v=4" width="24" alt="Avatar of HarunaDev"> HarunaDev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#HarunaDev">Copy rank badge</a><br/>
-			Haruna Alvin
-		</td>
-		<td>Ace Innovations Hub </td>
-		<td><a href="https://twitter.com/Harunaalvin">Harunaalvin</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>748</td>
-	</tr>
-	<tr>
-		<td>87</td>
-		<td>
-			<a href="https://github.com/adeleke5140">
-				<img src="https://avatars.githubusercontent.com/u/32024147?s=72&u=38ff4fcd85cfb7b905abd8a8c18435019c649e0c&v=4" width="24" alt="Avatar of adeleke5140"> adeleke5140
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeleke5140">Copy rank badge</a><br/>
-			Kehinde
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td>Migranium </td>
+		<td><a href="https://twitter.com/Itzadetunji1">Itzadetunji1</a></td>
 		<td>Lagos</td>
-		<td>746</td>
+		<td>1210</td>
 	</tr>
 	<tr>
-		<td>88</td>
+		<td>48</td>
 		<td>
-			<a href="https://github.com/ayodejiades">
-				<img src="https://avatars.githubusercontent.com/u/93299337?s=72&u=c2f4a428e6142ca76a2d710831756b3485ec9e46&v=4" width="24" alt="Avatar of ayodejiades"> ayodejiades
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayodejiades">Copy rank badge</a><br/>
-			Ayodeji Adesegun
+			<a href="https://github.com/JayWebtech">
+				<img src="https://avatars.githubusercontent.com/u/45628811?s=72&u=78d48e0404aa61ddaad780e55fc620e118f27ae4&v=4" width="24" alt="Avatar of JayWebtech"> JayWebtech
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JayWebtech">Copy rank badge</a><br/>
+			Adamu Jethro
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/adesayodeji">adesayodeji</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>739</td>
+		<td>Software Developer </td>
+		<td><a href="https://twitter.com/jaykosai">jaykosai</a></td>
+		<td>Nigeria</td>
+		<td>1207</td>
 	</tr>
 	<tr>
-		<td>89</td>
-		<td>
-			<a href="https://github.com/iretiola-007">
-				<img src="https://avatars.githubusercontent.com/u/215890716?s=72&u=594f4e0d98870e3e718413b81b67e140e311fab6&v=4" width="24" alt="Avatar of iretiola-007"> iretiola-007
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iretiola-007">Copy rank badge</a><br/>
-			Iretiola
-		</td>
-		<td>@kyvera </td>
-		<td><a href="https://twitter.com/iretiola_007">iretiola_007</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>734</td>
-	</tr>
-	<tr>
-		<td>90</td>
-		<td>
-			<a href="https://github.com/Ifycode">
-				<img src="https://avatars.githubusercontent.com/u/45185388?s=72&u=93c63ccc9c48dd7d216abc8e304ee30eec5659d8&v=4" width="24" alt="Avatar of Ifycode"> Ifycode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifycode">Copy rank badge</a><br/>
-			Mary @Ifycode
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/obiagba_mary">obiagba_mary</a></td>
-		<td>Lagos, Nigeria.</td>
-		<td>718</td>
-	</tr>
-	<tr>
-		<td>91</td>
-		<td>
-			<a href="https://github.com/onyedikachi-david">
-				<img src="https://avatars.githubusercontent.com/u/51977119?s=72&u=0e3a9855d48cf85c1aa71b300bbab696d1f5f556&v=4" width="24" alt="Avatar of onyedikachi-david"> onyedikachi-david
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#onyedikachi-david">Copy rank badge</a><br/>
-			David Anyatonwu
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/David_Anyatonwu">David_Anyatonwu</a></td>
-		<td>Umuahia, Nigeria</td>
-		<td>717</td>
-	</tr>
-	<tr>
-		<td>92</td>
-		<td>
-			<a href="https://github.com/abel-otegbola">
-				<img src="https://avatars.githubusercontent.com/u/59369762?s=72&u=f28ea7409c3b8e1fc76296332f5ac67d0b4c896f&v=4" width="24" alt="Avatar of abel-otegbola"> abel-otegbola
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abel-otegbola">Copy rank badge</a><br/>
-			Abel
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Abel_Otegbola">Abel_Otegbola</a></td>
-		<td>nigeria</td>
-		<td>714</td>
-	</tr>
-	<tr>
-		<td>93</td>
+		<td>49</td>
 		<td>
 			<a href="https://github.com/JohnMabas">
 				<img src="https://avatars.githubusercontent.com/u/93695196?s=72&u=f2d1fdf7af17427bcd022c78fa83cd2091d11900&v=4" width="24" alt="Avatar of JohnMabas"> JohnMabas
@@ -1313,23 +741,140 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/Mabas_Akila">Mabas_Akila</a></td>
 		<td>Jos Nigeria </td>
-		<td>704</td>
+		<td>1207</td>
 	</tr>
 	<tr>
-		<td>94</td>
+		<td>50</td>
 		<td>
-			<a href="https://github.com/Ayoola-tech2024">
-				<img src="https://avatars.githubusercontent.com/u/184630698?s=72&u=739bf6f224191b1c089b478e518ac8d836dd6565&v=4" width="24" alt="Avatar of Ayoola-tech2024"> Ayoola-tech2024
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayoola-tech2024">Copy rank badge</a><br/>
-			Ayoola Damisile Ayooluwa
+			<a href="https://github.com/Vicante-Studio">
+				<img src="https://avatars.githubusercontent.com/u/201077996?s=72&u=b8a12b353b4fb0b00278d9895e3fb442fdf1e486&v=4" width="24" alt="Avatar of Vicante-Studio"> Vicante-Studio
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vicante-Studio">Copy rank badge</a><br/>
+			Victory Batubo
+		</td>
+		<td>Vicante Studio </td>
+		<td><a href="https://twitter.com/vicante_builds">vicante_builds</a></td>
+		<td>Nigeria</td>
+		<td>1184</td>
+	</tr>
+	<tr>
+		<td>51</td>
+		<td>
+			<a href="https://github.com/steph-crown">
+				<img src="https://avatars.githubusercontent.com/u/49078472?s=72&u=d753ad44825af15d76a2d30f0554fc5fd1781214&v=4" width="24" alt="Avatar of steph-crown"> steph-crown
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#steph-crown">Copy rank badge</a><br/>
+			Stephen Emmanuel
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/damisiledev">damisiledev</a></td>
-		<td>Ondo, Nigeria.</td>
-		<td>698</td>
+		<td><a href="https://twitter.com/stephcrown06">stephcrown06</a></td>
+		<td>Lagos</td>
+		<td>1176</td>
 	</tr>
 	<tr>
-		<td>95</td>
+		<td>52</td>
+		<td>
+			<a href="https://github.com/dhatGuy">
+				<img src="https://avatars.githubusercontent.com/u/51405947?s=72&u=e41ab0095b7c1fe0a168cde2e6b4a665058ac70f&v=4" width="24" alt="Avatar of dhatGuy"> dhatGuy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dhatGuy">Copy rank badge</a><br/>
+			Odunsi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/_odunsi_">_odunsi_</a></td>
+		<td>Nigeria</td>
+		<td>1167</td>
+	</tr>
+	<tr>
+		<td>53</td>
+		<td>
+			<a href="https://github.com/dax-side">
+				<img src="https://avatars.githubusercontent.com/u/101389494?s=72&u=f5e966e0bca338fbac03eeba55674b7c7f116a48&v=4" width="24" alt="Avatar of dax-side"> dax-side
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dax-side">Copy rank badge</a><br/>
+			Damola Adegbite
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria (Open to remote)</td>
+		<td>1159</td>
+	</tr>
+	<tr>
+		<td>54</td>
+		<td>
+			<a href="https://github.com/boxpositron">
+				<img src="https://avatars.githubusercontent.com/u/10262596?s=72&u=f6cd7249d5e1d99da593e852b35eddeffe2d0897&v=4" width="24" alt="Avatar of boxpositron"> boxpositron
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#boxpositron">Copy rank badge</a><br/>
+			David Ibia
+		</td>
+		<td>@boxmarshall  @reoclo <br/></td>
+		<td><a href="https://twitter.com/boxpositron">boxpositron</a></td>
+		<td>Nigeria</td>
+		<td>1150</td>
+	</tr>
+	<tr>
+		<td>55</td>
+		<td>
+			<a href="https://github.com/kufre-abasi">
+				<img src="https://avatars.githubusercontent.com/u/78207057?s=72&u=756e45d0fe998cd2b1aa23ddbf54e3cd9dcf598a&v=4" width="24" alt="Avatar of kufre-abasi"> kufre-abasi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kufre-abasi">Copy rank badge</a><br/>
+			Kufre-abasi Bassey
+		</td>
+		<td>@minimask-labs </td>
+		<td><a href="https://twitter.com/KufreabasiBass1">KufreabasiBass1</a></td>
+		<td>Nigeria</td>
+		<td>1140</td>
+	</tr>
+	<tr>
+		<td>56</td>
+		<td>
+			<a href="https://github.com/thebigtank">
+				<img src="https://avatars.githubusercontent.com/u/7124495?s=72&u=91366eba65204ea42fa28bfa9727ca2399230750&v=4" width="24" alt="Avatar of thebigtank"> thebigtank
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thebigtank">Copy rank badge</a><br/>
+			theBigTank
+		</td>
+		<td>@prolific-digital @raymanthis  </td>
+		<td><a href="https://twitter.com/the_bigtank">the_bigtank</a></td>
+		<td>Nigeria</td>
+		<td>1119</td>
+	</tr>
+	<tr>
+		<td>57</td>
+		<td>
+			<a href="https://github.com/onifadjosh">
+				<img src="https://avatars.githubusercontent.com/u/76881421?s=72&u=627fe29414a2065ff399fb0ade10b580e0912650&v=4" width="24" alt="Avatar of onifadjosh"> onifadjosh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#onifadjosh">Copy rank badge</a><br/>
+			Joshua Oluwapamilerin Onifade
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/onifadjosh">onifadjosh</a></td>
+		<td>Osogbo, Osun state, Nigeria</td>
+		<td>1112</td>
+	</tr>
+	<tr>
+		<td>58</td>
+		<td>
+			<a href="https://github.com/phoenixdahdev">
+				<img src="https://avatars.githubusercontent.com/u/142177584?s=72&u=67f11e49dd9e8eae281a11a1b6a53575a6c6bea3&v=4" width="24" alt="Avatar of phoenixdahdev"> phoenixdahdev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#phoenixdahdev">Copy rank badge</a><br/>
+			Ayomikun Araoye
+		</td>
+		<td>Freelancer </td>
+		<td><a href="https://twitter.com/phoenixdahdev">phoenixdahdev</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>1112</td>
+	</tr>
+	<tr>
+		<td>59</td>
+		<td>
+			<a href="https://github.com/lupppig">
+				<img src="https://avatars.githubusercontent.com/u/68339180?s=72&u=3118fd13ead7967b21e558cc80015616aef5e5e3&v=4" width="24" alt="Avatar of lupppig"> lupppig
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#lupppig">Copy rank badge</a><br/>
+			ka yim
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>1105</td>
+	</tr>
+	<tr>
+		<td>60</td>
 		<td>
 			<a href="https://github.com/TosinISOGUN">
 				<img src="https://avatars.githubusercontent.com/u/55935749?s=72&u=6ee5492e03af6bdf56437e31cf960a269b5e0370&v=4" width="24" alt="Avatar of TosinISOGUN"> TosinISOGUN
@@ -1339,46 +884,501 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Aft Solutions </td>
 		<td><a href="https://twitter.com/TomTee_2">TomTee_2</a></td>
 		<td>Nigeria</td>
-		<td>697</td>
+		<td>1091</td>
+	</tr>
+	<tr>
+		<td>61</td>
+		<td>
+			<a href="https://github.com/mcfriend99">
+				<img src="https://avatars.githubusercontent.com/u/9520048?s=72&u=c93a88539fa1671e3e1e174a52f39c8a563efc82&v=4" width="24" alt="Avatar of mcfriend99"> mcfriend99
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mcfriend99">Copy rank badge</a><br/>
+			Ore Richard Muyiwa
+		</td>
+		<td>Mcfriends Limited </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>1068</td>
+	</tr>
+	<tr>
+		<td>62</td>
+		<td>
+			<a href="https://github.com/Danztee">
+				<img src="https://avatars.githubusercontent.com/u/101122783?s=72&u=3cec63217aa1810f95054b11a5f01d348cf96d39&v=4" width="24" alt="Avatar of Danztee"> Danztee
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Danztee">Copy rank badge</a><br/>
+			Daniel Olowoniyi
+		</td>
+		<td>Alveum </td>
+		<td><a href="https://twitter.com/iamdanztee">iamdanztee</a></td>
+		<td>Kwara,  Nigeria</td>
+		<td>1008</td>
+	</tr>
+	<tr>
+		<td>63</td>
+		<td>
+			<a href="https://github.com/DavidTimi1">
+				<img src="https://avatars.githubusercontent.com/u/112693972?s=72&u=d95382d01b3570acaff16f52d82024d70c168dc5&v=4" width="24" alt="Avatar of DavidTimi1"> DavidTimi1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DavidTimi1">Copy rank badge</a><br/>
+			David Uwagbale (Dev_id)
+		</td>
+		<td>@liquidramp </td>
+		<td><a href="https://twitter.com/DavidTimi_1">DavidTimi_1</a></td>
+		<td>Nigeria </td>
+		<td>1008</td>
+	</tr>
+	<tr>
+		<td>64</td>
+		<td>
+			<a href="https://github.com/TChukwuleta">
+				<img src="https://avatars.githubusercontent.com/u/47084273?s=72&u=d64ccd588db8a78e1ae7a4527483d20ef48f76da&v=4" width="24" alt="Avatar of TChukwuleta"> TChukwuleta
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TChukwuleta">Copy rank badge</a><br/>
+			Chukwuleta Tobechi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/TChileta">TChileta</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>1002</td>
+	</tr>
+	<tr>
+		<td>65</td>
+		<td>
+			<a href="https://github.com/ayodejiades">
+				<img src="https://avatars.githubusercontent.com/u/93299337?s=72&u=c2f4a428e6142ca76a2d710831756b3485ec9e46&v=4" width="24" alt="Avatar of ayodejiades"> ayodejiades
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayodejiades">Copy rank badge</a><br/>
+			Ayodeji Adesegun
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/adesayodeji">adesayodeji</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>993</td>
+	</tr>
+	<tr>
+		<td>66</td>
+		<td>
+			<a href="https://github.com/GideonBature">
+				<img src="https://avatars.githubusercontent.com/u/83569891?s=72&u=9ed4fa1b620d8811494cef27aa8a3bdc5988168e&v=4" width="24" alt="Avatar of GideonBature"> GideonBature
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#GideonBature">Copy rank badge</a><br/>
+			Gideon Bature
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/0xGideonBature">0xGideonBature</a></td>
+		<td>Nigeria</td>
+		<td>993</td>
+	</tr>
+	<tr>
+		<td>67</td>
+		<td>
+			<a href="https://github.com/Resolutefemi">
+				<img src="https://avatars.githubusercontent.com/u/198766034?s=72&u=9b0953ce996cd66df972679b8f2632407a1cafc6&v=4" width="24" alt="Avatar of Resolutefemi"> Resolutefemi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Resolutefemi">Copy rank badge</a><br/>
+			Ariyo Oluwafemi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Resolutefemi">Resolutefemi</a></td>
+		<td>Nigeria</td>
+		<td>969</td>
+	</tr>
+	<tr>
+		<td>68</td>
+		<td>
+			<a href="https://github.com/Wizdave97">
+				<img src="https://avatars.githubusercontent.com/u/31099392?s=72&u=7c0e9fdcf5a8949c62add698b25e80a8c0289d21&v=4" width="24" alt="Avatar of Wizdave97"> Wizdave97
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Wizdave97">Copy rank badge</a><br/>
+			David Salami
+		</td>
+		<td>Polytope Labs </td>
+		<td><a href="https://twitter.com/david_of_earth">david_of_earth</a></td>
+		<td>Lagos , Nigeria</td>
+		<td>965</td>
+	</tr>
+	<tr>
+		<td>69</td>
+		<td>
+			<a href="https://github.com/Juadebfm">
+				<img src="https://avatars.githubusercontent.com/u/97069600?s=72&u=0127eb701d8e82407aad0525104881071a71c197&v=4" width="24" alt="Avatar of Juadebfm"> Juadebfm
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Juadebfm">Copy rank badge</a><br/>
+			Julius Adebowale Gabriel
+		</td>
+		<td>Remote/hybrid </td>
+		<td><a href="https://twitter.com/Juadeb1">Juadeb1</a></td>
+		<td>Lagos, Nigeria.</td>
+		<td>961</td>
+	</tr>
+	<tr>
+		<td>70</td>
+		<td>
+			<a href="https://github.com/babblebey">
+				<img src="https://avatars.githubusercontent.com/u/25631971?s=72&u=f4597764b2c31478a516d97bb9ecd019b5e62ae7&v=4" width="24" alt="Avatar of babblebey"> babblebey
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#babblebey">Copy rank badge</a><br/>
+			Olabode Lawal-Shittabey
+		</td>
+		<td>@itbeyco @semantic-release @hearts @jargonsdev<br/>@fircleco<br/></td>
+		<td><a href="https://twitter.com/babblebey">babblebey</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>956</td>
+	</tr>
+	<tr>
+		<td>71</td>
+		<td>
+			<a href="https://github.com/iykeevans">
+				<img src="https://avatars.githubusercontent.com/u/32799580?s=72&u=6cb37574d356deb5244e578a60c02e7705f54cef&v=4" width="24" alt="Avatar of iykeevans"> iykeevans
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iykeevans">Copy rank badge</a><br/>
+			Ezeani Ikenna Evan
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/iykeevan">iykeevan</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>948</td>
+	</tr>
+	<tr>
+		<td>72</td>
+		<td>
+			<a href="https://github.com/zieeco">
+				<img src="https://avatars.githubusercontent.com/u/59397159?s=72&u=b94d0705b01e828ca96a7b370c1e94a3106050e9&v=4" width="24" alt="Avatar of zieeco"> zieeco
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#zieeco">Copy rank badge</a><br/>
+			zieeco
+		</td>
+		<td>Available For Hire </td>
+		<td><a href="https://twitter.com/zieeco_">zieeco_</a></td>
+		<td>Lagos Nigeria</td>
+		<td>940</td>
+	</tr>
+	<tr>
+		<td>73</td>
+		<td>
+			<a href="https://github.com/bolorundurovj">
+				<img src="https://avatars.githubusercontent.com/u/20609046?s=72&u=652a5c5a1ab4abb9f29be92f2d63e379eb4fcc70&v=4" width="24" alt="Avatar of bolorundurovj"> bolorundurovj
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bolorundurovj">Copy rank badge</a><br/>
+			Bolorunduro Valiant-Joshua
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/bolorundurovb">bolorundurovb</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>934</td>
+	</tr>
+	<tr>
+		<td>74</td>
+		<td>
+			<a href="https://github.com/LifeJiggy">
+				<img src="https://avatars.githubusercontent.com/u/141562589?s=72&u=3ac8b12d89cf6c9e7d113a2249b42cc3e9c9628a&v=4" width="24" alt="Avatar of LifeJiggy"> LifeJiggy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#LifeJiggy">Copy rank badge</a><br/>
+			ArkhAngelLifeJiggy 
+		</td>
+		<td>@tcp-ecosystem </td>
+		<td><a href="https://twitter.com/ArkhLifeJiggy">ArkhLifeJiggy</a></td>
+		<td>Nigeria </td>
+		<td>932</td>
+	</tr>
+	<tr>
+		<td>75</td>
+		<td>
+			<a href="https://github.com/Yusadolat">
+				<img src="https://avatars.githubusercontent.com/u/10975011?s=72&u=0d6ac777e0e9727d85c1cc7284e69c1802c181de&v=4" width="24" alt="Avatar of Yusadolat"> Yusadolat
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yusadolat">Copy rank badge</a><br/>
+			Yusuf Adeyemo
+		</td>
+		<td>@prontoville </td>
+		<td><a href="https://twitter.com/Yusadolat">Yusadolat</a></td>
+		<td>Ilorin, Kwara State Nigeria</td>
+		<td>919</td>
+	</tr>
+	<tr>
+		<td>76</td>
+		<td>
+			<a href="https://github.com/elcharitas">
+				<img src="https://avatars.githubusercontent.com/u/30146982?s=72&u=d6e4d5f857d847f75668bee3e2cc5ffd97767a47&v=4" width="24" alt="Avatar of elcharitas"> elcharitas
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elcharitas">Copy rank badge</a><br/>
+			Jonathan Irhodia
+		</td>
+		<td>@jazzband | @alphadayhq |<br/>@ngyn-rs<br/></td>
+		<td><a href="https://twitter.com/iamelcharitas">iamelcharitas</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>906</td>
+	</tr>
+	<tr>
+		<td>77</td>
+		<td>
+			<a href="https://github.com/daboss2003">
+				<img src="https://avatars.githubusercontent.com/u/134000749?s=72&v=4" width="24" alt="Avatar of daboss2003"> daboss2003
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#daboss2003">Copy rank badge</a><br/>
+			Oluwafemi samson olawale 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Ilorin Kwara State Nigeria </td>
+		<td>899</td>
+	</tr>
+	<tr>
+		<td>78</td>
+		<td>
+			<a href="https://github.com/iyanuloluwa-Miracle">
+				<img src="https://avatars.githubusercontent.com/u/88966134?s=72&u=1a314bc069a78b5c595005c5f46ec6372a499d99&v=4" width="24" alt="Avatar of iyanuloluwa-Miracle"> iyanuloluwa-Miracle
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iyanuloluwa-Miracle">Copy rank badge</a><br/>
+			Dina Iyanuloluwa
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Dina_iyanex">Dina_iyanex</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>892</td>
+	</tr>
+	<tr>
+		<td>79</td>
+		<td>
+			<a href="https://github.com/odytrice">
+				<img src="https://avatars.githubusercontent.com/u/537022?s=72&u=2566feba71ac9b2f438130ce0aa474124dc92b20&v=4" width="24" alt="Avatar of odytrice"> odytrice
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#odytrice">Copy rank badge</a><br/>
+			Ody Mbegbu
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>892</td>
+	</tr>
+	<tr>
+		<td>80</td>
+		<td>
+			<a href="https://github.com/habibthadev">
+				<img src="https://avatars.githubusercontent.com/u/109099706?s=72&u=9c9a7ff490e63b4c78659b7ffed06c257d62b5f7&v=4" width="24" alt="Avatar of habibthadev"> habibthadev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#habibthadev">Copy rank badge</a><br/>
+			Habib Opeyemi Adebayo
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/habibthadev">habibthadev</a></td>
+		<td>Nigeria </td>
+		<td>891</td>
+	</tr>
+	<tr>
+		<td>81</td>
+		<td>
+			<a href="https://github.com/brytebee">
+				<img src="https://avatars.githubusercontent.com/u/27709832?s=72&u=e969150965df7e59b75f7b49900fc6aee7810117&v=4" width="24" alt="Avatar of brytebee"> brytebee
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#brytebee">Copy rank badge</a><br/>
+			Bright Atsighi
+		</td>
+		<td>Job Hunters </td>
+		<td><a href="https://twitter.com/brytebee">brytebee</a></td>
+		<td>Kaduna, Nigeria</td>
+		<td>867</td>
+	</tr>
+	<tr>
+		<td>82</td>
+		<td>
+			<a href="https://github.com/fasakinhenry">
+				<img src="https://avatars.githubusercontent.com/u/138019892?s=72&u=d18ac87ee06aeeb5b8aee910aa164fcd5512e8de&v=4" width="24" alt="Avatar of fasakinhenry"> fasakinhenry
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fasakinhenry">Copy rank badge</a><br/>
+			Fasakin Henry
+		</td>
+		<td>@henqsoft </td>
+		<td><a href="https://twitter.com/henqsoft">henqsoft</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>840</td>
+	</tr>
+	<tr>
+		<td>83</td>
+		<td>
+			<a href="https://github.com/TropicolX">
+				<img src="https://avatars.githubusercontent.com/u/68024640?s=72&u=145a0a55fca89f25dcaa323865c2651074f1a243&v=4" width="24" alt="Avatar of TropicolX"> TropicolX
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TropicolX">Copy rank badge</a><br/>
+			Oluwabusayo Jacobs
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/TropicolX">TropicolX</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>839</td>
+	</tr>
+	<tr>
+		<td>84</td>
+		<td>
+			<a href="https://github.com/EmmanuelAdah">
+				<img src="https://avatars.githubusercontent.com/u/197259482?s=72&u=bdc3d1ab781429b6f86f2047bd6266017b23af84&v=4" width="24" alt="Avatar of EmmanuelAdah"> EmmanuelAdah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#EmmanuelAdah">Copy rank badge</a><br/>
+			Emmanuel Adah
+		</td>
+		<td>Semicolon.africa </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>827</td>
+	</tr>
+	<tr>
+		<td>85</td>
+		<td>
+			<a href="https://github.com/Ayoola-tech2024">
+				<img src="https://avatars.githubusercontent.com/u/184630698?s=72&u=739bf6f224191b1c089b478e518ac8d836dd6565&v=4" width="24" alt="Avatar of Ayoola-tech2024"> Ayoola-tech2024
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayoola-tech2024">Copy rank badge</a><br/>
+			Ayoola Damisile Ayooluwa
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/damisiledev">damisiledev</a></td>
+		<td>Ondo, Nigeria.</td>
+		<td>825</td>
+	</tr>
+	<tr>
+		<td>86</td>
+		<td>
+			<a href="https://github.com/ossycodes">
+				<img src="https://avatars.githubusercontent.com/u/55060799?s=72&u=4ddee80cc6e022a8b8897891dc3f45ffdc142aed&v=4" width="24" alt="Avatar of ossycodes"> ossycodes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ossycodes">Copy rank badge</a><br/>
+			Osaigbovo Emmanuel
+		</td>
+		<td>@sallaapp </td>
+		<td><a href="https://twitter.com/ossycodes">ossycodes</a></td>
+		<td>Lagos</td>
+		<td>823</td>
+	</tr>
+	<tr>
+		<td>87</td>
+		<td>
+			<a href="https://github.com/codeswot">
+				<img src="https://avatars.githubusercontent.com/u/40618838?s=72&u=5dfd9fb4e663c0c7e11bd3e5def1307eb2e2a65f&v=4" width="24" alt="Avatar of codeswot"> codeswot
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codeswot">Copy rank badge</a><br/>
+			Mubarak Ibrahim
+		</td>
+		<td>Geeksaxis </td>
+		<td><a href="https://twitter.com/codeswot">codeswot</a></td>
+		<td>Kaduna, Nigeria</td>
+		<td>815</td>
+	</tr>
+	<tr>
+		<td>88</td>
+		<td>
+			<a href="https://github.com/kenzycodex">
+				<img src="https://avatars.githubusercontent.com/u/173614282?s=72&u=f87bfa618477bc3d82af83b473b3a1e8760ecd6d&v=4" width="24" alt="Avatar of kenzycodex"> kenzycodex
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kenzycodex">Copy rank badge</a><br/>
+			Creator Kenzy 💙
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/creatorkenzy">creatorkenzy</a></td>
+		<td>Nigeria</td>
+		<td>812</td>
+	</tr>
+	<tr>
+		<td>89</td>
+		<td>
+			<a href="https://github.com/mhizterpaul">
+				<img src="https://avatars.githubusercontent.com/u/40706642?s=72&u=d0dc0c86415c9a6f7d0dbe1c55b878badca34d75&v=4" width="24" alt="Avatar of mhizterpaul"> mhizterpaul
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mhizterpaul">Copy rank badge</a><br/>
+			Irem Paul Chinonso
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/mhizterpaul">mhizterpaul</a></td>
+		<td>Nigeria</td>
+		<td>807</td>
+	</tr>
+	<tr>
+		<td>90</td>
+		<td>
+			<a href="https://github.com/nuelScript">
+				<img src="https://avatars.githubusercontent.com/u/102831243?s=72&u=d142ac6e206da273a708a619a98e9f245f512944&v=4" width="24" alt="Avatar of nuelScript"> nuelScript
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nuelScript">Copy rank badge</a><br/>
+			Ibiang Emmanuel
+		</td>
+		<td>Universe </td>
+		<td><a href="https://twitter.com/manuelscript">manuelscript</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>791</td>
+	</tr>
+	<tr>
+		<td>91</td>
+		<td>
+			<a href="https://github.com/elshaddaioheha">
+				<img src="https://avatars.githubusercontent.com/u/105729599?s=72&u=809c98b05aac51ee27c7aeb5161435f022fa10a3&v=4" width="24" alt="Avatar of elshaddaioheha"> elshaddaioheha
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elshaddaioheha">Copy rank badge</a><br/>
+			Oheha Ebibi
+		</td>
+		<td>Bolojar Technologies </td>
+		<td><a href="https://twitter.com/0hehaebib1">0hehaebib1</a></td>
+		<td>Lagos</td>
+		<td>786</td>
+	</tr>
+	<tr>
+		<td>92</td>
+		<td>
+			<a href="https://github.com/olotintemitope">
+				<img src="https://avatars.githubusercontent.com/u/14159435?s=72&u=f66983a2fb7deb16d069e599a28eb8d7c62e1272&v=4" width="24" alt="Avatar of olotintemitope"> olotintemitope
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olotintemitope">Copy rank badge</a><br/>
+			Temitope Olotin
+		</td>
+		<td>@andela  </td>
+		<td><a href="https://twitter.com/laztopaz_">laztopaz_</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>783</td>
+	</tr>
+	<tr>
+		<td>93</td>
+		<td>
+			<a href="https://github.com/moses-kolawole">
+				<img src="https://avatars.githubusercontent.com/u/216851060?s=72&u=c39cf97271fd44dfa09afb25463622a1fe2d8571&v=4" width="24" alt="Avatar of moses-kolawole"> moses-kolawole
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#moses-kolawole">Copy rank badge</a><br/>
+			Moses Kolawole
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>783</td>
+	</tr>
+	<tr>
+		<td>94</td>
+		<td>
+			<a href="https://github.com/Bigsnack7">
+				<img src="https://avatars.githubusercontent.com/u/287245995?s=72&u=d5ec93d4ee794f7074177f2af744bae7a305a04c&v=4" width="24" alt="Avatar of Bigsnack7"> Bigsnack7
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bigsnack7">Copy rank badge</a><br/>
+			Oludemi Joshua
+		</td>
+		<td>Hex Watch </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>780</td>
+	</tr>
+	<tr>
+		<td>95</td>
+		<td>
+			<a href="https://github.com/abiosoft">
+				<img src="https://avatars.githubusercontent.com/u/240448?s=72&u=fc9f61a446e9c11dbd1b888f109cf807903f89cf&v=4" width="24" alt="Avatar of abiosoft"> abiosoft
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abiosoft">Copy rank badge</a><br/>
+			Abiola Ibrahim
+		</td>
+		<td>@futurfusion </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>778</td>
 	</tr>
 	<tr>
 		<td>96</td>
 		<td>
-			<a href="https://github.com/ayo6706">
-				<img src="https://avatars.githubusercontent.com/u/35877863?s=72&u=396b5856597776e53c783570bb0b5df7310bdbfc&v=4" width="24" alt="Avatar of ayo6706"> ayo6706
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayo6706">Copy rank badge</a><br/>
-			Ayomide Onibokun
+			<a href="https://github.com/ayobamiseun">
+				<img src="https://avatars.githubusercontent.com/u/66267222?s=72&u=9b6ea4828e2e3b8e20b2695d519eca988d905a39&v=4" width="24" alt="Avatar of ayobamiseun"> ayobamiseun
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayobamiseun">Copy rank badge</a><br/>
+			Ayobami Adegoke
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/ayomideonibokun">ayomideonibokun</a></td>
-		<td>Nigeria</td>
-		<td>695</td>
+		<td><a href="https://twitter.com/ayobami_sean">ayobami_sean</a></td>
+		<td>Lagos Nigeria</td>
+		<td>773</td>
 	</tr>
 	<tr>
 		<td>97</td>
 		<td>
-			<a href="https://github.com/developerjamiu">
-				<img src="https://avatars.githubusercontent.com/u/50176100?s=72&u=6f83f2192fce2c53b11459cb93efe7aceab2ecd7&v=4" width="24" alt="Avatar of developerjamiu"> developerjamiu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#developerjamiu">Copy rank badge</a><br/>
-			Jamiu Okanlawon
+			<a href="https://github.com/okonkwo348">
+				<img src="https://avatars.githubusercontent.com/u/105568258?s=72&u=5e016ae2d9d44cc426b0afb0ddbf07f8c64944ee&v=4" width="24" alt="Avatar of okonkwo348"> okonkwo348
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#okonkwo348">Copy rank badge</a><br/>
+			Eaglesflight 
 		</td>
-		<td>@serverpod </td>
-		<td><a href="https://twitter.com/developerjamiu">developerjamiu</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>677</td>
+		<td>Learn2earn </td>
+		<td>No Twitter Username</td>
+		<td>Benue, Nigeria </td>
+		<td>773</td>
 	</tr>
 	<tr>
 		<td>98</td>
 		<td>
-			<a href="https://github.com/tobySolutions">
-				<img src="https://avatars.githubusercontent.com/u/96334363?s=72&u=893eabae124d236e52cf5c1a161a69e33bbd2242&v=4" width="24" alt="Avatar of tobySolutions"> tobySolutions
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tobySolutions">Copy rank badge</a><br/>
-			Tobiloba Adedeji 🦀
+			<a href="https://github.com/gray-adeyi">
+				<img src="https://avatars.githubusercontent.com/u/34634214?s=72&u=c7d617c63005d21b36c3c9cc07f4e193cafdd071&v=4" width="24" alt="Avatar of gray-adeyi"> gray-adeyi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gray-adeyi">Copy rank badge</a><br/>
+			Gbenga Adeyi
 		</td>
-		<td>Boh </td>
-		<td><a href="https://twitter.com/toby_solutions">toby_solutions</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>675</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/jigani99">jigani99</a></td>
+		<td>Lagos Nigeria.</td>
+		<td>767</td>
 	</tr>
 	<tr>
 		<td>99</td>
@@ -1391,49 +1391,101 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Star2billing </td>
 		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>672</td>
+		<td>758</td>
 	</tr>
 	<tr>
 		<td>100</td>
 		<td>
-			<a href="https://github.com/GenericMage">
-				<img src="https://avatars.githubusercontent.com/u/119566415?s=72&u=8249293f3f859c9640820df10d21f5b75d13f903&v=4" width="24" alt="Avatar of GenericMage"> GenericMage
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#GenericMage">Copy rank badge</a><br/>
-			Elix
+			<a href="https://github.com/donriddo">
+				<img src="https://avatars.githubusercontent.com/u/8601597?s=72&v=4" width="24" alt="Avatar of donriddo"> donriddo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#donriddo">Copy rank badge</a><br/>
+			Ridwan Taiwo
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/genericmage1127">genericmage1127</a></td>
-		<td>Nigeria</td>
-		<td>669</td>
+		<td>Rise Vest </td>
+		<td><a href="https://twitter.com/donriddo">donriddo</a></td>
+		<td>Lagos, Nigeria.</td>
+		<td>742</td>
 	</tr>
 	<tr>
 		<td>101</td>
 		<td>
-			<a href="https://github.com/mhizterpaul">
-				<img src="https://avatars.githubusercontent.com/u/40706642?s=72&u=d0dc0c86415c9a6f7d0dbe1c55b878badca34d75&v=4" width="24" alt="Avatar of mhizterpaul"> mhizterpaul
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mhizterpaul">Copy rank badge</a><br/>
-			Irem Paul Chinonso
+			<a href="https://github.com/nwhator">
+				<img src="https://avatars.githubusercontent.com/u/74368087?s=72&u=8dd46d951023ac30b467631ec1d5f315d105f7d9&v=4" width="24" alt="Avatar of nwhator"> nwhator
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nwhator">Copy rank badge</a><br/>
+			Promise Nwhator
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/mhizterpaul">mhizterpaul</a></td>
+		<td><a href="https://twitter.com/p_nwhator">p_nwhator</a></td>
 		<td>Nigeria</td>
-		<td>658</td>
+		<td>725</td>
 	</tr>
 	<tr>
 		<td>102</td>
 		<td>
-			<a href="https://github.com/abiosoft">
-				<img src="https://avatars.githubusercontent.com/u/240448?s=72&u=fc9f61a446e9c11dbd1b888f109cf807903f89cf&v=4" width="24" alt="Avatar of abiosoft"> abiosoft
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abiosoft">Copy rank badge</a><br/>
-			Abiola Ibrahim
+			<a href="https://github.com/developerjamiu">
+				<img src="https://avatars.githubusercontent.com/u/50176100?s=72&u=6f83f2192fce2c53b11459cb93efe7aceab2ecd7&v=4" width="24" alt="Avatar of developerjamiu"> developerjamiu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#developerjamiu">Copy rank badge</a><br/>
+			Jamiu Okanlawon
 		</td>
-		<td>@futurfusion </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>643</td>
+		<td>@serverpod </td>
+		<td><a href="https://twitter.com/developerjamiu">developerjamiu</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>725</td>
 	</tr>
 	<tr>
 		<td>103</td>
+		<td>
+			<a href="https://github.com/heyrapto">
+				<img src="https://avatars.githubusercontent.com/u/155694747?s=72&u=84dba09733f09bc20e0a075d1d95d570858d0397&v=4" width="24" alt="Avatar of heyrapto"> heyrapto
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#heyrapto">Copy rank badge</a><br/>
+			Caleb Kale!
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/heyrapto">heyrapto</a></td>
+		<td>Nigeria </td>
+		<td>708</td>
+	</tr>
+	<tr>
+		<td>104</td>
+		<td>
+			<a href="https://github.com/Ifycode">
+				<img src="https://avatars.githubusercontent.com/u/45185388?s=72&u=93c63ccc9c48dd7d216abc8e304ee30eec5659d8&v=4" width="24" alt="Avatar of Ifycode"> Ifycode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifycode">Copy rank badge</a><br/>
+			Mary @Ifycode
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/obiagba_mary">obiagba_mary</a></td>
+		<td>Lagos, Nigeria.</td>
+		<td>661</td>
+	</tr>
+	<tr>
+		<td>105</td>
+		<td>
+			<a href="https://github.com/ayo6706">
+				<img src="https://avatars.githubusercontent.com/u/35877863?s=72&u=396b5856597776e53c783570bb0b5df7310bdbfc&v=4" width="24" alt="Avatar of ayo6706"> ayo6706
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayo6706">Copy rank badge</a><br/>
+			Ayomide Onibokun
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ayomideonibokun">ayomideonibokun</a></td>
+		<td>Nigeria</td>
+		<td>660</td>
+	</tr>
+	<tr>
+		<td>106</td>
+		<td>
+			<a href="https://github.com/ladicodes">
+				<img src="https://avatars.githubusercontent.com/u/121872742?s=72&u=811da714657277ec41c398712553614679a67e15&v=4" width="24" alt="Avatar of ladicodes"> ladicodes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ladicodes">Copy rank badge</a><br/>
+			Ladipo Samuel
+		</td>
+		<td>Building </td>
+		<td><a href="https://twitter.com/ladicodez">ladicodez</a></td>
+		<td>Nigeria</td>
+		<td>656</td>
+	</tr>
+	<tr>
+		<td>107</td>
 		<td>
 			<a href="https://github.com/Oluwaseg">
 				<img src="https://avatars.githubusercontent.com/u/107188941?s=72&u=c418b8e50e02048650e23c89e84117b530ba2fb9&v=4" width="24" alt="Avatar of Oluwaseg"> Oluwaseg
@@ -1443,62 +1495,127 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>638</td>
-	</tr>
-	<tr>
-		<td>104</td>
-		<td>
-			<a href="https://github.com/codeswot">
-				<img src="https://avatars.githubusercontent.com/u/40618838?s=72&u=5dfd9fb4e663c0c7e11bd3e5def1307eb2e2a65f&v=4" width="24" alt="Avatar of codeswot"> codeswot
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codeswot">Copy rank badge</a><br/>
-			Mubarak Ibrahim
-		</td>
-		<td>Geeksaxis </td>
-		<td><a href="https://twitter.com/codeswot">codeswot</a></td>
-		<td>Kaduna, Nigeria</td>
-		<td>637</td>
-	</tr>
-	<tr>
-		<td>105</td>
-		<td>
-			<a href="https://github.com/influx6">
-				<img src="https://avatars.githubusercontent.com/u/131629?s=72&u=077ae20589d63892f7e7a4f4782067125356b4f6&v=4" width="24" alt="Avatar of influx6"> influx6
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#influx6">Copy rank badge</a><br/>
-			Ewetumo Alexander
-		</td>
-		<td>@ewe-studios  </td>
-		<td><a href="https://twitter.com/influx6">influx6</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>636</td>
-	</tr>
-	<tr>
-		<td>106</td>
-		<td>
-			<a href="https://github.com/Taiwrash">
-				<img src="https://avatars.githubusercontent.com/u/49725691?s=72&u=28fbcce1eb486cc4eda5d5a74e0ee45f0ed8f529&v=4" width="24" alt="Avatar of Taiwrash"> Taiwrash
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Taiwrash">Copy rank badge</a><br/>
-			Rasheed Mudasiru
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/taiwrash">taiwrash</a></td>
-		<td>Nigeria</td>
-		<td>619</td>
-	</tr>
-	<tr>
-		<td>107</td>
-		<td>
-			<a href="https://github.com/desphixs">
-				<img src="https://avatars.githubusercontent.com/u/69128275?s=72&u=e42b8b5273997d969d7b6739cb91cbd4f506f9f9&v=4" width="24" alt="Avatar of desphixs"> desphixs
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#desphixs">Copy rank badge</a><br/>
-			Destiny Franks
-		</td>
-		<td>@usestaqed </td>
-		<td><a href="https://twitter.com/desphixs">desphixs</a></td>
-		<td>Nigeria</td>
-		<td>615</td>
+		<td>651</td>
 	</tr>
 	<tr>
 		<td>108</td>
+		<td>
+			<a href="https://github.com/tobySolutions">
+				<img src="https://avatars.githubusercontent.com/u/96334363?s=72&u=893eabae124d236e52cf5c1a161a69e33bbd2242&v=4" width="24" alt="Avatar of tobySolutions"> tobySolutions
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tobySolutions">Copy rank badge</a><br/>
+			Tobiloba Adedeji 🦀
+		</td>
+		<td>Boh </td>
+		<td><a href="https://twitter.com/toby_solutions">toby_solutions</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>649</td>
+	</tr>
+	<tr>
+		<td>109</td>
+		<td>
+			<a href="https://github.com/GenericMage">
+				<img src="https://avatars.githubusercontent.com/u/119566415?s=72&u=8249293f3f859c9640820df10d21f5b75d13f903&v=4" width="24" alt="Avatar of GenericMage"> GenericMage
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#GenericMage">Copy rank badge</a><br/>
+			Elix
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/genericmage1127">genericmage1127</a></td>
+		<td>Nigeria</td>
+		<td>647</td>
+	</tr>
+	<tr>
+		<td>110</td>
+		<td>
+			<a href="https://github.com/vicradon">
+				<img src="https://avatars.githubusercontent.com/u/40396070?s=72&u=05b5fa42c522031db80e011ae59ec978cb1e91d2&v=4" width="24" alt="Avatar of vicradon"> vicradon
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vicradon">Copy rank badge</a><br/>
+			Osinachi Chukwujama 
+		</td>
+		<td>Draft.dev </td>
+		<td><a href="https://twitter.com/vicradon">vicradon</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>638</td>
+	</tr>
+	<tr>
+		<td>111</td>
+		<td>
+			<a href="https://github.com/abel-otegbola">
+				<img src="https://avatars.githubusercontent.com/u/59369762?s=72&u=f28ea7409c3b8e1fc76296332f5ac67d0b4c896f&v=4" width="24" alt="Avatar of abel-otegbola"> abel-otegbola
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abel-otegbola">Copy rank badge</a><br/>
+			Abel
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Abel_Otegbola">Abel_Otegbola</a></td>
+		<td>nigeria</td>
+		<td>631</td>
+	</tr>
+	<tr>
+		<td>112</td>
+		<td>
+			<a href="https://github.com/thechibuzornwachukwu">
+				<img src="https://avatars.githubusercontent.com/u/58276420?s=72&u=d6fadf1c1bd407a8fe7a0f8fc3c737176fc08649&v=4" width="24" alt="Avatar of thechibuzornwachukwu"> thechibuzornwachukwu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thechibuzornwachukwu">Copy rank badge</a><br/>
+			Chibuzor Nwachukwu
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/thechibuzornwac">thechibuzornwac</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>617</td>
+	</tr>
+	<tr>
+		<td>113</td>
+		<td>
+			<a href="https://github.com/Cj-Nnekwelugo">
+				<img src="https://avatars.githubusercontent.com/u/237342653?s=72&u=34fb8881efd6340013286482b94b36c77b095477&v=4" width="24" alt="Avatar of Cj-Nnekwelugo"> Cj-Nnekwelugo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Cj-Nnekwelugo">Copy rank badge</a><br/>
+			Chijioke Nnekwelugo 
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/cjnnekwelugo">cjnnekwelugo</a></td>
+		<td>Nigeria</td>
+		<td>607</td>
+	</tr>
+	<tr>
+		<td>114</td>
+		<td>
+			<a href="https://github.com/ooseni">
+				<img src="https://avatars.githubusercontent.com/u/61007256?s=72&u=9af0eb3e5cd72ea6b57c46934e9d9a88967f166b&v=4" width="24" alt="Avatar of ooseni"> ooseni
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ooseni">Copy rank badge</a><br/>
+			Sakariyau Oseni
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/saka8080">saka8080</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>588</td>
+	</tr>
+	<tr>
+		<td>115</td>
+		<td>
+			<a href="https://github.com/ejovwogfreeman">
+				<img src="https://avatars.githubusercontent.com/u/104441125?s=72&u=caf3856c6790be8e7487d2e59087c44f2cd7ddf1&v=4" width="24" alt="Avatar of ejovwogfreeman"> ejovwogfreeman
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ejovwogfreeman">Copy rank badge</a><br/>
+			Ejovwo Godbless
+		</td>
+		<td>Gb Media </td>
+		<td><a href="https://twitter.com/ejovwogfreeman">ejovwogfreeman</a></td>
+		<td>Benin City, Edo State, Nigeria.</td>
+		<td>588</td>
+	</tr>
+	<tr>
+		<td>116</td>
+		<td>
+			<a href="https://github.com/engripaye">
+				<img src="https://avatars.githubusercontent.com/u/155247530?s=72&u=9deb4f20532e56f449eae108db6c17fced5747a7&v=4" width="24" alt="Avatar of engripaye"> engripaye
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#engripaye">Copy rank badge</a><br/>
+			Engr. Ipaye Babatunde
+		</td>
+		<td>@cupanda </td>
+		<td><a href="https://twitter.com/engripaye1">engripaye1</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>587</td>
+	</tr>
+	<tr>
+		<td>117</td>
 		<td>
 			<a href="https://github.com/braviaprime">
 				<img src="https://avatars.githubusercontent.com/u/183878772?s=72&u=8d06b4e901be17d2f05add4dd8f26a1a848c8d3d&v=4" width="24" alt="Avatar of braviaprime"> braviaprime
@@ -1511,33 +1628,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>587</td>
 	</tr>
 	<tr>
-		<td>109</td>
+		<td>118</td>
 		<td>
-			<a href="https://github.com/PetxCode">
-				<img src="https://avatars.githubusercontent.com/u/71887594?s=72&u=2513c62607964c06299b99278ae56cba3119bd60&v=4" width="24" alt="Avatar of PetxCode"> PetxCode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PetxCode">Copy rank badge</a><br/>
-			Peter Oti
+			<a href="https://github.com/mtellect">
+				<img src="https://avatars.githubusercontent.com/u/29234654?s=72&u=dbcf6a375cc742bfd0e32b9997454d6258a749e9&v=4" width="24" alt="Avatar of mtellect"> mtellect
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mtellect">Copy rank badge</a><br/>
+			Maugost (MG)
 		</td>
-		<td>Brighterdays Codelab </td>
-		<td>No Twitter Username</td>
-		<td>Ajegunle-Apapa Lagos</td>
-		<td>582</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/imaugost">imaugost</a></td>
+		<td>Nigeria</td>
+		<td>584</td>
 	</tr>
 	<tr>
-		<td>110</td>
+		<td>119</td>
 		<td>
-			<a href="https://github.com/kingsley-einstein">
-				<img src="https://avatars.githubusercontent.com/u/35224620?s=72&u=e90f45620bedf310293b1f8ed4836660e4b7a837&v=4" width="24" alt="Avatar of kingsley-einstein"> kingsley-einstein
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kingsley-einstein">Copy rank badge</a><br/>
-			Kingsley Victor
+			<a href="https://github.com/yusfate4">
+				<img src="https://avatars.githubusercontent.com/u/65573250?s=72&u=316297f2605a586a7557b88f1dd2aff8240bf356&v=4" width="24" alt="Avatar of yusfate4"> yusfate4
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#yusfate4">Copy rank badge</a><br/>
+			Dahud Yusuf Ishola
 		</td>
-		<td>@kwikpik @vefi-ecosystem @leadlabs @sparkfi-labs<br/>@moniswapfi<br/></td>
-		<td><a href="https://twitter.com/java_warrior">java_warrior</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Yusfate4">Yusfate4</a></td>
+		<td>Nigeria</td>
+		<td>580</td>
+	</tr>
+	<tr>
+		<td>120</td>
+		<td>
+			<a href="https://github.com/iretiola-007">
+				<img src="https://avatars.githubusercontent.com/u/215890716?s=72&u=594f4e0d98870e3e718413b81b67e140e311fab6&v=4" width="24" alt="Avatar of iretiola-007"> iretiola-007
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iretiola-007">Copy rank badge</a><br/>
+			Iretiola
+		</td>
+		<td>@kyvera </td>
+		<td><a href="https://twitter.com/iretiola_007">iretiola_007</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>581</td>
+		<td>577</td>
 	</tr>
 	<tr>
-		<td>111</td>
+		<td>121</td>
 		<td>
 			<a href="https://github.com/kazashim">
 				<img src="https://avatars.githubusercontent.com/u/12492093?s=72&u=958755bd6e51205d3c2270258c96623521b3159f&v=4" width="24" alt="Avatar of kazashim"> kazashim
@@ -1550,7 +1680,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>577</td>
 	</tr>
 	<tr>
-		<td>112</td>
+		<td>122</td>
+		<td>
+			<a href="https://github.com/dtekluva">
+				<img src="https://avatars.githubusercontent.com/u/31896598?s=72&u=99afee379e30c6a444e64b02331f4b522b7f13d3&v=4" width="24" alt="Avatar of dtekluva"> dtekluva
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dtekluva">Copy rank badge</a><br/>
+			Inyang Kpongette
+		</td>
+		<td>Wyre Energy Ltd </td>
+		<td><a href="https://twitter.com/dteluva">dteluva</a></td>
+		<td>Lagos,  Nigeria.</td>
+		<td>568</td>
+	</tr>
+	<tr>
+		<td>123</td>
+		<td>
+			<a href="https://github.com/abdulboyprogramming-arch">
+				<img src="https://avatars.githubusercontent.com/u/227305340?s=72&u=ca264d31415f49055af5d8e1544eabb832ba12a3&v=4" width="24" alt="Avatar of abdulboyprogramming-arch"> abdulboyprogramming-arch
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abdulboyprogramming-arch">Copy rank badge</a><br/>
+			Abdulrahman Adeeyo
+		</td>
+		<td>Abdulboy Programming Enterprise <br/></td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>562</td>
+	</tr>
+	<tr>
+		<td>124</td>
+		<td>
+			<a href="https://github.com/Taiwrash">
+				<img src="https://avatars.githubusercontent.com/u/49725691?s=72&u=28fbcce1eb486cc4eda5d5a74e0ee45f0ed8f529&v=4" width="24" alt="Avatar of Taiwrash"> Taiwrash
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Taiwrash">Copy rank badge</a><br/>
+			Rasheed Mudasiru
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/taiwrash">taiwrash</a></td>
+		<td>Nigeria</td>
+		<td>562</td>
+	</tr>
+	<tr>
+		<td>125</td>
 		<td>
 			<a href="https://github.com/BolajiAyodeji">
 				<img src="https://avatars.githubusercontent.com/u/30334776?s=72&u=f5fcc58e9ebbc29e8cf0f37501fc0a160d881572&v=4" width="24" alt="Avatar of BolajiAyodeji"> BolajiAyodeji
@@ -1560,23 +1729,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@dpgalliance </td>
 		<td>No Twitter Username</td>
 		<td>Abuja, Nigeria</td>
-		<td>571</td>
+		<td>555</td>
 	</tr>
 	<tr>
-		<td>113</td>
-		<td>
-			<a href="https://github.com/Ifihan">
-				<img src="https://avatars.githubusercontent.com/u/49107589?s=72&u=09b71a2705d112f740972f154b44d4c093293a00&v=4" width="24" alt="Avatar of Ifihan"> Ifihan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifihan">Copy rank badge</a><br/>
-			Ifihanagbara Olusheye
-		</td>
-		<td>Engineer </td>
-		<td><a href="https://twitter.com/Ifihan_">Ifihan_</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>569</td>
-	</tr>
-	<tr>
-		<td>114</td>
+		<td>126</td>
 		<td>
 			<a href="https://github.com/trillionclues">
 				<img src="https://avatars.githubusercontent.com/u/32638510?s=72&u=12cd6e228ccc3f371ce60814751e4fb4ea73e216&v=4" width="24" alt="Avatar of trillionclues"> trillionclues
@@ -1586,10 +1742,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/trillionclues">trillionclues</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>559</td>
+		<td>548</td>
 	</tr>
 	<tr>
-		<td>115</td>
+		<td>127</td>
+		<td>
+			<a href="https://github.com/Ginowine">
+				<img src="https://avatars.githubusercontent.com/u/6759031?s=72&u=ab11bbe554ef80752087c5719a22f2c908f4b9e7&v=4" width="24" alt="Avatar of Ginowine"> Ginowine
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ginowine">Copy rank badge</a><br/>
+			Gino Osahon
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/gino_osahon">gino_osahon</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>546</td>
+	</tr>
+	<tr>
+		<td>128</td>
 		<td>
 			<a href="https://github.com/Emzzy241">
 				<img src="https://avatars.githubusercontent.com/u/87890470?s=72&u=5cd6ec2da85eb10d01c96a444f1fea83010d02a1&v=4" width="24" alt="Avatar of Emzzy241"> Emzzy241
@@ -1599,75 +1768,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Emzzy Group </td>
 		<td><a href="https://twitter.com/EmmanuelMojiboy">EmmanuelMojiboy</a></td>
 		<td>Lagos , Nigeria </td>
-		<td>556</td>
+		<td>543</td>
 	</tr>
 	<tr>
-		<td>116</td>
+		<td>129</td>
 		<td>
-			<a href="https://github.com/yusfate4">
-				<img src="https://avatars.githubusercontent.com/u/65573250?s=72&u=316297f2605a586a7557b88f1dd2aff8240bf356&v=4" width="24" alt="Avatar of yusfate4"> yusfate4
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#yusfate4">Copy rank badge</a><br/>
-			Dahud Yusuf Ishola
+			<a href="https://github.com/onyedikachi-david">
+				<img src="https://avatars.githubusercontent.com/u/51977119?s=72&u=0e3a9855d48cf85c1aa71b300bbab696d1f5f556&v=4" width="24" alt="Avatar of onyedikachi-david"> onyedikachi-david
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#onyedikachi-david">Copy rank badge</a><br/>
+			David Anyatonwu
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Yusfate4">Yusfate4</a></td>
-		<td>Nigeria</td>
-		<td>555</td>
+		<td><a href="https://twitter.com/David_Anyatonwu">David_Anyatonwu</a></td>
+		<td>Umuahia, Nigeria</td>
+		<td>540</td>
 	</tr>
 	<tr>
-		<td>117</td>
-		<td>
-			<a href="https://github.com/thebigtank">
-				<img src="https://avatars.githubusercontent.com/u/7124495?s=72&u=91366eba65204ea42fa28bfa9727ca2399230750&v=4" width="24" alt="Avatar of thebigtank"> thebigtank
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thebigtank">Copy rank badge</a><br/>
-			theBigTank
-		</td>
-		<td>@prolific-digital @raymanthis  </td>
-		<td><a href="https://twitter.com/the_bigtank">the_bigtank</a></td>
-		<td>Nigeria</td>
-		<td>551</td>
-	</tr>
-	<tr>
-		<td>118</td>
-		<td>
-			<a href="https://github.com/ejovwogfreeman">
-				<img src="https://avatars.githubusercontent.com/u/104441125?s=72&u=caf3856c6790be8e7487d2e59087c44f2cd7ddf1&v=4" width="24" alt="Avatar of ejovwogfreeman"> ejovwogfreeman
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ejovwogfreeman">Copy rank badge</a><br/>
-			Ejovwo Godbless
-		</td>
-		<td>Gb Media </td>
-		<td><a href="https://twitter.com/ejovwogfreeman">ejovwogfreeman</a></td>
-		<td>Benin City, Edo State, Nigeria.</td>
-		<td>550</td>
-	</tr>
-	<tr>
-		<td>119</td>
-		<td>
-			<a href="https://github.com/elcharitas">
-				<img src="https://avatars.githubusercontent.com/u/30146982?s=72&u=d6e4d5f857d847f75668bee3e2cc5ffd97767a47&v=4" width="24" alt="Avatar of elcharitas"> elcharitas
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elcharitas">Copy rank badge</a><br/>
-			Jonathan Irhodia
-		</td>
-		<td>@jazzband | @alphadayhq |<br/>@ngyn-rs<br/></td>
-		<td><a href="https://twitter.com/iamelcharitas">iamelcharitas</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>541</td>
-	</tr>
-	<tr>
-		<td>120</td>
-		<td>
-			<a href="https://github.com/Oludefiyinfoluwa06">
-				<img src="https://avatars.githubusercontent.com/u/120565527?s=72&u=a1352be89202ee57159659cadd389ce00f4c6c8e&v=4" width="24" alt="Avatar of Oludefiyinfoluwa06"> Oludefiyinfoluwa06
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Oludefiyinfoluwa06">Copy rank badge</a><br/>
-			Olude Fiyinfoluwa
-		</td>
-		<td>Olude Fiyinfoluwa </td>
-		<td><a href="https://twitter.com/OludeFiyin06">OludeFiyin06</a></td>
-		<td>Nigeria</td>
-		<td>538</td>
-	</tr>
-	<tr>
-		<td>121</td>
+		<td>130</td>
 		<td>
 			<a href="https://github.com/kofoworola">
 				<img src="https://avatars.githubusercontent.com/u/15363616?s=72&u=3a97c427b5d3e049d2651b325cd48e6aa908c1f8&v=4" width="24" alt="Avatar of kofoworola"> kofoworola
@@ -1677,36 +1794,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>534</td>
+		<td>535</td>
 	</tr>
 	<tr>
-		<td>122</td>
-		<td>
-			<a href="https://github.com/isocroft">
-				<img src="https://avatars.githubusercontent.com/u/5495952?s=72&u=bdc1eba68629983dacacded048b795e835bc9d8b&v=4" width="24" alt="Avatar of isocroft"> isocroft
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#isocroft">Copy rank badge</a><br/>
-			Ifeora Okechukwu Patrick
-		</td>
-		<td>Inject_flow </td>
-		<td><a href="https://twitter.com/isocroft">isocroft</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>533</td>
-	</tr>
-	<tr>
-		<td>123</td>
-		<td>
-			<a href="https://github.com/Tobe01">
-				<img src="https://avatars.githubusercontent.com/u/134374811?s=72&u=f421c8d0c965f0ff0765bb91b546f6d5236feea0&v=4" width="24" alt="Avatar of Tobe01"> Tobe01
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tobe01">Copy rank badge</a><br/>
-			Tobechi Duru, B.Eng,
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/_EngrTee">_EngrTee</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>531</td>
-	</tr>
-	<tr>
-		<td>124</td>
+		<td>131</td>
 		<td>
 			<a href="https://github.com/AceTheCreator">
 				<img src="https://avatars.githubusercontent.com/u/40604284?s=72&u=5de0cf0a03da696179ff2729c83ea003b93fef6f&v=4" width="24" alt="Avatar of AceTheCreator"> AceTheCreator
@@ -1716,62 +1807,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@asyncapi </td>
 		<td><a href="https://twitter.com/_acebuild">_acebuild</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>530</td>
+		<td>535</td>
 	</tr>
 	<tr>
-		<td>125</td>
+		<td>132</td>
 		<td>
-			<a href="https://github.com/thechibuzornwachukwu">
-				<img src="https://avatars.githubusercontent.com/u/58276420?s=72&u=d6fadf1c1bd407a8fe7a0f8fc3c737176fc08649&v=4" width="24" alt="Avatar of thechibuzornwachukwu"> thechibuzornwachukwu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thechibuzornwachukwu">Copy rank badge</a><br/>
-			Chibuzor Nwachukwu
+			<a href="https://github.com/HarunaDev">
+				<img src="https://avatars.githubusercontent.com/u/68681820?s=72&u=dbde1ab2547ba363501afd1017a6cf9b48920768&v=4" width="24" alt="Avatar of HarunaDev"> HarunaDev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#HarunaDev">Copy rank badge</a><br/>
+			Haruna Alvin
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/thechibuzornwac">thechibuzornwac</a></td>
+		<td>Ace Innovations Hub </td>
+		<td><a href="https://twitter.com/Harunaalvin">Harunaalvin</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>529</td>
+		<td>534</td>
 	</tr>
 	<tr>
-		<td>126</td>
-		<td>
-			<a href="https://github.com/uncoooloj">
-				<img src="https://avatars.githubusercontent.com/u/54636985?s=72&u=1d6630003d5670febc250af2c50bd4bc98376313&v=4" width="24" alt="Avatar of uncoooloj"> uncoooloj
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#uncoooloj">Copy rank badge</a><br/>
-			Ojimaojo Udale-Ameh
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/uncooloj">uncooloj</a></td>
-		<td>Nigeria</td>
-		<td>518</td>
-	</tr>
-	<tr>
-		<td>127</td>
-		<td>
-			<a href="https://github.com/olotintemitope">
-				<img src="https://avatars.githubusercontent.com/u/14159435?s=72&u=f66983a2fb7deb16d069e599a28eb8d7c62e1272&v=4" width="24" alt="Avatar of olotintemitope"> olotintemitope
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olotintemitope">Copy rank badge</a><br/>
-			Temitope Olotin
-		</td>
-		<td>@andela  </td>
-		<td><a href="https://twitter.com/laztopaz_">laztopaz_</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>517</td>
-	</tr>
-	<tr>
-		<td>128</td>
-		<td>
-			<a href="https://github.com/TheIsrael1">
-				<img src="https://avatars.githubusercontent.com/u/65332951?s=72&u=e9ac493ca1c2197f3bf24d523082d2ddab748cda&v=4" width="24" alt="Avatar of TheIsrael1"> TheIsrael1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TheIsrael1">Copy rank badge</a><br/>
-			Ehindero Israel
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ehindero_">ehindero_</a></td>
-		<td>Ibadan, Nigeria</td>
-		<td>513</td>
-	</tr>
-	<tr>
-		<td>129</td>
+		<td>133</td>
 		<td>
 			<a href="https://github.com/osioke">
 				<img src="https://avatars.githubusercontent.com/u/7646430?s=72&u=2a27261afd6e8c80b2634a782a03705c5b1729bb&v=4" width="24" alt="Avatar of osioke"> osioke
@@ -1781,36 +1833,36 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@paviliondev @coopcreds </td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>510</td>
+		<td>533</td>
 	</tr>
 	<tr>
-		<td>130</td>
+		<td>134</td>
 		<td>
-			<a href="https://github.com/rahmlad-aramide">
-				<img src="https://avatars.githubusercontent.com/u/67334984?s=72&u=139cf59a533fd2f7cb6efe361032a735bb99ead3&v=4" width="24" alt="Avatar of rahmlad-aramide"> rahmlad-aramide
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#rahmlad-aramide">Copy rank badge</a><br/>
-			Oladimeji Abdrahman Adebayo
+			<a href="https://github.com/PetxCode">
+				<img src="https://avatars.githubusercontent.com/u/71887594?s=72&u=2513c62607964c06299b99278ae56cba3119bd60&v=4" width="24" alt="Avatar of PetxCode"> PetxCode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PetxCode">Copy rank badge</a><br/>
+			Peter Oti
 		</td>
-		<td>Uverus Technologies Ltd. </td>
-		<td><a href="https://twitter.com/Dev_Rahmlad">Dev_Rahmlad</a></td>
-		<td>Abuja-FCT</td>
-		<td>509</td>
+		<td>Brighterdays Codelab </td>
+		<td>No Twitter Username</td>
+		<td>Ajegunle-Apapa Lagos</td>
+		<td>532</td>
 	</tr>
 	<tr>
-		<td>131</td>
+		<td>135</td>
 		<td>
-			<a href="https://github.com/Chisomnwa">
-				<img src="https://avatars.githubusercontent.com/u/100302985?s=72&u=fa1978e4da1c3108c411b1be47c2237138d04bea&v=4" width="24" alt="Avatar of Chisomnwa"> Chisomnwa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Chisomnwa">Copy rank badge</a><br/>
-			Chisom Nnamani
+			<a href="https://github.com/ikwerre-dev">
+				<img src="https://avatars.githubusercontent.com/u/117399956?s=72&u=319fcc7fd548b518688bf31fd2161c42c37d8548&v=4" width="24" alt="Avatar of ikwerre-dev"> ikwerre-dev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ikwerre-dev">Copy rank badge</a><br/>
+			Robinson Honour
 		</td>
-		<td>Full-time </td>
-		<td><a href="https://twitter.com/som_nnamani">som_nnamani</a></td>
+		<td>@pxxl-space  </td>
+		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>501</td>
+		<td>525</td>
 	</tr>
 	<tr>
-		<td>132</td>
+		<td>136</td>
 		<td>
 			<a href="https://github.com/engraya">
 				<img src="https://avatars.githubusercontent.com/u/115407251?s=72&u=b7975c4525a614e9f2628ec069f5fc3e24942759&v=4" width="24" alt="Avatar of engraya"> engraya
@@ -1820,36 +1872,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Yobe, Nigeria</td>
-		<td>500</td>
+		<td>524</td>
 	</tr>
 	<tr>
-		<td>133</td>
-		<td>
-			<a href="https://github.com/ayobamiseun">
-				<img src="https://avatars.githubusercontent.com/u/66267222?s=72&u=9b6ea4828e2e3b8e20b2695d519eca988d905a39&v=4" width="24" alt="Avatar of ayobamiseun"> ayobamiseun
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayobamiseun">Copy rank badge</a><br/>
-			Ayobami Adegoke
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ayobami_sean">ayobami_sean</a></td>
-		<td>Lagos Nigeria</td>
-		<td>497</td>
-	</tr>
-	<tr>
-		<td>134</td>
-		<td>
-			<a href="https://github.com/kalejaiyeoluwadara">
-				<img src="https://avatars.githubusercontent.com/u/90782485?s=72&u=f49288664defed16b8ea56a62bdbb44b32a8417c&v=4" width="24" alt="Avatar of kalejaiyeoluwadara"> kalejaiyeoluwadara
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kalejaiyeoluwadara">Copy rank badge</a><br/>
-			Dara 
-		</td>
-		<td>Xown </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>496</td>
-	</tr>
-	<tr>
-		<td>135</td>
+		<td>137</td>
 		<td>
 			<a href="https://github.com/daveades">
 				<img src="https://avatars.githubusercontent.com/u/82074718?s=72&u=fd0c5f153c8de2cbae096c34ed191b1a3dffaaf9&v=4" width="24" alt="Avatar of daveades"> daveades
@@ -1859,62 +1885,205 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>480</td>
-	</tr>
-	<tr>
-		<td>136</td>
-		<td>
-			<a href="https://github.com/Vectormike">
-				<img src="https://avatars.githubusercontent.com/u/30151767?s=72&u=6f8ed49609097e691917f439007bbd7cc494608d&v=4" width="24" alt="Avatar of Vectormike"> Vectormike
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vectormike">Copy rank badge</a><br/>
-			Victor Jonah 
-		</td>
-		<td>Mietz </td>
-		<td><a href="https://twitter.com/Vectormike_">Vectormike_</a></td>
-		<td>Nigeria</td>
-		<td>479</td>
-	</tr>
-	<tr>
-		<td>137</td>
-		<td>
-			<a href="https://github.com/CodeWithKyrian">
-				<img src="https://avatars.githubusercontent.com/u/48791154?s=72&u=22160bfbcf967ca7c4821b9cdc8b7a0de7837746&v=4" width="24" alt="Avatar of CodeWithKyrian"> CodeWithKyrian
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodeWithKyrian">Copy rank badge</a><br/>
-			Kyrian Obikwelu
-		</td>
-		<td>@foris-labs  </td>
-		<td><a href="https://twitter.com/CodeWithKyrian">CodeWithKyrian</a></td>
-		<td>Nigeria</td>
-		<td>476</td>
+		<td>524</td>
 	</tr>
 	<tr>
 		<td>138</td>
 		<td>
-			<a href="https://github.com/Ayokanmi-Adejola">
-				<img src="https://avatars.githubusercontent.com/u/191106326?s=72&u=bdafccb10ca680d65b0907f42657df23cfa5bf3c&v=4" width="24" alt="Avatar of Ayokanmi-Adejola"> Ayokanmi-Adejola
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayokanmi-Adejola">Copy rank badge</a><br/>
-			Ayokanmi Adejola
+			<a href="https://github.com/topeogunleye">
+				<img src="https://avatars.githubusercontent.com/u/52934128?s=72&u=ccd40aef499fce0971aa56310e3cb9f5a6ee44c5&v=4" width="24" alt="Avatar of topeogunleye"> topeogunleye
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#topeogunleye">Copy rank badge</a><br/>
+			Temitope Ogunleye
 		</td>
-		<td>@github </td>
-		<td><a href="https://twitter.com/ayokqnmiadejola">ayokqnmiadejola</a></td>
-		<td>Ikeja, Lagos, Nigeria</td>
-		<td>472</td>
+		<td>Microverse Inc </td>
+		<td><a href="https://twitter.com/tope_leye">tope_leye</a></td>
+		<td>Lagos, Nigeria </td>
+		<td>523</td>
 	</tr>
 	<tr>
 		<td>139</td>
 		<td>
-			<a href="https://github.com/AbasThomas">
-				<img src="https://avatars.githubusercontent.com/u/126991828?s=72&u=1fd5d946ba70b32787f8e54f53d082823fb94096&v=4" width="24" alt="Avatar of AbasThomas"> AbasThomas
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AbasThomas">Copy rank badge</a><br/>
-			ThomasTheGuy
+			<a href="https://github.com/kalejaiyeoluwadara">
+				<img src="https://avatars.githubusercontent.com/u/90782485?s=72&u=f49288664defed16b8ea56a62bdbb44b32a8417c&v=4" width="24" alt="Avatar of kalejaiyeoluwadara"> kalejaiyeoluwadara
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kalejaiyeoluwadara">Copy rank badge</a><br/>
+			Dara 
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Thomas_TheGuy">Thomas_TheGuy</a></td>
+		<td>Ilueats Limited </td>
+		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>469</td>
+		<td>519</td>
 	</tr>
 	<tr>
 		<td>140</td>
+		<td>
+			<a href="https://github.com/unkletayo">
+				<img src="https://avatars.githubusercontent.com/u/48031746?s=72&u=26359f57610abb75b326ab0cc9125d6df569bf3c&v=4" width="24" alt="Avatar of unkletayo"> unkletayo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#unkletayo">Copy rank badge</a><br/>
+			Adetayo Akinsanya
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/unkletayor">unkletayor</a></td>
+		<td>Nigeria</td>
+		<td>509</td>
+	</tr>
+	<tr>
+		<td>141</td>
+		<td>
+			<a href="https://github.com/TheIsrael1">
+				<img src="https://avatars.githubusercontent.com/u/65332951?s=72&u=e9ac493ca1c2197f3bf24d523082d2ddab748cda&v=4" width="24" alt="Avatar of TheIsrael1"> TheIsrael1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TheIsrael1">Copy rank badge</a><br/>
+			Ehindero Israel
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ehindero_">ehindero_</a></td>
+		<td>Ibadan, Nigeria</td>
+		<td>505</td>
+	</tr>
+	<tr>
+		<td>142</td>
+		<td>
+			<a href="https://github.com/Oludefiyinfoluwa06">
+				<img src="https://avatars.githubusercontent.com/u/120565527?s=72&u=a1352be89202ee57159659cadd389ce00f4c6c8e&v=4" width="24" alt="Avatar of Oludefiyinfoluwa06"> Oludefiyinfoluwa06
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Oludefiyinfoluwa06">Copy rank badge</a><br/>
+			Olude Fiyinfoluwa
+		</td>
+		<td>Olude Fiyinfoluwa </td>
+		<td><a href="https://twitter.com/OludeFiyin06">OludeFiyin06</a></td>
+		<td>Nigeria</td>
+		<td>505</td>
+	</tr>
+	<tr>
+		<td>143</td>
+		<td>
+			<a href="https://github.com/isocroft">
+				<img src="https://avatars.githubusercontent.com/u/5495952?s=72&u=bdc1eba68629983dacacded048b795e835bc9d8b&v=4" width="24" alt="Avatar of isocroft"> isocroft
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#isocroft">Copy rank badge</a><br/>
+			Ifeora Okechukwu Patrick
+		</td>
+		<td>Inject_flow </td>
+		<td><a href="https://twitter.com/isocroft">isocroft</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>505</td>
+	</tr>
+	<tr>
+		<td>144</td>
+		<td>
+			<a href="https://github.com/Bankole2000">
+				<img src="https://avatars.githubusercontent.com/u/23138415?s=72&u=64702f0814c817f3971f4b0d9208c8616d93c450&v=4" width="24" alt="Avatar of Bankole2000"> Bankole2000
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bankole2000">Copy rank badge</a><br/>
+			Bankole
+		</td>
+		<td>Nodens Inc </td>
+		<td><a href="https://twitter.com/CodingInNeon">CodingInNeon</a></td>
+		<td>Lokogoma, Abuja</td>
+		<td>500</td>
+	</tr>
+	<tr>
+		<td>145</td>
+		<td>
+			<a href="https://github.com/Nancy9ice">
+				<img src="https://avatars.githubusercontent.com/u/103530451?s=72&u=b9e12ba07145c55c19aba3aaec9b105821dd4a95&v=4" width="24" alt="Avatar of Nancy9ice"> Nancy9ice
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nancy9ice">Copy rank badge</a><br/>
+			Nancy Amandi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/NancyAmandi">NancyAmandi</a></td>
+		<td>Nigeria</td>
+		<td>495</td>
+	</tr>
+	<tr>
+		<td>146</td>
+		<td>
+			<a href="https://github.com/Horlawhumy-dev">
+				<img src="https://avatars.githubusercontent.com/u/60175418?s=72&u=a5aba483ca3402ecd85381a49b28b1e8daefd73f&v=4" width="24" alt="Avatar of Horlawhumy-dev"> Horlawhumy-dev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Horlawhumy-dev">Copy rank badge</a><br/>
+			ARAFAT OLAYIWOLA
+		</td>
+		<td>Software And Infrastructure Engineer<br/>|<br/>Aws<br/>Cb<br/>|<br/>Associate<br/>Gcp<br/>Engineer<br/>|<br/>Technical<br/>Writer<br/></td>
+		<td><a href="https://twitter.com/HAROF97">HAROF97</a></td>
+		<td>Nigeria</td>
+		<td>488</td>
+	</tr>
+	<tr>
+		<td>147</td>
+		<td>
+			<a href="https://github.com/tosinchukwu">
+				<img src="https://avatars.githubusercontent.com/u/78284223?s=72&u=fc57cc151bc36f801c7fcd122913620a6ab489bb&v=4" width="24" alt="Avatar of tosinchukwu"> tosinchukwu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tosinchukwu">Copy rank badge</a><br/>
+			Tosin Olaitan
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/mouseng20">mouseng20</a></td>
+		<td>Lagos State</td>
+		<td>483</td>
+	</tr>
+	<tr>
+		<td>148</td>
+		<td>
+			<a href="https://github.com/kingsley-einstein">
+				<img src="https://avatars.githubusercontent.com/u/35224620?s=72&u=e90f45620bedf310293b1f8ed4836660e4b7a837&v=4" width="24" alt="Avatar of kingsley-einstein"> kingsley-einstein
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kingsley-einstein">Copy rank badge</a><br/>
+			Kingsley Victor
+		</td>
+		<td>@kwikpik @vefi-ecosystem @leadlabs @sparkfi-labs<br/>@moniswapfi<br/></td>
+		<td><a href="https://twitter.com/java_warrior">java_warrior</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>482</td>
+	</tr>
+	<tr>
+		<td>149</td>
+		<td>
+			<a href="https://github.com/Tobe01">
+				<img src="https://avatars.githubusercontent.com/u/134374811?s=72&u=f421c8d0c965f0ff0765bb91b546f6d5236feea0&v=4" width="24" alt="Avatar of Tobe01"> Tobe01
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tobe01">Copy rank badge</a><br/>
+			Tobechi Duru, B.Eng,
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/_EngrTee">_EngrTee</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>474</td>
+	</tr>
+	<tr>
+		<td>150</td>
+		<td>
+			<a href="https://github.com/Ajayfrizzy">
+				<img src="https://avatars.githubusercontent.com/u/73563388?s=72&u=16e17b7a668d499dbfcf2bcb871cc81a7fb049cd&v=4" width="24" alt="Avatar of Ajayfrizzy"> Ajayfrizzy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ajayfrizzy">Copy rank badge</a><br/>
+			Ajao Oluwaseun
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ajay_frizzy">ajay_frizzy</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>473</td>
+	</tr>
+	<tr>
+		<td>151</td>
+		<td>
+			<a href="https://github.com/balogun14">
+				<img src="https://avatars.githubusercontent.com/u/77177481?s=72&u=446fae113c56cd2a2cf38529a2cd42ee6a6f99ed&v=4" width="24" alt="Avatar of balogun14"> balogun14
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#balogun14">Copy rank badge</a><br/>
+			Balogun Muhammed-Awwal 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>468</td>
+	</tr>
+	<tr>
+		<td>152</td>
+		<td>
+			<a href="https://github.com/Chisomnwa">
+				<img src="https://avatars.githubusercontent.com/u/100302985?s=72&u=fa1978e4da1c3108c411b1be47c2237138d04bea&v=4" width="24" alt="Avatar of Chisomnwa"> Chisomnwa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Chisomnwa">Copy rank badge</a><br/>
+			Chisom Nnamani
+		</td>
+		<td>Full-time </td>
+		<td><a href="https://twitter.com/som_nnamani">som_nnamani</a></td>
+		<td>Nigeria</td>
+		<td>465</td>
+	</tr>
+	<tr>
+		<td>153</td>
 		<td>
 			<a href="https://github.com/dohoudaniel">
 				<img src="https://avatars.githubusercontent.com/u/106144737?s=72&u=44f2d2d38ad5ad653ebdf09f6141be285ecb7e92&v=4" width="24" alt="Avatar of dohoudaniel"> dohoudaniel
@@ -1924,10 +2093,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@algorithmia-se @lune-hire </td>
 		<td><a href="https://twitter.com/DohouDaniel10">DohouDaniel10</a></td>
 		<td>Nigeria</td>
-		<td>465</td>
+		<td>464</td>
 	</tr>
 	<tr>
-		<td>141</td>
+		<td>154</td>
 		<td>
 			<a href="https://github.com/Ibnballo1">
 				<img src="https://avatars.githubusercontent.com/u/96317490?s=72&u=f01a1e03e75af99f940e5b3cc3d333be956b887a&v=4" width="24" alt="Avatar of Ibnballo1"> Ibnballo1
@@ -1940,150 +2109,59 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>463</td>
 	</tr>
 	<tr>
-		<td>142</td>
+		<td>155</td>
 		<td>
-			<a href="https://github.com/balogun14">
-				<img src="https://avatars.githubusercontent.com/u/77177481?s=72&u=446fae113c56cd2a2cf38529a2cd42ee6a6f99ed&v=4" width="24" alt="Avatar of balogun14"> balogun14
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#balogun14">Copy rank badge</a><br/>
-			Balogun Muhammed-Awwal 
+			<a href="https://github.com/Vectormike">
+				<img src="https://avatars.githubusercontent.com/u/30151767?s=72&u=6f8ed49609097e691917f439007bbd7cc494608d&v=4" width="24" alt="Avatar of Vectormike"> Vectormike
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vectormike">Copy rank badge</a><br/>
+			Victor Jonah 
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>459</td>
-	</tr>
-	<tr>
-		<td>143</td>
-		<td>
-			<a href="https://github.com/henrynnamani">
-				<img src="https://avatars.githubusercontent.com/u/97439022?s=72&u=2b68533a335aa01d0d31cc0b68649d0f455beaff&v=4" width="24" alt="Avatar of henrynnamani"> henrynnamani
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#henrynnamani">Copy rank badge</a><br/>
-			Henry
-		</td>
-		<td>Production.io </td>
-		<td><a href="https://twitter.com/iam_graey">iam_graey</a></td>
-		<td>Enugu, Nigeria</td>
-		<td>453</td>
-	</tr>
-	<tr>
-		<td>144</td>
-		<td>
-			<a href="https://github.com/Ritacloud23">
-				<img src="https://avatars.githubusercontent.com/u/232065349?s=72&u=ad0c6ee1e1cb7ae598edc2a60a7f0f2496078dbc&v=4" width="24" alt="Avatar of Ritacloud23"> Ritacloud23
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ritacloud23">Copy rank badge</a><br/>
-			Ugwuanyi Nnenna Rita
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/RitaNnenna5">RitaNnenna5</a></td>
-		<td>Lagos State, Nigeria</td>
-		<td>446</td>
-	</tr>
-	<tr>
-		<td>145</td>
-		<td>
-			<a href="https://github.com/arewageek">
-				<img src="https://avatars.githubusercontent.com/u/79693099?s=72&u=91190a888772ccbdaaf282918ba2260b6c22f437&v=4" width="24" alt="Avatar of arewageek"> arewageek
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#arewageek">Copy rank badge</a><br/>
-			Augustine Ameh
-		</td>
-		<td>Ignition 633 Ministries Llc<br/></td>
-		<td><a href="https://twitter.com/arewaofweb3">arewaofweb3</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>445</td>
-	</tr>
-	<tr>
-		<td>146</td>
-		<td>
-			<a href="https://github.com/ikwerre-dev">
-				<img src="https://avatars.githubusercontent.com/u/117399956?s=72&u=319fcc7fd548b518688bf31fd2161c42c37d8548&v=4" width="24" alt="Avatar of ikwerre-dev"> ikwerre-dev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ikwerre-dev">Copy rank badge</a><br/>
-			Robinson Honour
-		</td>
-		<td>@pxxl-space  </td>
-		<td>No Twitter Username</td>
+		<td>Mietz </td>
+		<td><a href="https://twitter.com/Vectormike_">Vectormike_</a></td>
 		<td>Nigeria</td>
-		<td>438</td>
+		<td>460</td>
 	</tr>
 	<tr>
-		<td>147</td>
+		<td>156</td>
 		<td>
-			<a href="https://github.com/taofeeq-deru">
-				<img src="https://avatars.githubusercontent.com/u/54284970?s=72&u=34d46a25ff5ea6c15b7279ae1e278e45db72d45e&v=4" width="24" alt="Avatar of taofeeq-deru"> taofeeq-deru
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#taofeeq-deru">Copy rank badge</a><br/>
-			Taofeeq Oluderu
-		</td>
-		<td>@mastra-ai  </td>
-		<td><a href="https://twitter.com/taofeeq_deru">taofeeq_deru</a></td>
-		<td>Lagos</td>
-		<td>435</td>
-	</tr>
-	<tr>
-		<td>148</td>
-		<td>
-			<a href="https://github.com/Praizee">
-				<img src="https://avatars.githubusercontent.com/u/89282358?s=72&u=dfafe28f7f9cc30285662feb378c1b3d27926533&v=4" width="24" alt="Avatar of Praizee"> Praizee
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Praizee">Copy rank badge</a><br/>
-			Stephen Adeniji
+			<a href="https://github.com/AbasThomas">
+				<img src="https://avatars.githubusercontent.com/u/126991828?s=72&u=1fd5d946ba70b32787f8e54f53d082823fb94096&v=4" width="24" alt="Avatar of AbasThomas"> AbasThomas
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AbasThomas">Copy rank badge</a><br/>
+			ThomasTheGuy
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>435</td>
+		<td><a href="https://twitter.com/Thomas_TheGuy">Thomas_TheGuy</a></td>
+		<td>Nigeria</td>
+		<td>454</td>
 	</tr>
 	<tr>
-		<td>149</td>
+		<td>157</td>
 		<td>
-			<a href="https://github.com/Yusadolat">
-				<img src="https://avatars.githubusercontent.com/u/10975011?s=72&u=0d6ac777e0e9727d85c1cc7284e69c1802c181de&v=4" width="24" alt="Avatar of Yusadolat"> Yusadolat
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yusadolat">Copy rank badge</a><br/>
-			Yusuf Adeyemo
+			<a href="https://github.com/rahmlad-aramide">
+				<img src="https://avatars.githubusercontent.com/u/67334984?s=72&u=0dbca82a0f8e4048ec02c47a96fbc323ffce1819&v=4" width="24" alt="Avatar of rahmlad-aramide"> rahmlad-aramide
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#rahmlad-aramide">Copy rank badge</a><br/>
+			Oladimeji Abdrahman Adebayo
 		</td>
-		<td>@prontoville </td>
-		<td><a href="https://twitter.com/Yusadolat">Yusadolat</a></td>
-		<td>Ilorin, Kwara State Nigeria</td>
-		<td>433</td>
+		<td>Uverus Technologies Ltd. </td>
+		<td><a href="https://twitter.com/Dev_Rahmlad">Dev_Rahmlad</a></td>
+		<td>Abuja-FCT</td>
+		<td>452</td>
 	</tr>
 	<tr>
-		<td>150</td>
+		<td>158</td>
 		<td>
-			<a href="https://github.com/daviddozie">
-				<img src="https://avatars.githubusercontent.com/u/134082528?s=72&u=6d300a2fbd33b1532f036e4ee3c0f9d7377fed9c&v=4" width="24" alt="Avatar of daviddozie"> daviddozie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#daviddozie">Copy rank badge</a><br/>
-			david_dozie
+			<a href="https://github.com/KoxyG">
+				<img src="https://avatars.githubusercontent.com/u/106968712?s=72&u=5a381165b22663d32587f3d06fc905aa5ced8b97&v=4" width="24" alt="Avatar of KoxyG"> KoxyG
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#KoxyG">Copy rank badge</a><br/>
+			Progress Ochuko Eyaadah
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/david__dozie">david__dozie</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>431</td>
+		<td>@neftwerk @xchain-technologies  @softhorizonsolution<br/><br/><br/></td>
+		<td><a href="https://twitter.com/koxy_dev">koxy_dev</a></td>
+		<td>Nigeria</td>
+		<td>450</td>
 	</tr>
 	<tr>
-		<td>151</td>
-		<td>
-			<a href="https://github.com/sammykingx">
-				<img src="https://avatars.githubusercontent.com/u/105255167?s=72&u=c41a1cbf0f38d91e7277ac7895144f247bfa95a0&v=4" width="24" alt="Avatar of sammykingx"> sammykingx
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sammykingx">Copy rank badge</a><br/>
-			Iyebhora  Samuel E.
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/sammykingx18">sammykingx18</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>428</td>
-	</tr>
-	<tr>
-		<td>152</td>
-		<td>
-			<a href="https://github.com/Ginowine">
-				<img src="https://avatars.githubusercontent.com/u/6759031?s=72&u=ab11bbe554ef80752087c5719a22f2c908f4b9e7&v=4" width="24" alt="Avatar of Ginowine"> Ginowine
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ginowine">Copy rank badge</a><br/>
-			Gino Osahon
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/gino_osahon">gino_osahon</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>422</td>
-	</tr>
-	<tr>
-		<td>153</td>
+		<td>159</td>
 		<td>
 			<a href="https://github.com/caleberi">
 				<img src="https://avatars.githubusercontent.com/u/31941399?s=72&u=3712b10cba3feeb6f52f201d0c266b920cd4e067&v=4" width="24" alt="Avatar of caleberi"> caleberi
@@ -2093,257 +2171,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Cudium </td>
 		<td><a href="https://twitter.com/soundboax">soundboax</a></td>
 		<td>Nigeria</td>
-		<td>422</td>
-	</tr>
-	<tr>
-		<td>154</td>
-		<td>
-			<a href="https://github.com/n3-rd">
-				<img src="https://avatars.githubusercontent.com/u/56776094?s=72&u=defa5bc88f9e751aad9761945acae2aaa1124338&v=4" width="24" alt="Avatar of n3-rd"> n3-rd
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#n3-rd">Copy rank badge</a><br/>
-			N3-rd
-		</td>
-		<td>@blop-studios  </td>
-		<td><a href="https://twitter.com/web_n3rd">web_n3rd</a></td>
-		<td>Lagos</td>
-		<td>418</td>
-	</tr>
-	<tr>
-		<td>155</td>
-		<td>
-			<a href="https://github.com/devhammed">
-				<img src="https://avatars.githubusercontent.com/u/22827908?s=72&u=f3f6ce9b9aaafcfddd1277b3ef2e4a45cc7fc4a8&v=4" width="24" alt="Avatar of devhammed"> devhammed
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#devhammed">Copy rank badge</a><br/>
-			Hammed Oyedele
-		</td>
-		<td>@verbalate </td>
-		<td><a href="https://twitter.com/devhammed">devhammed</a></td>
-		<td>Ibadan, Nigeria</td>
-		<td>411</td>
-	</tr>
-	<tr>
-		<td>156</td>
-		<td>
-			<a href="https://github.com/mentor98">
-				<img src="https://avatars.githubusercontent.com/u/197334016?s=72&u=294b27ac0bd651324b1bd0591ab160b4152b1c0c&v=4" width="24" alt="Avatar of mentor98"> mentor98
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mentor98">Copy rank badge</a><br/>
-			Emmanuel Timothy
-		</td>
-		<td>Emmitechfx </td>
-		<td><a href="https://twitter.com/emmitechfx92">emmitechfx92</a></td>
-		<td>Nigeria</td>
-		<td>408</td>
-	</tr>
-	<tr>
-		<td>157</td>
-		<td>
-			<a href="https://github.com/codenoirtech">
-				<img src="https://avatars.githubusercontent.com/u/125304679?s=72&u=ac59e28a8f58805b9e506877b633eae977ae9158&v=4" width="24" alt="Avatar of codenoirtech"> codenoirtech
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codenoirtech">Copy rank badge</a><br/>
-			Favour Mayowa
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/iamcodenior">iamcodenior</a></td>
-		<td>Lagos , Nigeria </td>
-		<td>405</td>
-	</tr>
-	<tr>
-		<td>158</td>
-		<td>
-			<a href="https://github.com/Ajayfrizzy">
-				<img src="https://avatars.githubusercontent.com/u/73563388?s=72&u=16e17b7a668d499dbfcf2bcb871cc81a7fb049cd&v=4" width="24" alt="Avatar of Ajayfrizzy"> Ajayfrizzy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ajayfrizzy">Copy rank badge</a><br/>
-			Ajao Oluwaseun
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ajay_frizzy">ajay_frizzy</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>400</td>
-	</tr>
-	<tr>
-		<td>159</td>
-		<td>
-			<a href="https://github.com/saintraphael94">
-				<img src="https://avatars.githubusercontent.com/u/49445842?s=72&u=9d2153b997f8d2183f190ebfa7970fc3f72f1a66&v=4" width="24" alt="Avatar of saintraphael94"> saintraphael94
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#saintraphael94">Copy rank badge</a><br/>
-			Ibitoye Olayemi 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/saint_raphael94">saint_raphael94</a></td>
-		<td>Nigeria</td>
-		<td>390</td>
+		<td>443</td>
 	</tr>
 	<tr>
 		<td>160</td>
-		<td>
-			<a href="https://github.com/chibie">
-				<img src="https://avatars.githubusercontent.com/u/6025509?s=72&u=032b09450837ebf8a5c2e2aab7f4bb4f6680ae8c&v=4" width="24" alt="Avatar of chibie"> chibie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chibie">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/stchibie">stchibie</a></td>
-		<td>Nigeria</td>
-		<td>388</td>
-	</tr>
-	<tr>
-		<td>161</td>
-		<td>
-			<a href="https://github.com/Certsoftt">
-				<img src="https://avatars.githubusercontent.com/u/91556576?s=72&u=58a0b6416e7ce7e239e9fcbfddff58855a5d648e&v=4" width="24" alt="Avatar of Certsoftt"> Certsoftt
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Certsoftt">Copy rank badge</a><br/>
-			Certsoftt
-		</td>
-		<td>@alora-inc  </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>386</td>
-	</tr>
-	<tr>
-		<td>162</td>
-		<td>
-			<a href="https://github.com/ibraheem82">
-				<img src="https://avatars.githubusercontent.com/u/84424537?s=72&u=b2b38b04b43845a1ec4235db1c5d220c3806c8e9&v=4" width="24" alt="Avatar of ibraheem82"> ibraheem82
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ibraheem82">Copy rank badge</a><br/>
-			Ibraheem Omikunle
-		</td>
-		<td>Astro </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>384</td>
-	</tr>
-	<tr>
-		<td>163</td>
-		<td>
-			<a href="https://github.com/Cj-Nnekwelugo">
-				<img src="https://avatars.githubusercontent.com/u/237342653?s=72&u=34fb8881efd6340013286482b94b36c77b095477&v=4" width="24" alt="Avatar of Cj-Nnekwelugo"> Cj-Nnekwelugo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Cj-Nnekwelugo">Copy rank badge</a><br/>
-			Chijioke Nnekwelugo 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/cjnnekwelugo">cjnnekwelugo</a></td>
-		<td>Nigeria</td>
-		<td>379</td>
-	</tr>
-	<tr>
-		<td>164</td>
-		<td>
-			<a href="https://github.com/thecodearcher">
-				<img src="https://avatars.githubusercontent.com/u/20669921?s=72&u=259c320137d6631a832bdf2fe4366df6e04de2dd&v=4" width="24" alt="Avatar of thecodearcher"> thecodearcher
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thecodearcher">Copy rank badge</a><br/>
-			Brian Iyoha
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria</td>
-		<td>377</td>
-	</tr>
-	<tr>
-		<td>165</td>
-		<td>
-			<a href="https://github.com/segundavid-dev">
-				<img src="https://avatars.githubusercontent.com/u/117485200?s=72&u=27c0a25580a5ecaa04cb126193ef58b0553c7af1&v=4" width="24" alt="Avatar of segundavid-dev"> segundavid-dev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#segundavid-dev">Copy rank badge</a><br/>
-			David Segun
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/david__segun">david__segun</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>375</td>
-	</tr>
-	<tr>
-		<td>166</td>
-		<td>
-			<a href="https://github.com/webdott">
-				<img src="https://avatars.githubusercontent.com/u/52088600?s=72&u=dae0f606552ac974df7b645d9247b7356b8538fd&v=4" width="24" alt="Avatar of webdott"> webdott
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#webdott">Copy rank badge</a><br/>
-			Uchechukwu Nwafor
-		</td>
-		<td>@pubgenius </td>
-		<td><a href="https://twitter.com/__webdot">__webdot</a></td>
-		<td>Nigeria</td>
-		<td>375</td>
-	</tr>
-	<tr>
-		<td>167</td>
-		<td>
-			<a href="https://github.com/Crazelu">
-				<img src="https://avatars.githubusercontent.com/u/58946834?s=72&u=3475c325e252ae825eaa58a1e1474dc3f6287a87&v=4" width="24" alt="Avatar of Crazelu"> Crazelu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Crazelu">Copy rank badge</a><br/>
-			Lucky Ebere
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ebere_lucky">ebere_lucky</a></td>
-		<td>Nigeria</td>
-		<td>374</td>
-	</tr>
-	<tr>
-		<td>168</td>
-		<td>
-			<a href="https://github.com/Syipmong">
-				<img src="https://avatars.githubusercontent.com/u/98860942?s=72&u=63e4ec92554fa4fa7e41b3e5b3e76f7ffc58a2a5&v=4" width="24" alt="Avatar of Syipmong"> Syipmong
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Syipmong">Copy rank badge</a><br/>
-			YIPMONG
-		</td>
-		<td>@aetechlabs </td>
-		<td><a href="https://twitter.com/SaidYipmong">SaidYipmong</a></td>
-		<td>FCT-Abuja, Nigeria</td>
-		<td>368</td>
-	</tr>
-	<tr>
-		<td>169</td>
-		<td>
-			<a href="https://github.com/AnitaIkediashi">
-				<img src="https://avatars.githubusercontent.com/u/104375245?s=72&u=82b7832c734e17a0b54d08557d55f0d280db57b0&v=4" width="24" alt="Avatar of AnitaIkediashi"> AnitaIkediashi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AnitaIkediashi">Copy rank badge</a><br/>
-			Anita Ikediashi 
-		</td>
-		<td>Freelance </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>368</td>
-	</tr>
-	<tr>
-		<td>170</td>
-		<td>
-			<a href="https://github.com/Xcelsama">
-				<img src="https://avatars.githubusercontent.com/u/144502732?s=72&u=7c60743043b810fcf4cf687c8f3aa38261f2f27e&v=4" width="24" alt="Avatar of Xcelsama"> Xcelsama
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Xcelsama">Copy rank badge</a><br/>
-			Excel Hephzibah Amadi
-		</td>
-		<td>@codetheearth </td>
-		<td>No Twitter Username</td>
-		<td>Port Harcourt</td>
-		<td>364</td>
-	</tr>
-	<tr>
-		<td>171</td>
-		<td>
-			<a href="https://github.com/IdrisAkintobi">
-				<img src="https://avatars.githubusercontent.com/u/13175868?s=72&u=44e577ce92ba3c951b9b6ce2689b99b022847921&v=4" width="24" alt="Avatar of IdrisAkintobi"> IdrisAkintobi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IdrisAkintobi">Copy rank badge</a><br/>
-			Idris Akintobi
-		</td>
-		<td>@decadevs @wi-flx </td>
-		<td><a href="https://twitter.com/idris_akintobi">idris_akintobi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>362</td>
-	</tr>
-	<tr>
-		<td>172</td>
-		<td>
-			<a href="https://github.com/aniebietafia">
-				<img src="https://avatars.githubusercontent.com/u/54312052?s=72&u=34f902228c3f544e039750dbb19fd17e0c156da3&v=4" width="24" alt="Avatar of aniebietafia"> aniebietafia
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#aniebietafia">Copy rank badge</a><br/>
-			Aniebiet Afia
-		</td>
-		<td>Betaconnect </td>
-		<td><a href="https://twitter.com/aniebiet_afia">aniebiet_afia</a></td>
-		<td>Nigeria (Open to remote roles)</td>
-		<td>358</td>
-	</tr>
-	<tr>
-		<td>173</td>
 		<td>
 			<a href="https://github.com/jeremy0x">
 				<img src="https://avatars.githubusercontent.com/u/87664239?s=72&u=489c7f6f7bb231bf5d8b4589c087025df81c9747&v=4" width="24" alt="Avatar of jeremy0x"> jeremy0x
@@ -2353,36 +2184,114 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/thejeremy0x">thejeremy0x</a></td>
 		<td>Nigeria</td>
-		<td>355</td>
+		<td>438</td>
 	</tr>
 	<tr>
-		<td>174</td>
+		<td>161</td>
 		<td>
-			<a href="https://github.com/tosinchukwu">
-				<img src="https://avatars.githubusercontent.com/u/78284223?s=72&u=fc57cc151bc36f801c7fcd122913620a6ab489bb&v=4" width="24" alt="Avatar of tosinchukwu"> tosinchukwu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tosinchukwu">Copy rank badge</a><br/>
-			Tosin Olaitan
+			<a href="https://github.com/Ifihan">
+				<img src="https://avatars.githubusercontent.com/u/49107589?s=72&u=09b71a2705d112f740972f154b44d4c093293a00&v=4" width="24" alt="Avatar of Ifihan"> Ifihan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifihan">Copy rank badge</a><br/>
+			Ifihanagbara Olusheye
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mouseng20">mouseng20</a></td>
-		<td>Lagos State</td>
-		<td>354</td>
-	</tr>
-	<tr>
-		<td>175</td>
-		<td>
-			<a href="https://github.com/Ayeni-Olakunle">
-				<img src="https://avatars.githubusercontent.com/u/67742586?s=72&u=5bd321ac17335fa80887a1afab21b9d836f19552&v=4" width="24" alt="Avatar of Ayeni-Olakunle"> Ayeni-Olakunle
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayeni-Olakunle">Copy rank badge</a><br/>
-			Ayeni Emmanuel Olakunle
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/AyeniOlakunle13">AyeniOlakunle13</a></td>
+		<td>Engineer </td>
+		<td><a href="https://twitter.com/Ifihan_">Ifihan_</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>353</td>
+		<td>437</td>
 	</tr>
 	<tr>
-		<td>176</td>
+		<td>162</td>
+		<td>
+			<a href="https://github.com/Praizee">
+				<img src="https://avatars.githubusercontent.com/u/89282358?s=72&u=dfafe28f7f9cc30285662feb378c1b3d27926533&v=4" width="24" alt="Avatar of Praizee"> Praizee
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Praizee">Copy rank badge</a><br/>
+			Stephen Adeniji
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>430</td>
+	</tr>
+	<tr>
+		<td>163</td>
+		<td>
+			<a href="https://github.com/Xcelsama">
+				<img src="https://avatars.githubusercontent.com/u/144502732?s=72&u=7c60743043b810fcf4cf687c8f3aa38261f2f27e&v=4" width="24" alt="Avatar of Xcelsama"> Xcelsama
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Xcelsama">Copy rank badge</a><br/>
+			Excel Hephzibah Amadi
+		</td>
+		<td>@codetheearth </td>
+		<td><a href="https://twitter.com/Xcelsama_">Xcelsama_</a></td>
+		<td>Port Harcourt</td>
+		<td>423</td>
+	</tr>
+	<tr>
+		<td>164</td>
+		<td>
+			<a href="https://github.com/Syipmong">
+				<img src="https://avatars.githubusercontent.com/u/98860942?s=72&u=63e4ec92554fa4fa7e41b3e5b3e76f7ffc58a2a5&v=4" width="24" alt="Avatar of Syipmong"> Syipmong
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Syipmong">Copy rank badge</a><br/>
+			YIPMONG
+		</td>
+		<td>@aetechlabs </td>
+		<td><a href="https://twitter.com/SaidYipmong">SaidYipmong</a></td>
+		<td>FCT-Abuja, Nigeria</td>
+		<td>416</td>
+	</tr>
+	<tr>
+		<td>165</td>
+		<td>
+			<a href="https://github.com/Ayokanmi-Adejola">
+				<img src="https://avatars.githubusercontent.com/u/191106326?s=72&u=bdafccb10ca680d65b0907f42657df23cfa5bf3c&v=4" width="24" alt="Avatar of Ayokanmi-Adejola"> Ayokanmi-Adejola
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayokanmi-Adejola">Copy rank badge</a><br/>
+			Ayokanmi Adejola
+		</td>
+		<td>@github </td>
+		<td><a href="https://twitter.com/ayokqnmiadejola">ayokqnmiadejola</a></td>
+		<td>Ikeja, Lagos, Nigeria</td>
+		<td>416</td>
+	</tr>
+	<tr>
+		<td>166</td>
+		<td>
+			<a href="https://github.com/aniebietafia">
+				<img src="https://avatars.githubusercontent.com/u/54312052?s=72&u=34f902228c3f544e039750dbb19fd17e0c156da3&v=4" width="24" alt="Avatar of aniebietafia"> aniebietafia
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#aniebietafia">Copy rank badge</a><br/>
+			Aniebiet Afia
+		</td>
+		<td>Betaconnect </td>
+		<td><a href="https://twitter.com/aniebiet_afia">aniebiet_afia</a></td>
+		<td>Nigeria (Open to remote roles)</td>
+		<td>415</td>
+	</tr>
+	<tr>
+		<td>167</td>
+		<td>
+			<a href="https://github.com/mentor98">
+				<img src="https://avatars.githubusercontent.com/u/197334016?s=72&u=294b27ac0bd651324b1bd0591ab160b4152b1c0c&v=4" width="24" alt="Avatar of mentor98"> mentor98
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mentor98">Copy rank badge</a><br/>
+			Emmanuel Timothy
+		</td>
+		<td>Emmitechfx </td>
+		<td><a href="https://twitter.com/emmitechfx92">emmitechfx92</a></td>
+		<td>Nigeria</td>
+		<td>405</td>
+	</tr>
+	<tr>
+		<td>168</td>
+		<td>
+			<a href="https://github.com/CodeWithKyrian">
+				<img src="https://avatars.githubusercontent.com/u/48791154?s=72&u=22160bfbcf967ca7c4821b9cdc8b7a0de7837746&v=4" width="24" alt="Avatar of CodeWithKyrian"> CodeWithKyrian
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodeWithKyrian">Copy rank badge</a><br/>
+			Kyrian Obikwelu
+		</td>
+		<td>@foris-labs  </td>
+		<td><a href="https://twitter.com/CodeWithKyrian">CodeWithKyrian</a></td>
+		<td>Nigeria</td>
+		<td>403</td>
+	</tr>
+	<tr>
+		<td>169</td>
 		<td>
 			<a href="https://github.com/LordGhostX">
 				<img src="https://avatars.githubusercontent.com/u/47832826?s=72&u=6c455747b5f270cfd9738b911398071d993b9d3b&v=4" width="24" alt="Avatar of LordGhostX"> LordGhostX
@@ -2392,192 +2301,153 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/LordGhostX">LordGhostX</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>347</td>
+		<td>401</td>
 	</tr>
 	<tr>
-		<td>177</td>
+		<td>170</td>
 		<td>
-			<a href="https://github.com/Jemeni11">
-				<img src="https://avatars.githubusercontent.com/u/52603291?s=72&u=490203a61a11666273a440d950dfa5668b7eff55&v=4" width="24" alt="Avatar of Jemeni11"> Jemeni11
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Jemeni11">Copy rank badge</a><br/>
-			Emmanuel C. Jemeni
+			<a href="https://github.com/adeleke5140">
+				<img src="https://avatars.githubusercontent.com/u/32024147?s=72&u=38ff4fcd85cfb7b905abd8a8c18435019c649e0c&v=4" width="24" alt="Avatar of adeleke5140"> adeleke5140
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeleke5140">Copy rank badge</a><br/>
+			Kehinde
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Jemeni11_">Jemeni11_</a></td>
-		<td>Lagos, Nigeria.</td>
-		<td>345</td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>401</td>
 	</tr>
 	<tr>
-		<td>178</td>
+		<td>171</td>
 		<td>
-			<a href="https://github.com/rufilboss">
-				<img src="https://avatars.githubusercontent.com/u/69714197?s=72&u=6f0c0a4f5875da6a491e05e881434260282285aa&v=4" width="24" alt="Avatar of rufilboss"> rufilboss
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#rufilboss">Copy rank badge</a><br/>
-			Ilyas Rufai
+			<a href="https://github.com/webdott">
+				<img src="https://avatars.githubusercontent.com/u/52088600?s=72&u=dae0f606552ac974df7b645d9247b7356b8538fd&v=4" width="24" alt="Avatar of webdott"> webdott
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#webdott">Copy rank badge</a><br/>
+			Uchechukwu Nwafor
 		</td>
-		<td>@freeops-tools </td>
-		<td><a href="https://twitter.com/rufilboss">rufilboss</a></td>
+		<td>@pubgenius </td>
+		<td><a href="https://twitter.com/__webdot">__webdot</a></td>
 		<td>Nigeria</td>
-		<td>341</td>
+		<td>400</td>
 	</tr>
 	<tr>
-		<td>179</td>
+		<td>172</td>
 		<td>
-			<a href="https://github.com/ooseni">
-				<img src="https://avatars.githubusercontent.com/u/61007256?s=72&u=9af0eb3e5cd72ea6b57c46934e9d9a88967f166b&v=4" width="24" alt="Avatar of ooseni"> ooseni
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ooseni">Copy rank badge</a><br/>
-			Sakariyau Oseni
+			<a href="https://github.com/maddiiedev">
+				<img src="https://avatars.githubusercontent.com/u/97199841?s=72&u=fdfff77345d7d91ad91fd0282a992fe80f8eb560&v=4" width="24" alt="Avatar of maddiiedev"> maddiiedev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#maddiiedev">Copy rank badge</a><br/>
+			Magdalene Dim
+		</td>
+		<td>Vinosta.com </td>
+		<td><a href="https://twitter.com/maddiiedev">maddiiedev</a></td>
+		<td>Nigeria</td>
+		<td>398</td>
+	</tr>
+	<tr>
+		<td>173</td>
+		<td>
+			<a href="https://github.com/thecodearcher">
+				<img src="https://avatars.githubusercontent.com/u/20669921?s=72&u=259c320137d6631a832bdf2fe4366df6e04de2dd&v=4" width="24" alt="Avatar of thecodearcher"> thecodearcher
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thecodearcher">Copy rank badge</a><br/>
+			Brian Iyoha
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/saka8080">saka8080</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>334</td>
+		<td>No Twitter Username</td>
+		<td>Abuja, Nigeria</td>
+		<td>397</td>
 	</tr>
 	<tr>
-		<td>180</td>
+		<td>174</td>
 		<td>
 			<a href="https://github.com/obadafidii">
 				<img src="https://avatars.githubusercontent.com/u/58336536?s=72&u=52128bc72942ca99ba4ae0df7b8d32771498b140&v=4" width="24" alt="Avatar of obadafidii"> obadafidii
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#obadafidii">Copy rank badge</a><br/>
 			David Dada
 		</td>
-		<td>Stabble </td>
+		<td>No Company</td>
 		<td><a href="https://twitter.com/obadafidiii">obadafidiii</a></td>
 		<td>Lagos , Nigeria</td>
-		<td>323</td>
+		<td>393</td>
+	</tr>
+	<tr>
+		<td>175</td>
+		<td>
+			<a href="https://github.com/saintraphael94">
+				<img src="https://avatars.githubusercontent.com/u/49445842?s=72&u=9d2153b997f8d2183f190ebfa7970fc3f72f1a66&v=4" width="24" alt="Avatar of saintraphael94"> saintraphael94
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#saintraphael94">Copy rank badge</a><br/>
+			Ibitoye Olayemi 
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/saint_raphael94">saint_raphael94</a></td>
+		<td>Nigeria</td>
+		<td>392</td>
+	</tr>
+	<tr>
+		<td>176</td>
+		<td>
+			<a href="https://github.com/ibraheem82">
+				<img src="https://avatars.githubusercontent.com/u/84424537?s=72&u=b2b38b04b43845a1ec4235db1c5d220c3806c8e9&v=4" width="24" alt="Avatar of ibraheem82"> ibraheem82
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ibraheem82">Copy rank badge</a><br/>
+			Ibraheem Omikunle
+		</td>
+		<td>Astro </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>380</td>
+	</tr>
+	<tr>
+		<td>177</td>
+		<td>
+			<a href="https://github.com/Crazelu">
+				<img src="https://avatars.githubusercontent.com/u/58946834?s=72&u=3475c325e252ae825eaa58a1e1474dc3f6287a87&v=4" width="24" alt="Avatar of Crazelu"> Crazelu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Crazelu">Copy rank badge</a><br/>
+			Lucky Ebere
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ebere_lucky">ebere_lucky</a></td>
+		<td>Nigeria</td>
+		<td>378</td>
+	</tr>
+	<tr>
+		<td>178</td>
+		<td>
+			<a href="https://github.com/Certsoftt">
+				<img src="https://avatars.githubusercontent.com/u/91556576?s=72&u=58a0b6416e7ce7e239e9fcbfddff58855a5d648e&v=4" width="24" alt="Avatar of Certsoftt"> Certsoftt
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Certsoftt">Copy rank badge</a><br/>
+			Certsoftt
+		</td>
+		<td>@alora-inc  </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>375</td>
+	</tr>
+	<tr>
+		<td>179</td>
+		<td>
+			<a href="https://github.com/henrynnamani">
+				<img src="https://avatars.githubusercontent.com/u/97439022?s=72&u=2b68533a335aa01d0d31cc0b68649d0f455beaff&v=4" width="24" alt="Avatar of henrynnamani"> henrynnamani
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#henrynnamani">Copy rank badge</a><br/>
+			Henry
+		</td>
+		<td>Production.io </td>
+		<td><a href="https://twitter.com/iam_graey">iam_graey</a></td>
+		<td>Enugu, Nigeria</td>
+		<td>375</td>
+	</tr>
+	<tr>
+		<td>180</td>
+		<td>
+			<a href="https://github.com/AnitaIkediashi">
+				<img src="https://avatars.githubusercontent.com/u/104375245?s=72&u=82b7832c734e17a0b54d08557d55f0d280db57b0&v=4" width="24" alt="Avatar of AnitaIkediashi"> AnitaIkediashi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AnitaIkediashi">Copy rank badge</a><br/>
+			Anita Ikediashi 
+		</td>
+		<td>Freelance </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>373</td>
 	</tr>
 	<tr>
 		<td>181</td>
-		<td>
-			<a href="https://github.com/springboot20">
-				<img src="https://avatars.githubusercontent.com/u/100578205?s=72&u=0713fe309465a04e1c75973a2175e012544946d1&v=4" width="24" alt="Avatar of springboot20"> springboot20
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#springboot20">Copy rank badge</a><br/>
-			Abbas opeyemi
-		</td>
-		<td>Cephas Ict Hub </td>
-		<td><a href="https://twitter.com/yunusAbbasOpey2">yunusAbbasOpey2</a></td>
-		<td>Adjacent Seventh Day Adventist Student Fellowship, Under-G, Ogbomoso , Nigeria</td>
-		<td>323</td>
-	</tr>
-	<tr>
-		<td>182</td>
-		<td>
-			<a href="https://github.com/Ol-create">
-				<img src="https://avatars.githubusercontent.com/u/65777402?s=72&u=e665649acc1ddbbcd9adf717d6c96c8e0ff655b0&v=4" width="24" alt="Avatar of Ol-create"> Ol-create
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ol-create">Copy rank badge</a><br/>
-			Oluyemi Paul
-		</td>
-		<td>@microverseinc </td>
-		<td><a href="https://twitter.com/OluyemiPaul2">OluyemiPaul2</a></td>
-		<td>Ekiti, Nigeria</td>
-		<td>316</td>
-	</tr>
-	<tr>
-		<td>183</td>
-		<td>
-			<a href="https://github.com/damms005">
-				<img src="https://avatars.githubusercontent.com/u/9839355?s=72&u=2fcc9fffe4617997590c3937ef1ca496281e6b6a&v=4" width="24" alt="Avatar of damms005"> damms005
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#damms005">Copy rank badge</a><br/>
-			Damilola Emmanuel Olowookere
-		</td>
-		<td>Iq+ </td>
-		<td><a href="https://twitter.com/_damms005">_damms005</a></td>
-		<td>Nigeria</td>
-		<td>303</td>
-	</tr>
-	<tr>
-		<td>184</td>
-		<td>
-			<a href="https://github.com/iykeevans">
-				<img src="https://avatars.githubusercontent.com/u/32799580?s=72&u=6cb37574d356deb5244e578a60c02e7705f54cef&v=4" width="24" alt="Avatar of iykeevans"> iykeevans
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iykeevans">Copy rank badge</a><br/>
-			Ezeani Ikenna Evan
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/iykeevan">iykeevan</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>302</td>
-	</tr>
-	<tr>
-		<td>185</td>
-		<td>
-			<a href="https://github.com/malik672">
-				<img src="https://avatars.githubusercontent.com/u/61387346?s=72&u=768a192640a38924df7c6b38c696d3627a2d6d41&v=4" width="24" alt="Avatar of malik672"> malik672
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#malik672">Copy rank badge</a><br/>
-			malik
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>301</td>
-	</tr>
-	<tr>
-		<td>186</td>
-		<td>
-			<a href="https://github.com/ekekasiemobi">
-				<img src="https://avatars.githubusercontent.com/u/89107475?s=72&u=dddcb127c07901378434e8ee399334d259d5ade4&v=4" width="24" alt="Avatar of ekekasiemobi"> ekekasiemobi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ekekasiemobi">Copy rank badge</a><br/>
-			Kasiemobi Eke
-		</td>
-		<td>Alx </td>
-		<td><a href="https://twitter.com/kasiemobieke">kasiemobieke</a></td>
-		<td>Abuja</td>
-		<td>295</td>
-	</tr>
-	<tr>
-		<td>187</td>
-		<td>
-			<a href="https://github.com/1FarukDev">
-				<img src="https://avatars.githubusercontent.com/u/101510395?s=72&u=cb51ecd1389ae5e046f304dcae3cdc0f74c1c4e2&v=4" width="24" alt="Avatar of 1FarukDev"> 1FarukDev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#1FarukDev">Copy rank badge</a><br/>
-			Ajibade Faruk
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/farukdev_">farukdev_</a></td>
-		<td>Lagos</td>
-		<td>293</td>
-	</tr>
-	<tr>
-		<td>188</td>
-		<td>
-			<a href="https://github.com/nuelScript">
-				<img src="https://avatars.githubusercontent.com/u/102831243?s=72&u=d142ac6e206da273a708a619a98e9f245f512944&v=4" width="24" alt="Avatar of nuelScript"> nuelScript
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nuelScript">Copy rank badge</a><br/>
-			Ibiang Emmanuel
-		</td>
-		<td>Universe </td>
-		<td><a href="https://twitter.com/manuelscript">manuelscript</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>292</td>
-	</tr>
-	<tr>
-		<td>189</td>
-		<td>
-			<a href="https://github.com/vicradon">
-				<img src="https://avatars.githubusercontent.com/u/40396070?s=72&u=05b5fa42c522031db80e011ae59ec978cb1e91d2&v=4" width="24" alt="Avatar of vicradon"> vicradon
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vicradon">Copy rank badge</a><br/>
-			Osinachi Chukwujama 
-		</td>
-		<td>Draft.dev </td>
-		<td><a href="https://twitter.com/vicradon">vicradon</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>287</td>
-	</tr>
-	<tr>
-		<td>190</td>
-		<td>
-			<a href="https://github.com/AdamsGeeky">
-				<img src="https://avatars.githubusercontent.com/u/57603839?s=72&u=e54e1c557aeb4d80bd318804d51d5f2bc85b1c55&v=4" width="24" alt="Avatar of AdamsGeeky"> AdamsGeeky
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AdamsGeeky">Copy rank badge</a><br/>
-			ADAMU MUHAMMAD MUHAMMAD
-		</td>
-		<td>Gombe State University </td>
-		<td><a href="https://twitter.com/AdamsGeeky">AdamsGeeky</a></td>
-		<td>Nigeria</td>
-		<td>286</td>
-	</tr>
-	<tr>
-		<td>191</td>
 		<td>
 			<a href="https://github.com/jomefavourite">
 				<img src="https://avatars.githubusercontent.com/u/54733225?s=72&u=ff779af15b8b139d88d6e7ed1ace23c914250f45&v=4" width="24" alt="Avatar of jomefavourite"> jomefavourite
@@ -2587,49 +2457,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@bug0inc  </td>
 		<td><a href="https://twitter.com/FavouriteJome1">FavouriteJome1</a></td>
 		<td>Nigeria</td>
-		<td>283</td>
+		<td>372</td>
 	</tr>
 	<tr>
-		<td>192</td>
+		<td>182</td>
 		<td>
-			<a href="https://github.com/lexiscode">
-				<img src="https://avatars.githubusercontent.com/u/42210784?s=72&u=9192c33718c39780be46e4ad3cfc5297901a91a0&v=4" width="24" alt="Avatar of lexiscode"> lexiscode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#lexiscode">Copy rank badge</a><br/>
-			Alexander Nwokorie
+			<a href="https://github.com/arewageek">
+				<img src="https://avatars.githubusercontent.com/u/79693099?s=72&u=91190a888772ccbdaaf282918ba2260b6c22f437&v=4" width="24" alt="Avatar of arewageek"> arewageek
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#arewageek">Copy rank badge</a><br/>
+			Augustine Ameh
 		</td>
-		<td>Jaolis Labs Ltd </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>276</td>
-	</tr>
-	<tr>
-		<td>193</td>
-		<td>
-			<a href="https://github.com/d2alphame">
-				<img src="https://avatars.githubusercontent.com/u/3921722?s=72&u=e97223c52042ce11b2c1a7d0401ea04f7520ca99&v=4" width="24" alt="Avatar of d2alphame"> d2alphame
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#d2alphame">Copy rank badge</a><br/>
-			Deji Adegbite
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/DejiAdegbite">DejiAdegbite</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>270</td>
-	</tr>
-	<tr>
-		<td>194</td>
-		<td>
-			<a href="https://github.com/ayoisaiah">
-				<img src="https://avatars.githubusercontent.com/u/13372163?s=72&u=9ef8da5425527d1aac55efd981745926c3679861&v=4" width="24" alt="Avatar of ayoisaiah"> ayoisaiah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayoisaiah">Copy rank badge</a><br/>
-			Ayooluwa Isaiah
-		</td>
-		<td>@dash0hq  </td>
-		<td><a href="https://twitter.com/ayisaiah">ayisaiah</a></td>
+		<td>Ignition 633 Ministries Llc<br/></td>
+		<td><a href="https://twitter.com/arewaofweb3">arewaofweb3</a></td>
 		<td>Abuja, Nigeria</td>
-		<td>269</td>
+		<td>372</td>
 	</tr>
 	<tr>
-		<td>195</td>
+		<td>183</td>
 		<td>
 			<a href="https://github.com/emmanuelekopimo">
 				<img src="https://avatars.githubusercontent.com/u/71970846?s=72&u=53deb16afd5c9b8b98333f49c263f780b0cc272c&v=4" width="24" alt="Avatar of emmanuelekopimo"> emmanuelekopimo
@@ -2639,98 +2483,254 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@acadeva  </td>
 		<td><a href="https://twitter.com/emmanuelekopimo">emmanuelekopimo</a></td>
 		<td>Nigeria</td>
-		<td>268</td>
+		<td>372</td>
+	</tr>
+	<tr>
+		<td>184</td>
+		<td>
+			<a href="https://github.com/n3-rd">
+				<img src="https://avatars.githubusercontent.com/u/56776094?s=72&u=defa5bc88f9e751aad9761945acae2aaa1124338&v=4" width="24" alt="Avatar of n3-rd"> n3-rd
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#n3-rd">Copy rank badge</a><br/>
+			N3-rd
+		</td>
+		<td>@blop-studios  </td>
+		<td><a href="https://twitter.com/web_n3rd">web_n3rd</a></td>
+		<td>Lagos</td>
+		<td>365</td>
+	</tr>
+	<tr>
+		<td>185</td>
+		<td>
+			<a href="https://github.com/segundavid-dev">
+				<img src="https://avatars.githubusercontent.com/u/117485200?s=72&u=27c0a25580a5ecaa04cb126193ef58b0553c7af1&v=4" width="24" alt="Avatar of segundavid-dev"> segundavid-dev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#segundavid-dev">Copy rank badge</a><br/>
+			David Segun
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/david__segun">david__segun</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>354</td>
+	</tr>
+	<tr>
+		<td>186</td>
+		<td>
+			<a href="https://github.com/devhammed">
+				<img src="https://avatars.githubusercontent.com/u/22827908?s=72&u=f3f6ce9b9aaafcfddd1277b3ef2e4a45cc7fc4a8&v=4" width="24" alt="Avatar of devhammed"> devhammed
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#devhammed">Copy rank badge</a><br/>
+			Hammed Oyedele
+		</td>
+		<td>@verbalate </td>
+		<td><a href="https://twitter.com/devhammed">devhammed</a></td>
+		<td>Ibadan, Nigeria</td>
+		<td>346</td>
+	</tr>
+	<tr>
+		<td>187</td>
+		<td>
+			<a href="https://github.com/heisdeku">
+				<img src="https://avatars.githubusercontent.com/u/42687078?s=72&u=09cc40a90efed09c4b2d20c0bf089d97250ff674&v=4" width="24" alt="Avatar of heisdeku"> heisdeku
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#heisdeku">Copy rank badge</a><br/>
+			Oluwaferanmi Adedokun
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>343</td>
+	</tr>
+	<tr>
+		<td>188</td>
+		<td>
+			<a href="https://github.com/samuelogboye">
+				<img src="https://avatars.githubusercontent.com/u/125566090?s=72&u=e2c0d74c67d94c172a5b023f9f11457c822065e2&v=4" width="24" alt="Avatar of samuelogboye"> samuelogboye
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#samuelogboye">Copy rank badge</a><br/>
+			Samuel Ogboye
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/samuel_ogboye">samuel_ogboye</a></td>
+		<td>Nigeria</td>
+		<td>342</td>
+	</tr>
+	<tr>
+		<td>189</td>
+		<td>
+			<a href="https://github.com/Joseph-Brendan">
+				<img src="https://avatars.githubusercontent.com/u/34034067?s=72&u=bc450d10a50f3a6e6dc8e875c348b4ebc4a5b944&v=4" width="24" alt="Avatar of Joseph-Brendan"> Joseph-Brendan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Joseph-Brendan">Copy rank badge</a><br/>
+			Joseph Brendan Edeminam
+		</td>
+		<td>Migrant Solutions </td>
+		<td><a href="https://twitter.com/joe_brendan_">joe_brendan_</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>342</td>
+	</tr>
+	<tr>
+		<td>190</td>
+		<td>
+			<a href="https://github.com/Jemeni11">
+				<img src="https://avatars.githubusercontent.com/u/52603291?s=72&u=490203a61a11666273a440d950dfa5668b7eff55&v=4" width="24" alt="Avatar of Jemeni11"> Jemeni11
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Jemeni11">Copy rank badge</a><br/>
+			Emmanuel C. Jemeni
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Jemeni11_">Jemeni11_</a></td>
+		<td>Lagos, Nigeria.</td>
+		<td>341</td>
+	</tr>
+	<tr>
+		<td>191</td>
+		<td>
+			<a href="https://github.com/Muideen7">
+				<img src="https://avatars.githubusercontent.com/u/60601671?s=72&u=e2c98167252839210fe28c9e56840f08ea6f8de8&v=4" width="24" alt="Avatar of Muideen7"> Muideen7
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Muideen7">Copy rank badge</a><br/>
+			Olayeye Muideen Ayomide
+		</td>
+		<td>@alx_africa </td>
+		<td><a href="https://twitter.com/Olayeyemuideen">Olayeyemuideen</a></td>
+		<td>Lagos </td>
+		<td>333</td>
+	</tr>
+	<tr>
+		<td>192</td>
+		<td>
+			<a href="https://github.com/Ol-create">
+				<img src="https://avatars.githubusercontent.com/u/65777402?s=72&u=e665649acc1ddbbcd9adf717d6c96c8e0ff655b0&v=4" width="24" alt="Avatar of Ol-create"> Ol-create
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ol-create">Copy rank badge</a><br/>
+			Oluyemi Paul
+		</td>
+		<td>@microverseinc </td>
+		<td><a href="https://twitter.com/OluyemiPaul2">OluyemiPaul2</a></td>
+		<td>Ekiti, Nigeria</td>
+		<td>331</td>
+	</tr>
+	<tr>
+		<td>193</td>
+		<td>
+			<a href="https://github.com/Ayeni-Olakunle">
+				<img src="https://avatars.githubusercontent.com/u/67742586?s=72&u=5bd321ac17335fa80887a1afab21b9d836f19552&v=4" width="24" alt="Avatar of Ayeni-Olakunle"> Ayeni-Olakunle
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ayeni-Olakunle">Copy rank badge</a><br/>
+			Ayeni Emmanuel Olakunle
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/AyeniOlakunle13">AyeniOlakunle13</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>330</td>
+	</tr>
+	<tr>
+		<td>194</td>
+		<td>
+			<a href="https://github.com/tejHacks">
+				<img src="https://avatars.githubusercontent.com/u/107655506?s=72&u=e5f8078d299b8736bab5f622aad8609db40de8e3&v=4" width="24" alt="Avatar of tejHacks"> tejHacks
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tejHacks">Copy rank badge</a><br/>
+			Olamide Olateju Emmanuel
+		</td>
+		<td>Self-employed </td>
+		<td><a href="https://twitter.com/OlatejuOlamid10">OlatejuOlamid10</a></td>
+		<td>Akure,Ondo State,Nigeria</td>
+		<td>330</td>
+	</tr>
+	<tr>
+		<td>195</td>
+		<td>
+			<a href="https://github.com/sammykingx">
+				<img src="https://avatars.githubusercontent.com/u/105255167?s=72&u=c41a1cbf0f38d91e7277ac7895144f247bfa95a0&v=4" width="24" alt="Avatar of sammykingx"> sammykingx
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sammykingx">Copy rank badge</a><br/>
+			Iyebhora  Samuel E.
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/sammykingx18">sammykingx18</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>328</td>
 	</tr>
 	<tr>
 		<td>196</td>
 		<td>
-			<a href="https://github.com/somtochiama">
-				<img src="https://avatars.githubusercontent.com/u/34774756?s=72&u=fca072982ac03ad711dca04059132a758fdf2f8a&v=4" width="24" alt="Avatar of somtochiama"> somtochiama
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#somtochiama">Copy rank badge</a><br/>
-			Somtochi Onyekwere
+			<a href="https://github.com/umarG9">
+				<img src="https://avatars.githubusercontent.com/u/154232418?s=72&u=52c0a59378fa0aa912330412e8563638f8dd70ce&v=4" width="24" alt="Avatar of umarG9"> umarG9
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#umarG9">Copy rank badge</a><br/>
+			SirG9
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/somtochiama">somtochiama</a></td>
-		<td>Nigeria</td>
-		<td>266</td>
+		<td>G9-group </td>
+		<td>No Twitter Username</td>
+		<td>Kano munincipal</td>
+		<td>325</td>
 	</tr>
 	<tr>
 		<td>197</td>
 		<td>
-			<a href="https://github.com/marameref">
-				<img src="https://avatars.githubusercontent.com/u/60928319?s=72&u=d02aec1125554f24517298393eb2426cccebd1cb&v=4" width="24" alt="Avatar of marameref"> marameref
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#marameref">Copy rank badge</a><br/>
-			Amarachi Crystal Omereife
+			<a href="https://github.com/damms005">
+				<img src="https://avatars.githubusercontent.com/u/9839355?s=72&u=2fcc9fffe4617997590c3937ef1ca496281e6b6a&v=4" width="24" alt="Avatar of damms005"> damms005
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#damms005">Copy rank badge</a><br/>
+			Damilola Emmanuel Olowookere
 		</td>
-		<td>Hasob Integrated Services Ltd<br/></td>
-		<td><a href="https://twitter.com/marameref">marameref</a></td>
-		<td>Abuja</td>
-		<td>266</td>
+		<td>Iq+ </td>
+		<td><a href="https://twitter.com/_damms005">_damms005</a></td>
+		<td>Nigeria</td>
+		<td>325</td>
 	</tr>
 	<tr>
 		<td>198</td>
 		<td>
-			<a href="https://github.com/RebiLee001">
-				<img src="https://avatars.githubusercontent.com/u/187309518?s=72&u=1023b15318fe91d69f0aeccd8310498df98ec239&v=4" width="24" alt="Avatar of RebiLee001"> RebiLee001
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RebiLee001">Copy rank badge</a><br/>
-			Rebi Edward Akpa
+			<a href="https://github.com/ayobamy">
+				<img src="https://avatars.githubusercontent.com/u/59466195?s=72&u=c7387d0165685a738cb1f51f449900cbd405be92&v=4" width="24" alt="Avatar of ayobamy"> ayobamy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayobamy">Copy rank badge</a><br/>
+			Ahmed Olawale
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/RebiCodes">RebiCodes</a></td>
-		<td>Nigeria</td>
-		<td>264</td>
+		<td><a href="https://twitter.com/ahmed_olawale1">ahmed_olawale1</a></td>
+		<td>Ibadan, Nigeria</td>
+		<td>319</td>
 	</tr>
 	<tr>
 		<td>199</td>
 		<td>
-			<a href="https://github.com/ossycodes">
-				<img src="https://avatars.githubusercontent.com/u/55060799?s=72&u=4ddee80cc6e022a8b8897891dc3f45ffdc142aed&v=4" width="24" alt="Avatar of ossycodes"> ossycodes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ossycodes">Copy rank badge</a><br/>
-			Osaigbovo Emmanuel
+			<a href="https://github.com/taofeeq-deru">
+				<img src="https://avatars.githubusercontent.com/u/54284970?s=72&u=34d46a25ff5ea6c15b7279ae1e278e45db72d45e&v=4" width="24" alt="Avatar of taofeeq-deru"> taofeeq-deru
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#taofeeq-deru">Copy rank badge</a><br/>
+			Taofeeq Oluderu
 		</td>
-		<td>@sallaapp </td>
-		<td><a href="https://twitter.com/ossycodes">ossycodes</a></td>
+		<td>@mastra-ai  </td>
+		<td><a href="https://twitter.com/taofeeq_deru">taofeeq_deru</a></td>
 		<td>Lagos</td>
-		<td>261</td>
+		<td>314</td>
 	</tr>
 	<tr>
 		<td>200</td>
 		<td>
-			<a href="https://github.com/JoshuaIgho">
-				<img src="https://avatars.githubusercontent.com/u/170576900?s=72&u=d4beb592d22c5ec9c3470661585ba31ad703552a&v=4" width="24" alt="Avatar of JoshuaIgho"> JoshuaIgho
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JoshuaIgho">Copy rank badge</a><br/>
-			Joshua Igho Efe
+			<a href="https://github.com/AdamsGeeky">
+				<img src="https://avatars.githubusercontent.com/u/57603839?s=72&u=e54e1c557aeb4d80bd318804d51d5f2bc85b1c55&v=4" width="24" alt="Avatar of AdamsGeeky"> AdamsGeeky
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AdamsGeeky">Copy rank badge</a><br/>
+			ADAMU MUHAMMAD MUHAMMAD
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Joshua_M_codes">Joshua_M_codes</a></td>
+		<td>Gombe State University </td>
+		<td><a href="https://twitter.com/AdamsGeeky">AdamsGeeky</a></td>
 		<td>Nigeria</td>
-		<td>260</td>
+		<td>313</td>
 	</tr>
 	<tr>
 		<td>201</td>
 		<td>
-			<a href="https://github.com/Thecarisma">
-				<img src="https://avatars.githubusercontent.com/u/14879387?s=72&v=4" width="24" alt="Avatar of Thecarisma"> Thecarisma
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Thecarisma">Copy rank badge</a><br/>
-			A
+			<a href="https://github.com/Marvyeddy">
+				<img src="https://avatars.githubusercontent.com/u/132377548?s=72&u=95d45ff2e937dd6b4e9cb8d17c9e6c536e701d22&v=4" width="24" alt="Avatar of Marvyeddy"> Marvyeddy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Marvyeddy">Copy rank badge</a><br/>
+			Marvelous Anyatonwu Edwards
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/iamthecarisma">iamthecarisma</a></td>
+		<td>For Hire </td>
+		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>260</td>
+		<td>313</td>
 	</tr>
 	<tr>
 		<td>202</td>
 		<td>
-			<a href="https://github.com/Obomhese-Raphael">
-				<img src="https://avatars.githubusercontent.com/u/113398580?s=72&u=6ac8874a469cd807eca7e0ce3be6eed19852513f&v=4" width="24" alt="Avatar of Obomhese-Raphael"> Obomhese-Raphael
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Obomhese-Raphael">Copy rank badge</a><br/>
-			Obomhese Raphael
+			<a href="https://github.com/codenoirtech">
+				<img src="https://avatars.githubusercontent.com/u/125304679?s=72&u=ac59e28a8f58805b9e506877b633eae977ae9158&v=4" width="24" alt="Avatar of codenoirtech"> codenoirtech
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codenoirtech">Copy rank badge</a><br/>
+			Favour Mayowa
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/_ObomheseR">_ObomheseR</a></td>
-		<td>Nigeria</td>
-		<td>257</td>
+		<td><a href="https://twitter.com/iamcodenior">iamcodenior</a></td>
+		<td>Lagos , Nigeria </td>
+		<td>312</td>
 	</tr>
 	<tr>
 		<td>203</td>
@@ -2743,36 +2743,205 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/john_pels">john_pels</a></td>
 		<td>Nigeria</td>
-		<td>255</td>
+		<td>309</td>
 	</tr>
 	<tr>
 		<td>204</td>
 		<td>
-			<a href="https://github.com/icdfa">
-				<img src="https://avatars.githubusercontent.com/u/173998995?s=72&u=f8159c0ecfa6da153ee433aae036fbdafbae9179&v=4" width="24" alt="Avatar of icdfa"> icdfa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#icdfa">Copy rank badge</a><br/>
-			ICDF Academy
+			<a href="https://github.com/abdulsamadayoade">
+				<img src="https://avatars.githubusercontent.com/u/66149753?s=72&v=4" width="24" alt="Avatar of abdulsamadayoade"> abdulsamadayoade
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abdulsamadayoade">Copy rank badge</a><br/>
+			AbdulSamad Ayoade
 		</td>
-		<td>International Cybersecurity And Digital<br/>Forensics<br/>Academy<br/></td>
-		<td>No Twitter Username</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/abdullllsamad">abdullllsamad</a></td>
 		<td>Nigeria</td>
-		<td>254</td>
+		<td>307</td>
 	</tr>
 	<tr>
 		<td>205</td>
 		<td>
-			<a href="https://github.com/Abdulraqib20">
-				<img src="https://avatars.githubusercontent.com/u/105166734?s=72&u=5d80e096e70ad4d1442f9cc0c8dd07c5d875b648&v=4" width="24" alt="Avatar of Abdulraqib20"> Abdulraqib20
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Abdulraqib20">Copy rank badge</a><br/>
-			raqibcodes
+			<a href="https://github.com/daviddozie">
+				<img src="https://avatars.githubusercontent.com/u/134082528?s=72&u=6d300a2fbd33b1532f036e4ee3c0f9d7377fed9c&v=4" width="24" alt="Avatar of daviddozie"> daviddozie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#daviddozie">Copy rank badge</a><br/>
+			david_dozie
 		</td>
-		<td>Vendease </td>
-		<td><a href="https://twitter.com/raqibcodes">raqibcodes</a></td>
-		<td>Abuja</td>
-		<td>251</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/david__dozie">david__dozie</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>306</td>
 	</tr>
 	<tr>
 		<td>206</td>
+		<td>
+			<a href="https://github.com/nickemma">
+				<img src="https://avatars.githubusercontent.com/u/69347525?s=72&u=aecc3ff6af15e1b60e89551cabcd49c58cf93a65&v=4" width="24" alt="Avatar of nickemma"> nickemma
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nickemma">Copy rank badge</a><br/>
+			Nicholas Emmanuel 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>302</td>
+	</tr>
+	<tr>
+		<td>207</td>
+		<td>
+			<a href="https://github.com/ayoisaiah">
+				<img src="https://avatars.githubusercontent.com/u/13372163?s=72&u=9ef8da5425527d1aac55efd981745926c3679861&v=4" width="24" alt="Avatar of ayoisaiah"> ayoisaiah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayoisaiah">Copy rank badge</a><br/>
+			Ayooluwa Isaiah
+		</td>
+		<td>@dash0hq  </td>
+		<td><a href="https://twitter.com/ayisaiah">ayisaiah</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>295</td>
+	</tr>
+	<tr>
+		<td>208</td>
+		<td>
+			<a href="https://github.com/ekekasiemobi">
+				<img src="https://avatars.githubusercontent.com/u/89107475?s=72&u=dddcb127c07901378434e8ee399334d259d5ade4&v=4" width="24" alt="Avatar of ekekasiemobi"> ekekasiemobi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ekekasiemobi">Copy rank badge</a><br/>
+			Kasiemobi Eke
+		</td>
+		<td>Alx </td>
+		<td><a href="https://twitter.com/kasiemobieke">kasiemobieke</a></td>
+		<td>Abuja</td>
+		<td>295</td>
+	</tr>
+	<tr>
+		<td>209</td>
+		<td>
+			<a href="https://github.com/springboot20">
+				<img src="https://avatars.githubusercontent.com/u/100578205?s=72&u=0713fe309465a04e1c75973a2175e012544946d1&v=4" width="24" alt="Avatar of springboot20"> springboot20
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#springboot20">Copy rank badge</a><br/>
+			Abbas opeyemi
+		</td>
+		<td>Cephas Ict Hub </td>
+		<td><a href="https://twitter.com/yunusAbbasOpey2">yunusAbbasOpey2</a></td>
+		<td>Adjacent Seventh Day Adventist Student Fellowship, Under-G, Ogbomoso , Nigeria</td>
+		<td>290</td>
+	</tr>
+	<tr>
+		<td>210</td>
+		<td>
+			<a href="https://github.com/malik672">
+				<img src="https://avatars.githubusercontent.com/u/61387346?s=72&u=768a192640a38924df7c6b38c696d3627a2d6d41&v=4" width="24" alt="Avatar of malik672"> malik672
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#malik672">Copy rank badge</a><br/>
+			malik
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>280</td>
+	</tr>
+	<tr>
+		<td>211</td>
+		<td>
+			<a href="https://github.com/zt4ff">
+				<img src="https://avatars.githubusercontent.com/u/61902277?s=72&u=05cb777413bb52c47cac6f12ab99b62a9f59195d&v=4" width="24" alt="Avatar of zt4ff"> zt4ff
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#zt4ff">Copy rank badge</a><br/>
+			Kayode
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/zt4ff">zt4ff</a></td>
+		<td>Lagos</td>
+		<td>280</td>
+	</tr>
+	<tr>
+		<td>212</td>
+		<td>
+			<a href="https://github.com/IbnAbass1401">
+				<img src="https://avatars.githubusercontent.com/u/264724500?s=72&u=2c4e2dc807b73411e319b48d4d55196393692e43&v=4" width="24" alt="Avatar of IbnAbass1401"> IbnAbass1401
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IbnAbass1401">Copy rank badge</a><br/>
+			Abass A.
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>275</td>
+	</tr>
+	<tr>
+		<td>213</td>
+		<td>
+			<a href="https://github.com/d2alphame">
+				<img src="https://avatars.githubusercontent.com/u/3921722?s=72&u=e97223c52042ce11b2c1a7d0401ea04f7520ca99&v=4" width="24" alt="Avatar of d2alphame"> d2alphame
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#d2alphame">Copy rank badge</a><br/>
+			Deji Adegbite
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/DejiAdegbite">DejiAdegbite</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>274</td>
+	</tr>
+	<tr>
+		<td>214</td>
+		<td>
+			<a href="https://github.com/marameref">
+				<img src="https://avatars.githubusercontent.com/u/60928319?s=72&u=d02aec1125554f24517298393eb2426cccebd1cb&v=4" width="24" alt="Avatar of marameref"> marameref
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#marameref">Copy rank badge</a><br/>
+			Amarachi Crystal Omereife
+		</td>
+		<td>Hasob Integrated Services Ltd<br/></td>
+		<td><a href="https://twitter.com/marameref">marameref</a></td>
+		<td>Abuja</td>
+		<td>261</td>
+	</tr>
+	<tr>
+		<td>215</td>
+		<td>
+			<a href="https://github.com/Obomhese-Raphael">
+				<img src="https://avatars.githubusercontent.com/u/113398580?s=72&u=6ac8874a469cd807eca7e0ce3be6eed19852513f&v=4" width="24" alt="Avatar of Obomhese-Raphael"> Obomhese-Raphael
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Obomhese-Raphael">Copy rank badge</a><br/>
+			Obomhese Raphael
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/_ObomheseR">_ObomheseR</a></td>
+		<td>Nigeria</td>
+		<td>257</td>
+	</tr>
+	<tr>
+		<td>216</td>
+		<td>
+			<a href="https://github.com/mercyharbo">
+				<img src="https://avatars.githubusercontent.com/u/64808015?s=72&u=823df05af46406ee99931b7a48412a7220f306aa&v=4" width="24" alt="Avatar of mercyharbo"> mercyharbo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mercyharbo">Copy rank badge</a><br/>
+			Afolabi Ridwan Damilare 
+		</td>
+		<td>Open To Work </td>
+		<td><a href="https://twitter.com/codewithmercy">codewithmercy</a></td>
+		<td>Ibadan, Nigeria</td>
+		<td>255</td>
+	</tr>
+	<tr>
+		<td>217</td>
+		<td>
+			<a href="https://github.com/IdrisAkintobi">
+				<img src="https://avatars.githubusercontent.com/u/13175868?s=72&u=44e577ce92ba3c951b9b6ce2689b99b022847921&v=4" width="24" alt="Avatar of IdrisAkintobi"> IdrisAkintobi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IdrisAkintobi">Copy rank badge</a><br/>
+			Idris Akintobi
+		</td>
+		<td>@decadevs @wi-flx </td>
+		<td><a href="https://twitter.com/idris_akintobi">idris_akintobi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>253</td>
+	</tr>
+	<tr>
+		<td>218</td>
+		<td>
+			<a href="https://github.com/mitmelon">
+				<img src="https://avatars.githubusercontent.com/u/55149512?s=72&u=feec8d8af6db80c30b22a0d6040d838deea6b8e3&v=4" width="24" alt="Avatar of mitmelon"> mitmelon
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mitmelon">Copy rank badge</a><br/>
+			Adeyeye George
+		</td>
+		<td>Manomite Limited </td>
+		<td><a href="https://twitter.com/manomitehq">manomitehq</a></td>
+		<td>Akure, Ondo State, Nigeria</td>
+		<td>252</td>
+	</tr>
+	<tr>
+		<td>219</td>
 		<td>
 			<a href="https://github.com/papidb">
 				<img src="https://avatars.githubusercontent.com/u/19100745?s=72&u=e541c53a4818aed5ee25ab94cb43765a8e55c8fe&v=4" width="24" alt="Avatar of papidb"> papidb
@@ -2782,23 +2951,36 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria.</td>
-		<td>251</td>
+		<td>252</td>
 	</tr>
 	<tr>
-		<td>207</td>
+		<td>220</td>
 		<td>
-			<a href="https://github.com/treasure567">
-				<img src="https://avatars.githubusercontent.com/u/52765128?s=72&v=4" width="24" alt="Avatar of treasure567"> treasure567
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#treasure567">Copy rank badge</a><br/>
-			Treasure Uvietobore
+			<a href="https://github.com/Timi-Leyin">
+				<img src="https://avatars.githubusercontent.com/u/67488936?s=72&u=d19fb61a48a85c0376350d8fa533243faeb88352&v=4" width="24" alt="Avatar of Timi-Leyin"> Timi-Leyin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timi-Leyin">Copy rank badge</a><br/>
+			Timileyin Oyelekan
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/treasure_devops">treasure_devops</a></td>
-		<td>Benin City, Nigeria</td>
+		<td><a href="https://twitter.com/originalTimi">originalTimi</a></td>
+		<td>Nigeria</td>
+		<td>247</td>
+	</tr>
+	<tr>
+		<td>221</td>
+		<td>
+			<a href="https://github.com/nexusauth0-cloud">
+				<img src="https://avatars.githubusercontent.com/u/260271464?s=72&u=b1d52e79e92fdb77121617074b9d32cab2b8c2cd&v=4" width="24" alt="Avatar of nexusauth0-cloud"> nexusauth0-cloud
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nexusauth0-cloud">Copy rank badge</a><br/>
+			Ifediora Precious Chidiebere
+		</td>
+		<td>Nexusauth </td>
+		<td>No Twitter Username</td>
+		<td>GwaGwalada, Abuja | REMOTE</td>
 		<td>246</td>
 	</tr>
 	<tr>
-		<td>208</td>
+		<td>222</td>
 		<td>
 			<a href="https://github.com/Lotacodic">
 				<img src="https://avatars.githubusercontent.com/u/85711426?s=72&u=b01c5a035e9b2efe7795c814763b9e63a8cdd8a3&v=4" width="24" alt="Avatar of Lotacodic"> Lotacodic
@@ -2811,7 +2993,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>242</td>
 	</tr>
 	<tr>
-		<td>209</td>
+		<td>223</td>
+		<td>
+			<a href="https://github.com/treasure567">
+				<img src="https://avatars.githubusercontent.com/u/52765128?s=72&v=4" width="24" alt="Avatar of treasure567"> treasure567
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#treasure567">Copy rank badge</a><br/>
+			Treasure Uvietobore
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/treasure_devops">treasure_devops</a></td>
+		<td>Benin City, Nigeria</td>
+		<td>242</td>
+	</tr>
+	<tr>
+		<td>224</td>
+		<td>
+			<a href="https://github.com/ryanfavour4">
+				<img src="https://avatars.githubusercontent.com/u/87520763?s=72&u=b011347a55c3e54e851cb8b4d44805c16378a747&v=4" width="24" alt="Avatar of ryanfavour4"> ryanfavour4
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ryanfavour4">Copy rank badge</a><br/>
+			Chukwuka Ryan Favour
+		</td>
+		<td>@techbeaver </td>
+		<td><a href="https://twitter.com/ryanfavour4">ryanfavour4</a></td>
+		<td>Nigeria 🇳🇬</td>
+		<td>240</td>
+	</tr>
+	<tr>
+		<td>225</td>
 		<td>
 			<a href="https://github.com/ennas-de">
 				<img src="https://avatars.githubusercontent.com/u/70843998?s=72&u=af533ab1b6634c593ec35a6a428f4bea01818471&v=4" width="24" alt="Avatar of ennas-de"> ennas-de
@@ -2821,23 +3029,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@altruva-group @circle-voice @crownpageant <br/></td>
 		<td><a href="https://twitter.com/ennas_de">ennas_de</a></td>
 		<td>Nigeria</td>
-		<td>242</td>
+		<td>240</td>
 	</tr>
 	<tr>
-		<td>210</td>
-		<td>
-			<a href="https://github.com/nexusauth0-cloud">
-				<img src="https://avatars.githubusercontent.com/u/260271464?s=72&u=b1d52e79e92fdb77121617074b9d32cab2b8c2cd&v=4" width="24" alt="Avatar of nexusauth0-cloud"> nexusauth0-cloud
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nexusauth0-cloud">Copy rank badge</a><br/>
-			Ifediora Precious Chidiebere
-		</td>
-		<td>Nexusauth </td>
-		<td>No Twitter Username</td>
-		<td>GwaGwalada, Abuja | REMOTE</td>
-		<td>241</td>
-	</tr>
-	<tr>
-		<td>211</td>
+		<td>226</td>
 		<td>
 			<a href="https://github.com/muazdawud">
 				<img src="https://avatars.githubusercontent.com/u/212693416?s=72&u=bba24c5b233b96fab062c1c602e5c2dd8cf71d46&v=4" width="24" alt="Avatar of muazdawud"> muazdawud
@@ -2847,23 +3042,23 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Kibris Order </td>
 		<td><a href="https://twitter.com/muaz_dawud">muaz_dawud</a></td>
 		<td>Kano, Nigeria</td>
-		<td>241</td>
+		<td>238</td>
 	</tr>
 	<tr>
-		<td>212</td>
+		<td>227</td>
 		<td>
-			<a href="https://github.com/zt4ff">
-				<img src="https://avatars.githubusercontent.com/u/61902277?s=72&u=05cb777413bb52c47cac6f12ab99b62a9f59195d&v=4" width="24" alt="Avatar of zt4ff"> zt4ff
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#zt4ff">Copy rank badge</a><br/>
-			Kayode
+			<a href="https://github.com/rufilboss">
+				<img src="https://avatars.githubusercontent.com/u/69714197?s=72&u=6f0c0a4f5875da6a491e05e881434260282285aa&v=4" width="24" alt="Avatar of rufilboss"> rufilboss
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#rufilboss">Copy rank badge</a><br/>
+			Ilyas Rufai
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/zt4ff">zt4ff</a></td>
-		<td>Lagos</td>
-		<td>232</td>
+		<td>@freeops-tools </td>
+		<td><a href="https://twitter.com/rufilboss">rufilboss</a></td>
+		<td>Nigeria</td>
+		<td>236</td>
 	</tr>
 	<tr>
-		<td>213</td>
+		<td>228</td>
 		<td>
 			<a href="https://github.com/Nneji123">
 				<img src="https://avatars.githubusercontent.com/u/101701760?s=72&u=0520282d8735e9c6684a4ea5418fc96b2b0830b4&v=4" width="24" alt="Avatar of Nneji123"> Nneji123
@@ -2873,10 +3068,49 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria.</td>
+		<td>234</td>
+	</tr>
+	<tr>
+		<td>229</td>
+		<td>
+			<a href="https://github.com/somtochiama">
+				<img src="https://avatars.githubusercontent.com/u/34774756?s=72&u=fca072982ac03ad711dca04059132a758fdf2f8a&v=4" width="24" alt="Avatar of somtochiama"> somtochiama
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#somtochiama">Copy rank badge</a><br/>
+			Somtochi Onyekwere
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/somtochiama">somtochiama</a></td>
+		<td>Nigeria</td>
+		<td>233</td>
+	</tr>
+	<tr>
+		<td>230</td>
+		<td>
+			<a href="https://github.com/Simplyvoda">
+				<img src="https://avatars.githubusercontent.com/u/99282239?s=72&u=7eaee45759940233232623502ac1b2ef9f1caaac&v=4" width="24" alt="Avatar of Simplyvoda"> Simplyvoda
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Simplyvoda">Copy rank badge</a><br/>
+			Vodina  Efem
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos Nigeria</td>
 		<td>232</td>
 	</tr>
 	<tr>
-		<td>214</td>
+		<td>231</td>
+		<td>
+			<a href="https://github.com/hardope">
+				<img src="https://avatars.githubusercontent.com/u/76790341?s=72&u=e40e652a5ac1c2829c34c8f8fb048fb34acdad4d&v=4" width="24" alt="Avatar of hardope"> hardope
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#hardope">Copy rank badge</a><br/>
+			Opeoluwa Adeyeri
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/OpeoluwaAdeyeri">OpeoluwaAdeyeri</a></td>
+		<td>Lagos Nigeria</td>
+		<td>231</td>
+	</tr>
+	<tr>
+		<td>232</td>
 		<td>
 			<a href="https://github.com/weyinmi-dev">
 				<img src="https://avatars.githubusercontent.com/u/145132918?s=72&u=29a81cef39c4d66d3103c82cfefaf824ed5bb7a0&v=4" width="24" alt="Avatar of weyinmi-dev"> weyinmi-dev
@@ -2886,36 +3120,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lekki, Lagos</td>
-		<td>229</td>
+		<td>231</td>
 	</tr>
 	<tr>
-		<td>215</td>
-		<td>
-			<a href="https://github.com/Joseph-Brendan">
-				<img src="https://avatars.githubusercontent.com/u/34034067?s=72&u=5b3c0f9fa87ef15b43ba9f726ed4b3807170fcdf&v=4" width="24" alt="Avatar of Joseph-Brendan"> Joseph-Brendan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Joseph-Brendan">Copy rank badge</a><br/>
-			Joseph Brendan Edeminam
-		</td>
-		<td>Migrant Solutions </td>
-		<td><a href="https://twitter.com/joe_brendan_">joe_brendan_</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>229</td>
-	</tr>
-	<tr>
-		<td>216</td>
-		<td>
-			<a href="https://github.com/Francis1104Ol">
-				<img src="https://avatars.githubusercontent.com/u/107008071?s=72&u=9092b66db9196e6a482b884f074a9d335d79c84a&v=4" width="24" alt="Avatar of Francis1104Ol"> Francis1104Ol
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Francis1104Ol">Copy rank badge</a><br/>
-			Taiwo Francis
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/San_Fran6co">San_Fran6co</a></td>
-		<td>Nigeria</td>
-		<td>228</td>
-	</tr>
-	<tr>
-		<td>217</td>
+		<td>233</td>
 		<td>
 			<a href="https://github.com/dotmarn">
 				<img src="https://avatars.githubusercontent.com/u/18660010?s=72&u=e72f4f9f4e0bf77e4c4bd43f165207c0e76e89f7&v=4" width="24" alt="Avatar of dotmarn"> dotmarn
@@ -2925,127 +3133,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@seamlesshr </td>
 		<td><a href="https://twitter.com/oluwalosheyii">oluwalosheyii</a></td>
 		<td>Nigeria</td>
-		<td>226</td>
+		<td>231</td>
 	</tr>
 	<tr>
-		<td>218</td>
-		<td>
-			<a href="https://github.com/KoxyG">
-				<img src="https://avatars.githubusercontent.com/u/106968712?s=72&u=5a381165b22663d32587f3d06fc905aa5ced8b97&v=4" width="24" alt="Avatar of KoxyG"> KoxyG
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#KoxyG">Copy rank badge</a><br/>
-			Progress Ochuko Eyaadah
-		</td>
-		<td>@neftwerk @xchain-technologies  @softhorizonsolution<br/><br/><br/></td>
-		<td><a href="https://twitter.com/koxy_dev">koxy_dev</a></td>
-		<td>Nigeria</td>
-		<td>225</td>
-	</tr>
-	<tr>
-		<td>219</td>
-		<td>
-			<a href="https://github.com/Muideen7">
-				<img src="https://avatars.githubusercontent.com/u/60601671?s=72&u=35c6fcdac7724a071871028c773ad66188f2f98d&v=4" width="24" alt="Avatar of Muideen7"> Muideen7
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Muideen7">Copy rank badge</a><br/>
-			Olayeye Muideen Ayomide
-		</td>
-		<td>@alx_africa </td>
-		<td><a href="https://twitter.com/Olayeyemuideen">Olayeyemuideen</a></td>
-		<td>Lagos </td>
-		<td>222</td>
-	</tr>
-	<tr>
-		<td>220</td>
-		<td>
-			<a href="https://github.com/osiota10">
-				<img src="https://avatars.githubusercontent.com/u/73504914?s=72&u=e5a79d98fc1b5b7622c9f0df52151ab7cc9e1769&v=4" width="24" alt="Avatar of osiota10"> osiota10
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#osiota10">Copy rank badge</a><br/>
-			Osiota Samuel Obrozie
-		</td>
-		<td>@codehub-technologie  </td>
-		<td><a href="https://twitter.com/OsiotaO">OsiotaO</a></td>
-		<td>Asaba, Nigeria</td>
-		<td>215</td>
-	</tr>
-	<tr>
-		<td>221</td>
-		<td>
-			<a href="https://github.com/tejHacks">
-				<img src="https://avatars.githubusercontent.com/u/107655506?s=72&u=e5f8078d299b8736bab5f622aad8609db40de8e3&v=4" width="24" alt="Avatar of tejHacks"> tejHacks
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tejHacks">Copy rank badge</a><br/>
-			Olamide Olateju Emmanuel
-		</td>
-		<td>Self-employed </td>
-		<td><a href="https://twitter.com/OlatejuOlamid10">OlatejuOlamid10</a></td>
-		<td>Akure,Ondo State,Nigeria</td>
-		<td>214</td>
-	</tr>
-	<tr>
-		<td>222</td>
-		<td>
-			<a href="https://github.com/dpkreativ">
-				<img src="https://avatars.githubusercontent.com/u/49480381?s=72&u=0d18de10a8da494032ddb6c93236b07cea02d338&v=4" width="24" alt="Avatar of dpkreativ"> dpkreativ
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dpkreativ">Copy rank badge</a><br/>
-			Divine Orji
-		</td>
-		<td>Kreativ </td>
-		<td><a href="https://twitter.com/dpkreativ">dpkreativ</a></td>
-		<td>Nigeria</td>
-		<td>213</td>
-	</tr>
-	<tr>
-		<td>223</td>
-		<td>
-			<a href="https://github.com/Kingchigozirim">
-				<img src="https://avatars.githubusercontent.com/u/185401450?s=72&u=49a2715ed68394e36c99be370bf97bbad50f31a6&v=4" width="24" alt="Avatar of Kingchigozirim"> Kingchigozirim
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Kingchigozirim">Copy rank badge</a><br/>
-			Joshua Chika .C.
-		</td>
-		<td>Gomycode Hackers Space <br/><br/></td>
-		<td><a href="https://twitter.com/chika7_joshua">chika7_joshua</a></td>
-		<td>Federal Capital Territory, Abuja, Nigeria</td>
-		<td>213</td>
-	</tr>
-	<tr>
-		<td>224</td>
-		<td>
-			<a href="https://github.com/Vinyl-Davyl">
-				<img src="https://avatars.githubusercontent.com/u/68241801?s=72&u=addc9fcecbaf5cce5440e9a5c3c6fd49dfaf7857&v=4" width="24" alt="Avatar of Vinyl-Davyl"> Vinyl-Davyl
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vinyl-Davyl">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Vinylchi">Vinylchi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>210</td>
-	</tr>
-	<tr>
-		<td>225</td>
-		<td>
-			<a href="https://github.com/Destiny-Ed">
-				<img src="https://avatars.githubusercontent.com/u/58268579?s=72&u=19548ad0393d4bc6015dcbda770d48d0d6794756&v=4" width="24" alt="Avatar of Destiny-Ed"> Destiny-Ed
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Destiny-Ed">Copy rank badge</a><br/>
-			Destiny Ed
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/DestinyEd8">DestinyEd8</a></td>
-		<td>Nigeria</td>
-		<td>208</td>
-	</tr>
-	<tr>
-		<td>226</td>
-		<td>
-			<a href="https://github.com/CPUPeter67">
-				<img src="https://avatars.githubusercontent.com/u/194533889?s=72&v=4" width="24" alt="Avatar of CPUPeter67"> CPUPeter67
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CPUPeter67">Copy rank badge</a><br/>
-			Martin Nwodo
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria</td>
-		<td>202</td>
-	</tr>
-	<tr>
-		<td>227</td>
+		<td>234</td>
 		<td>
 			<a href="https://github.com/Kanegraffiti">
 				<img src="https://avatars.githubusercontent.com/u/33545211?s=72&u=670569c003802b0b74a327b28a67c3dd3ad14bb1&v=4" width="24" alt="Avatar of Kanegraffiti"> Kanegraffiti
@@ -3055,36 +3146,166 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Kanegraffiti </td>
 		<td>No Twitter Username</td>
 		<td>Aba, Nigeria </td>
-		<td>201</td>
+		<td>230</td>
 	</tr>
 	<tr>
-		<td>228</td>
+		<td>235</td>
 		<td>
-			<a href="https://github.com/Ennyolatobi">
-				<img src="https://avatars.githubusercontent.com/u/185643903?s=72&u=c3bcf3d7df3290d36bcf1fc6e1f2a51700c5c50f&v=4" width="24" alt="Avatar of Ennyolatobi"> Ennyolatobi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ennyolatobi">Copy rank badge</a><br/>
-			 Eniola Tobi Omoniyi 
+			<a href="https://github.com/Samuellyworld">
+				<img src="https://avatars.githubusercontent.com/u/68618796?s=72&u=3eb719c56db699ac0a7e0cbcbe9b98be2f8ddff0&v=4" width="24" alt="Avatar of Samuellyworld"> Samuellyworld
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Samuellyworld">Copy rank badge</a><br/>
+			Samuel Tosin
 		</td>
-		<td>Alx Africa </td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/flems_aspirin">flems_aspirin</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>230</td>
+	</tr>
+	<tr>
+		<td>236</td>
+		<td>
+			<a href="https://github.com/Francis1104Ol">
+				<img src="https://avatars.githubusercontent.com/u/107008071?s=72&u=9092b66db9196e6a482b884f074a9d335d79c84a&v=4" width="24" alt="Avatar of Francis1104Ol"> Francis1104Ol
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Francis1104Ol">Copy rank badge</a><br/>
+			Taiwo Francis
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/San_Fran6co">San_Fran6co</a></td>
+		<td>Nigeria</td>
+		<td>227</td>
+	</tr>
+	<tr>
+		<td>237</td>
+		<td>
+			<a href="https://github.com/dpkreativ">
+				<img src="https://avatars.githubusercontent.com/u/49480381?s=72&u=0d18de10a8da494032ddb6c93236b07cea02d338&v=4" width="24" alt="Avatar of dpkreativ"> dpkreativ
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dpkreativ">Copy rank badge</a><br/>
+			Divine Orji
+		</td>
+		<td>Kreativ </td>
+		<td><a href="https://twitter.com/dpkreativ">dpkreativ</a></td>
+		<td>Nigeria</td>
+		<td>227</td>
+	</tr>
+	<tr>
+		<td>238</td>
+		<td>
+			<a href="https://github.com/icdfa">
+				<img src="https://avatars.githubusercontent.com/u/173998995?s=72&u=f8159c0ecfa6da153ee433aae036fbdafbae9179&v=4" width="24" alt="Avatar of icdfa"> icdfa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#icdfa">Copy rank badge</a><br/>
+			ICDF Academy
+		</td>
+		<td>International Cybersecurity And Digital<br/>Forensics<br/>Academy<br/></td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>224</td>
+	</tr>
+	<tr>
+		<td>239</td>
+		<td>
+			<a href="https://github.com/Grandbusta">
+				<img src="https://avatars.githubusercontent.com/u/58105742?s=72&u=473d67f6ab9ca7595f9d35bccd19194814bdb576&v=4" width="24" alt="Avatar of Grandbusta"> Grandbusta
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Grandbusta">Copy rank badge</a><br/>
+			Olaifa Boluwatife
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/grandbusta">grandbusta</a></td>
+		<td>Nigeria</td>
+		<td>224</td>
+	</tr>
+	<tr>
+		<td>240</td>
+		<td>
+			<a href="https://github.com/cypher125">
+				<img src="https://avatars.githubusercontent.com/u/80757178?s=72&u=267cd2f04ea645aa7b0bd1f8824e564895beaa35&v=4" width="24" alt="Avatar of cypher125"> cypher125
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cypher125">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria </td>
+		<td>220</td>
+	</tr>
+	<tr>
+		<td>241</td>
+		<td>
+			<a href="https://github.com/Ritacloud23">
+				<img src="https://avatars.githubusercontent.com/u/232065349?s=72&u=ad0c6ee1e1cb7ae598edc2a60a7f0f2496078dbc&v=4" width="24" alt="Avatar of Ritacloud23"> Ritacloud23
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ritacloud23">Copy rank badge</a><br/>
+			Ugwuanyi Nnenna Rita
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/RitaNnenna5">RitaNnenna5</a></td>
+		<td>Lagos State, Nigeria</td>
+		<td>214</td>
+	</tr>
+	<tr>
+		<td>242</td>
+		<td>
+			<a href="https://github.com/Yczar">
+				<img src="https://avatars.githubusercontent.com/u/32166619?s=72&u=ce83e6ff83c7b14235c7374454bf00eb373500fc&v=4" width="24" alt="Avatar of Yczar"> Yczar
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yczar">Copy rank badge</a><br/>
+			Ayotomide
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/czarify">czarify</a></td>
+		<td>Nigeria</td>
+		<td>211</td>
+	</tr>
+	<tr>
+		<td>243</td>
+		<td>
+			<a href="https://github.com/Abdulraqib20">
+				<img src="https://avatars.githubusercontent.com/u/105166734?s=72&u=5d80e096e70ad4d1442f9cc0c8dd07c5d875b648&v=4" width="24" alt="Avatar of Abdulraqib20"> Abdulraqib20
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Abdulraqib20">Copy rank badge</a><br/>
+			raqibcodes
+		</td>
+		<td>Vendease </td>
+		<td><a href="https://twitter.com/raqibcodes">raqibcodes</a></td>
+		<td>Abuja</td>
+		<td>210</td>
+	</tr>
+	<tr>
+		<td>244</td>
+		<td>
+			<a href="https://github.com/Famzy077">
+				<img src="https://avatars.githubusercontent.com/u/149377080?s=72&u=1819ab921aef7d7765684302b3a02150b3dfa576&v=4" width="24" alt="Avatar of Famzy077"> Famzy077
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Famzy077">Copy rank badge</a><br/>
+			Akinola Femi
+		</td>
+		<td>Jodna Technology </td>
+		<td><a href="https://twitter.com/famzy_Tech">famzy_Tech</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>208</td>
+	</tr>
+	<tr>
+		<td>245</td>
+		<td>
+			<a href="https://github.com/keneojiteli">
+				<img src="https://avatars.githubusercontent.com/u/50442660?s=72&u=36b7f242d26ad123f876870e00ffedec1ac9c53e&v=4" width="24" alt="Avatar of keneojiteli"> keneojiteli
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#keneojiteli">Copy rank badge</a><br/>
+			Kenechukwu Ojiteli
+		</td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>200</td>
+		<td>205</td>
 	</tr>
 	<tr>
-		<td>229</td>
+		<td>246</td>
 		<td>
-			<a href="https://github.com/Horlawhumy-dev">
-				<img src="https://avatars.githubusercontent.com/u/60175418?s=72&u=a5aba483ca3402ecd85381a49b28b1e8daefd73f&v=4" width="24" alt="Avatar of Horlawhumy-dev"> Horlawhumy-dev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Horlawhumy-dev">Copy rank badge</a><br/>
-			ARAFAT OLAYIWOLA
+			<a href="https://github.com/ammezie">
+				<img src="https://avatars.githubusercontent.com/u/6279134?s=72&u=4c2034edae05dc0b1379218fd1bb113da495456b&v=4" width="24" alt="Avatar of ammezie"> ammezie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ammezie">Copy rank badge</a><br/>
+			Chimezie Enyinnaya
 		</td>
-		<td>Software And Infrastructure Engineer<br/>|<br/>Aws<br/>Cb<br/>|<br/>Associate<br/>Gcp<br/>Engineer<br/>|<br/>Technical<br/>Writer<br/></td>
-		<td><a href="https://twitter.com/HAROF97">HAROF97</a></td>
-		<td>Nigeria</td>
-		<td>199</td>
+		<td>Mezie Labs </td>
+		<td><a href="https://twitter.com/ammezie_">ammezie_</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>204</td>
 	</tr>
 	<tr>
-		<td>230</td>
+		<td>247</td>
 		<td>
 			<a href="https://github.com/joshtom">
 				<img src="https://avatars.githubusercontent.com/u/42160061?s=72&u=53ab186d6b26437e539f80e5009bbc2d769284e5&v=4" width="24" alt="Avatar of joshtom"> joshtom
@@ -3094,49 +3315,75 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/olatojosh">olatojosh</a></td>
 		<td>Nigeria</td>
+		<td>203</td>
+	</tr>
+	<tr>
+		<td>248</td>
+		<td>
+			<a href="https://github.com/JoshuaIgho">
+				<img src="https://avatars.githubusercontent.com/u/170576900?s=72&u=d4beb592d22c5ec9c3470661585ba31ad703552a&v=4" width="24" alt="Avatar of JoshuaIgho"> JoshuaIgho
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JoshuaIgho">Copy rank badge</a><br/>
+			Joshua Igho Efe
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Joshua_M_codes">Joshua_M_codes</a></td>
+		<td>Nigeria</td>
+		<td>202</td>
+	</tr>
+	<tr>
+		<td>249</td>
+		<td>
+			<a href="https://github.com/edunelsonit">
+				<img src="https://avatars.githubusercontent.com/u/35198246?s=72&u=74a408294e3b210e753a8c03dff2396ce5af1c25&v=4" width="24" alt="Avatar of edunelsonit"> edunelsonit
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#edunelsonit">Copy rank badge</a><br/>
+			Nelson JM
+		</td>
+		<td>Nelsonict Services Limited </td>
+		<td><a href="https://twitter.com/edunelsonit">edunelsonit</a></td>
+		<td>Gembu, Taraba State, Nigeria</td>
+		<td>198</td>
+	</tr>
+	<tr>
+		<td>250</td>
+		<td>
+			<a href="https://github.com/kengoon">
+				<img src="https://avatars.githubusercontent.com/u/42192162?s=72&u=139bd8ab58fc8cb7537dc175415067467eb9524a&v=4" width="24" alt="Avatar of kengoon"> kengoon
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kengoon">Copy rank badge</a><br/>
+			Kenechukwu Akubue
+		</td>
+		<td>Farmi Ai Ltd @chopsome<br/><br/></td>
+		<td><a href="https://twitter.com/dev_kengo">dev_kengo</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>196</td>
 	</tr>
 	<tr>
-		<td>231</td>
+		<td>251</td>
 		<td>
-			<a href="https://github.com/CodeWithClinton">
-				<img src="https://avatars.githubusercontent.com/u/81439650?s=72&u=7ceb3b3d4a572f3fe7238263e012a599c15cb3bb&v=4" width="24" alt="Avatar of CodeWithClinton"> CodeWithClinton
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodeWithClinton">Copy rank badge</a><br/>
-			Clinton Nwachukwu
+			<a href="https://github.com/peculiaruc">
+				<img src="https://avatars.githubusercontent.com/u/35475543?s=72&u=5c9f13b06e793059315c69e4d279a13b70df5393&v=4" width="24" alt="Avatar of peculiaruc"> peculiaruc
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#peculiaruc">Copy rank badge</a><br/>
+			Peculiar C. Umeh
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/CodeWithClinton">CodeWithClinton</a></td>
-		<td>Nigeria</td>
-		<td>195</td>
-	</tr>
-	<tr>
-		<td>232</td>
-		<td>
-			<a href="https://github.com/mitmelon">
-				<img src="https://avatars.githubusercontent.com/u/55149512?s=72&u=feec8d8af6db80c30b22a0d6040d838deea6b8e3&v=4" width="24" alt="Avatar of mitmelon"> mitmelon
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mitmelon">Copy rank badge</a><br/>
-			Adeyeye George
-		</td>
-		<td>Manomite Limited </td>
-		<td><a href="https://twitter.com/manomitehq">manomitehq</a></td>
-		<td>Akure, Ondo State, Nigeria</td>
-		<td>194</td>
-	</tr>
-	<tr>
-		<td>233</td>
-		<td>
-			<a href="https://github.com/danielikechukwu">
-				<img src="https://avatars.githubusercontent.com/u/93231944?s=72&u=1f93069cd6df930f866228de0e715147dffaae2c&v=4" width="24" alt="Avatar of danielikechukwu"> danielikechukwu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#danielikechukwu">Copy rank badge</a><br/>
-			Daniel Okwukwe Ikechukwu
-		</td>
-		<td>Multilent Software </td>
 		<td>No Twitter Username</td>
-		<td>Abuja (FCT), Nigeria</td>
+		<td>Nigeria</td>
+		<td>196</td>
+	</tr>
+	<tr>
+		<td>252</td>
+		<td>
+			<a href="https://github.com/CodewithSegNet">
+				<img src="https://avatars.githubusercontent.com/u/91101596?s=72&u=3c36b81ad30be4afbf3dd060a647ba529c78b889&v=4" width="24" alt="Avatar of CodewithSegNet"> CodewithSegNet
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodewithSegNet">Copy rank badge</a><br/>
+			Olusegun Emmanuel
+		</td>
+		<td>Poietes </td>
+		<td><a href="https://twitter.com/_SegunEmmanuel_">_SegunEmmanuel_</a></td>
+		<td>Abuja, Nigeria</td>
 		<td>193</td>
 	</tr>
 	<tr>
-		<td>234</td>
+		<td>253</td>
 		<td>
 			<a href="https://github.com/Elhameed">
 				<img src="https://avatars.githubusercontent.com/u/105070001?s=72&u=f8d8e6c3a79847fe47e0e6ba44d2785fe29fa45f&v=4" width="24" alt="Avatar of Elhameed"> Elhameed
@@ -3149,72 +3396,85 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>193</td>
 	</tr>
 	<tr>
-		<td>235</td>
+		<td>254</td>
 		<td>
-			<a href="https://github.com/hardope">
-				<img src="https://avatars.githubusercontent.com/u/76790341?s=72&u=f0f451a5c455d108f889cf2df0b173944844072d&v=4" width="24" alt="Avatar of hardope"> hardope
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#hardope">Copy rank badge</a><br/>
-			Opeoluwa Adeyeri
+			<a href="https://github.com/Auwalms">
+				<img src="https://avatars.githubusercontent.com/u/11312931?s=72&u=279e36c6295c9e6f45e6acac2b8b54352eae007c&v=4" width="24" alt="Avatar of Auwalms"> Auwalms
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Auwalms">Copy rank badge</a><br/>
+			Auwal MS
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/OpeoluwaAdeyeri">OpeoluwaAdeyeri</a></td>
-		<td>Lagos Nigeria</td>
+		<td><a href="https://twitter.com/auwalms">auwalms</a></td>
+		<td>Abuja, Nigeria</td>
 		<td>192</td>
 	</tr>
 	<tr>
-		<td>236</td>
+		<td>255</td>
 		<td>
-			<a href="https://github.com/mercyharbo">
-				<img src="https://avatars.githubusercontent.com/u/64808015?s=72&u=823df05af46406ee99931b7a48412a7220f306aa&v=4" width="24" alt="Avatar of mercyharbo"> mercyharbo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mercyharbo">Copy rank badge</a><br/>
-			Afolabi Ridwan Damilare 
+			<a href="https://github.com/moluwole">
+				<img src="https://avatars.githubusercontent.com/u/23439463?s=72&u=795e96411b66248ee4e81dcd9b827c4ba62f2b09&v=4" width="24" alt="Avatar of moluwole"> moluwole
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#moluwole">Copy rank badge</a><br/>
+			Oluwole Majiyagbe
 		</td>
-		<td>Open To Work </td>
-		<td><a href="https://twitter.com/codewithmercy">codewithmercy</a></td>
-		<td>Ibadan, Nigeria</td>
-		<td>192</td>
+		<td>@testdrivenio  </td>
+		<td><a href="https://twitter.com/moluwole">moluwole</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>191</td>
 	</tr>
 	<tr>
-		<td>237</td>
+		<td>256</td>
 		<td>
-			<a href="https://github.com/theoafactor">
-				<img src="https://avatars.githubusercontent.com/u/13960537?s=72&u=91933d45cbf86209a803574b6bddaffdd254637c&v=4" width="24" alt="Avatar of theoafactor"> theoafactor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#theoafactor">Copy rank badge</a><br/>
-			Olu Adeyemo
+			<a href="https://github.com/Vinyl-Davyl">
+				<img src="https://avatars.githubusercontent.com/u/68241801?s=72&u=addc9fcecbaf5cce5440e9a5c3c6fd49dfaf7857&v=4" width="24" alt="Avatar of Vinyl-Davyl"> Vinyl-Davyl
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vinyl-Davyl">Copy rank badge</a><br/>
+			No Name
 		</td>
-		<td>Cyclobold </td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Vinylchi">Vinylchi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>190</td>
+	</tr>
+	<tr>
+		<td>257</td>
+		<td>
+			<a href="https://github.com/Gbahdeyboh">
+				<img src="https://avatars.githubusercontent.com/u/29985200?s=72&u=1c28c1c2fb19681c1bab14dfb4a0c88bbf9b91d1&v=4" width="24" alt="Avatar of Gbahdeyboh"> Gbahdeyboh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Gbahdeyboh">Copy rank badge</a><br/>
+			Bello Gbadebo
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Gbahdeyboh">Gbahdeyboh</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>190</td>
+	</tr>
+	<tr>
+		<td>258</td>
+		<td>
+			<a href="https://github.com/penielgold-hub">
+				<img src="https://avatars.githubusercontent.com/u/296417635?s=72&u=b1680760c966df0a23950b9e8327dbd6814c77c3&v=4" width="24" alt="Avatar of penielgold-hub"> penielgold-hub
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#penielgold-hub">Copy rank badge</a><br/>
+			Dapo Olaomo
+		</td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>192</td>
+		<td>190</td>
 	</tr>
 	<tr>
-		<td>238</td>
+		<td>259</td>
 		<td>
-			<a href="https://github.com/Debbie-alt">
-				<img src="https://avatars.githubusercontent.com/u/115513115?s=72&u=4e304fefed516ecada0273318e3c6e5b25fffe9d&v=4" width="24" alt="Avatar of Debbie-alt"> Debbie-alt
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Debbie-alt">Copy rank badge</a><br/>
-			Funmilayo
+			<a href="https://github.com/drsimplegraffiti">
+				<img src="https://avatars.githubusercontent.com/u/70065792?s=72&u=2c00df0def4c92e4d5d00cac67817cec97ead1a3&v=4" width="24" alt="Avatar of drsimplegraffiti"> drsimplegraffiti
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#drsimplegraffiti">Copy rank badge</a><br/>
+			No Name
 		</td>
-		<td>No Company</td>
+		<td>Supplysmart </td>
 		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria </td>
+		<td>Nigeria</td>
 		<td>189</td>
 	</tr>
 	<tr>
-		<td>239</td>
-		<td>
-			<a href="https://github.com/lacegiovanni17">
-				<img src="https://avatars.githubusercontent.com/u/30509335?s=72&u=b42e485929a06f8785ca2626cae69e9d5d7f5334&v=4" width="24" alt="Avatar of lacegiovanni17"> lacegiovanni17
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#lacegiovanni17">Copy rank badge</a><br/>
-			Chidike Henry
-		</td>
-		<td>Decagon </td>
-		<td><a href="https://twitter.com/ChidikeC">ChidikeC</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>188</td>
-	</tr>
-	<tr>
-		<td>240</td>
+		<td>260</td>
 		<td>
 			<a href="https://github.com/Ozeal51">
 				<img src="https://avatars.githubusercontent.com/u/248716605?s=72&u=c25a11c00a7794010496dc3c5c2cfba2640f3cec&v=4" width="24" alt="Avatar of Ozeal51"> Ozeal51
@@ -3224,36 +3484,101 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Gomycode </td>
 		<td><a href="https://twitter.com/Dr_ozeal">Dr_ozeal</a></td>
 		<td>Federal Capital Territory, Abuja, Nigeria</td>
-		<td>187</td>
+		<td>189</td>
 	</tr>
 	<tr>
-		<td>241</td>
+		<td>261</td>
 		<td>
-			<a href="https://github.com/segunajibola">
-				<img src="https://avatars.githubusercontent.com/u/74687658?s=72&u=cccd067b54129d82100b5ca090d2c41b7e0ca906&v=4" width="24" alt="Avatar of segunajibola"> segunajibola
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#segunajibola">Copy rank badge</a><br/>
-			Segun Ajibola
+			<a href="https://github.com/Efiamotu-1">
+				<img src="https://avatars.githubusercontent.com/u/89055502?s=72&u=b85b720ac563a8cf894bb3ad95646b4a8f2dbd32&v=4" width="24" alt="Avatar of Efiamotu-1"> Efiamotu-1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Efiamotu-1">Copy rank badge</a><br/>
+			 Habeeb Efiamotu Musa Owolewa
+		</td>
+		<td>Code Reviewer At Microverse<br/></td>
+		<td><a href="https://twitter.com/EFYAMOTU">EFYAMOTU</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>189</td>
+	</tr>
+	<tr>
+		<td>262</td>
+		<td>
+			<a href="https://github.com/NedyUdombat">
+				<img src="https://avatars.githubusercontent.com/u/31692932?s=72&u=bf1e1b37e512e50ebcf771baed0051fe097166b8&v=4" width="24" alt="Avatar of NedyUdombat"> NedyUdombat
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NedyUdombat">Copy rank badge</a><br/>
+			nedy udombat
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/iamsegunajibola">iamsegunajibola</a></td>
-		<td>Lagos, Nigeria. </td>
+		<td><a href="https://twitter.com/nedyudombat">nedyudombat</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>186</td>
+	</tr>
+	<tr>
+		<td>263</td>
+		<td>
+			<a href="https://github.com/CodeWithClinton">
+				<img src="https://avatars.githubusercontent.com/u/81439650?s=72&u=7ceb3b3d4a572f3fe7238263e012a599c15cb3bb&v=4" width="24" alt="Avatar of CodeWithClinton"> CodeWithClinton
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodeWithClinton">Copy rank badge</a><br/>
+			Clinton Nwachukwu
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/CodeWithClinton">CodeWithClinton</a></td>
+		<td>Nigeria</td>
+		<td>185</td>
+	</tr>
+	<tr>
+		<td>264</td>
+		<td>
+			<a href="https://github.com/Iyamokuma">
+				<img src="https://avatars.githubusercontent.com/u/111306511?s=72&u=5bd27dad01ad3848368cd85ab65b6bb419d07b99&v=4" width="24" alt="Avatar of Iyamokuma"> Iyamokuma
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Iyamokuma">Copy rank badge</a><br/>
+			MX-DEV
+		</td>
+		<td>Aada Codebase </td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
 		<td>184</td>
 	</tr>
 	<tr>
-		<td>242</td>
+		<td>265</td>
 		<td>
-			<a href="https://github.com/samglish">
-				<img src="https://avatars.githubusercontent.com/u/77502731?s=72&u=23c51bb489d85b0727e552225988a00e4c52c2e5&v=4" width="24" alt="Avatar of samglish"> samglish
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#samglish">Copy rank badge</a><br/>
-			BEIDI DINA SAMUEL
+			<a href="https://github.com/Thecarisma">
+				<img src="https://avatars.githubusercontent.com/u/14879387?s=72&v=4" width="24" alt="Avatar of Thecarisma"> Thecarisma
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Thecarisma">Copy rank badge</a><br/>
+			A
 		</td>
-		<td>@samglish-inc  </td>
-		<td><a href="https://twitter.com/BeidiSamuel">BeidiSamuel</a></td>
-		<td>Nigeria, Yola</td>
-		<td>181</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/iamthecarisma">iamthecarisma</a></td>
+		<td>Nigeria</td>
+		<td>184</td>
 	</tr>
 	<tr>
-		<td>243</td>
+		<td>266</td>
+		<td>
+			<a href="https://github.com/wiztemple">
+				<img src="https://avatars.githubusercontent.com/u/25081005?s=72&u=efa36efcc382444e0ccb4333b64d9ba8b95d6585&v=4" width="24" alt="Avatar of wiztemple"> wiztemple
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#wiztemple">Copy rank badge</a><br/>
+			Sullivan Wisdom
+		</td>
+		<td>@univelcity @gitstarthq  </td>
+		<td><a href="https://twitter.com/_wizsullivan">_wizsullivan</a></td>
+		<td>Lagos</td>
+		<td>182</td>
+	</tr>
+	<tr>
+		<td>267</td>
+		<td>
+			<a href="https://github.com/codehakase">
+				<img src="https://avatars.githubusercontent.com/u/9336187?s=72&u=2a2c1be2920ccb0d18481b7ae2d46b5413484e9f&v=4" width="24" alt="Avatar of codehakase"> codehakase
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codehakase">Copy rank badge</a><br/>
+			Francis Sunday
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/codehakase">codehakase</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>180</td>
+	</tr>
+	<tr>
+		<td>268</td>
 		<td>
 			<a href="https://github.com/tioluwani94">
 				<img src="https://avatars.githubusercontent.com/u/11310046?s=72&u=cd9f929db595b2869847c492d3b3b96fd36c5639&v=4" width="24" alt="Avatar of tioluwani94"> tioluwani94
@@ -3266,33 +3591,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>179</td>
 	</tr>
 	<tr>
-		<td>244</td>
+		<td>269</td>
 		<td>
-			<a href="https://github.com/drsimplegraffiti">
-				<img src="https://avatars.githubusercontent.com/u/70065792?s=72&u=2c00df0def4c92e4d5d00cac67817cec97ead1a3&v=4" width="24" alt="Avatar of drsimplegraffiti"> drsimplegraffiti
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#drsimplegraffiti">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/profmcdan">
+				<img src="https://avatars.githubusercontent.com/u/22466440?s=72&u=ff9c168ad4e676ff15aa14bfbccaa42f60647663&v=4" width="24" alt="Avatar of profmcdan"> profmcdan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#profmcdan">Copy rank badge</a><br/>
+			Daniel Ale
 		</td>
-		<td>Supplysmart </td>
-		<td>No Twitter Username</td>
+		<td>@prunedge-dev-team  @zonetechpark </td>
+		<td><a href="https://twitter.com/danielale9291">danielale9291</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>179</td>
+	</tr>
+	<tr>
+		<td>270</td>
+		<td>
+			<a href="https://github.com/RhymezxCode">
+				<img src="https://avatars.githubusercontent.com/u/20394557?s=72&u=2a740e980b183331e4067b5dd0b450e295a99a89&v=4" width="24" alt="Avatar of RhymezxCode"> RhymezxCode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RhymezxCode">Copy rank badge</a><br/>
+			Babajide Awodire Samuel
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/rhymezx_code">rhymezx_code</a></td>
 		<td>Nigeria</td>
 		<td>176</td>
 	</tr>
 	<tr>
-		<td>245</td>
-		<td>
-			<a href="https://github.com/mr-abims">
-				<img src="https://avatars.githubusercontent.com/u/74251327?s=72&u=17ffcf6e4978a99625490b144fbe02d366c3f1b0&v=4" width="24" alt="Avatar of mr-abims"> mr-abims
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mr-abims">Copy rank badge</a><br/>
-			ABIMS
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mr_abims">mr_abims</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>176</td>
-	</tr>
-	<tr>
-		<td>246</td>
+		<td>271</td>
 		<td>
 			<a href="https://github.com/obyte1">
 				<img src="https://avatars.githubusercontent.com/u/30421073?s=72&v=4" width="24" alt="Avatar of obyte1"> obyte1
@@ -3305,7 +3630,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>176</td>
 	</tr>
 	<tr>
-		<td>247</td>
+		<td>272</td>
 		<td>
 			<a href="https://github.com/AyomideA-S">
 				<img src="https://avatars.githubusercontent.com/u/61430633?s=72&u=5abccb641ba6028056bdddcffb86aaeb8ec014ae&v=4" width="24" alt="Avatar of AyomideA-S"> AyomideA-S
@@ -3318,98 +3643,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>175</td>
 	</tr>
 	<tr>
-		<td>248</td>
+		<td>273</td>
 		<td>
-			<a href="https://github.com/bumie-e">
-				<img src="https://avatars.githubusercontent.com/u/54020973?s=72&u=ea2e08766933b66e538cba3261d66e982cb28971&v=4" width="24" alt="Avatar of bumie-e"> bumie-e
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bumie-e">Copy rank badge</a><br/>
-			bumie
+			<a href="https://github.com/lacegiovanni17">
+				<img src="https://avatars.githubusercontent.com/u/30509335?s=72&u=b42e485929a06f8785ca2626cae69e9d5d7f5334&v=4" width="24" alt="Avatar of lacegiovanni17"> lacegiovanni17
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#lacegiovanni17">Copy rank badge</a><br/>
+			Chidike Henry
 		</td>
-		<td>Kochava </td>
-		<td><a href="https://twitter.com/bumie_rose">bumie_rose</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>172</td>
-	</tr>
-	<tr>
-		<td>249</td>
-		<td>
-			<a href="https://github.com/nickemma">
-				<img src="https://avatars.githubusercontent.com/u/69347525?s=72&u=aecc3ff6af15e1b60e89551cabcd49c58cf93a65&v=4" width="24" alt="Avatar of nickemma"> nickemma
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nickemma">Copy rank badge</a><br/>
-			Nicholas Emmanuel 
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>172</td>
-	</tr>
-	<tr>
-		<td>250</td>
-		<td>
-			<a href="https://github.com/CodewithSegNet">
-				<img src="https://avatars.githubusercontent.com/u/91101596?s=72&u=3c36b81ad30be4afbf3dd060a647ba529c78b889&v=4" width="24" alt="Avatar of CodewithSegNet"> CodewithSegNet
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodewithSegNet">Copy rank badge</a><br/>
-			Olusegun Emmanuel
-		</td>
-		<td>Poietes </td>
-		<td><a href="https://twitter.com/_SegunEmmanuel_">_SegunEmmanuel_</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>170</td>
-	</tr>
-	<tr>
-		<td>251</td>
-		<td>
-			<a href="https://github.com/ginika-chinonso">
-				<img src="https://avatars.githubusercontent.com/u/30329696?s=72&u=0f30d646741025fa18cde2308ab3cc0d55d05168&v=4" width="24" alt="Avatar of ginika-chinonso"> ginika-chinonso
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ginika-chinonso">Copy rank badge</a><br/>
-			Ginika Chinonso
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/only1franchesco">only1franchesco</a></td>
-		<td>Nigeria</td>
-		<td>170</td>
-	</tr>
-	<tr>
-		<td>252</td>
-		<td>
-			<a href="https://github.com/peculiaruc">
-				<img src="https://avatars.githubusercontent.com/u/35475543?s=72&u=5c9f13b06e793059315c69e4d279a13b70df5393&v=4" width="24" alt="Avatar of peculiaruc"> peculiaruc
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#peculiaruc">Copy rank badge</a><br/>
-			Peculiar C. Umeh
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>170</td>
-	</tr>
-	<tr>
-		<td>253</td>
-		<td>
-			<a href="https://github.com/codehakase">
-				<img src="https://avatars.githubusercontent.com/u/9336187?s=72&u=2a2c1be2920ccb0d18481b7ae2d46b5413484e9f&v=4" width="24" alt="Avatar of codehakase"> codehakase
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codehakase">Copy rank badge</a><br/>
-			Francis Sunday
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/codehakase">codehakase</a></td>
+		<td>Decagon </td>
+		<td><a href="https://twitter.com/ChidikeC">ChidikeC</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>169</td>
 	</tr>
 	<tr>
-		<td>254</td>
+		<td>274</td>
 		<td>
-			<a href="https://github.com/geektutor">
-				<img src="https://avatars.githubusercontent.com/u/28659143?s=72&u=040f1dc9e829210866cedd666ec7a50660c51767&v=4" width="24" alt="Avatar of geektutor"> geektutor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#geektutor">Copy rank badge</a><br/>
-			Sodiq Akinjobi
+			<a href="https://github.com/desphixs">
+				<img src="https://avatars.githubusercontent.com/u/69128275?s=72&u=e42b8b5273997d969d7b6739cb91cbd4f506f9f9&v=4" width="24" alt="Avatar of desphixs"> desphixs
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#desphixs">Copy rank badge</a><br/>
+			Destiny Franks
 		</td>
-		<td>@dsc-unilag </td>
-		<td><a href="https://twitter.com/geektutor">geektutor</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>169</td>
+		<td>@usestaqed </td>
+		<td><a href="https://twitter.com/desphixs">desphixs</a></td>
+		<td>Nigeria</td>
+		<td>168</td>
 	</tr>
 	<tr>
-		<td>255</td>
+		<td>275</td>
+		<td>
+			<a href="https://github.com/danielikechukwu">
+				<img src="https://avatars.githubusercontent.com/u/93231944?s=72&u=1f93069cd6df930f866228de0e715147dffaae2c&v=4" width="24" alt="Avatar of danielikechukwu"> danielikechukwu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#danielikechukwu">Copy rank badge</a><br/>
+			Daniel Okwukwe Ikechukwu
+		</td>
+		<td>Multilent Software </td>
+		<td>No Twitter Username</td>
+		<td>Abuja (FCT), Nigeria</td>
+		<td>167</td>
+	</tr>
+	<tr>
+		<td>276</td>
 		<td>
 			<a href="https://github.com/Ze-Austin">
 				<img src="https://avatars.githubusercontent.com/u/75252387?s=72&v=4" width="24" alt="Avatar of Ze-Austin"> Ze-Austin
@@ -3422,59 +3695,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>167</td>
 	</tr>
 	<tr>
-		<td>256</td>
+		<td>277</td>
 		<td>
-			<a href="https://github.com/idoqo">
-				<img src="https://avatars.githubusercontent.com/u/10512379?s=72&u=b75b0ea78c7dcff35351d2bf5364157772e32e9a&v=4" width="24" alt="Avatar of idoqo"> idoqo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#idoqo">Copy rank badge</a><br/>
-			Michael Okoko
+			<a href="https://github.com/RebiLee001">
+				<img src="https://avatars.githubusercontent.com/u/187309518?s=72&u=1023b15318fe91d69f0aeccd8310498df98ec239&v=4" width="24" alt="Avatar of RebiLee001"> RebiLee001
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RebiLee001">Copy rank badge</a><br/>
+			Rebi Edward Akpa
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/rxrog">rxrog</a></td>
+		<td><a href="https://twitter.com/RebiCodes">RebiCodes</a></td>
 		<td>Nigeria</td>
-		<td>167</td>
+		<td>166</td>
 	</tr>
 	<tr>
-		<td>257</td>
-		<td>
-			<a href="https://github.com/eskayML">
-				<img src="https://avatars.githubusercontent.com/u/71832907?s=72&u=e1196b28ff9047e5b25af49f9c025f9b756c760e&v=4" width="24" alt="Avatar of eskayML"> eskayML
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#eskayML">Copy rank badge</a><br/>
-			Samuel Kalu
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/eskayML">eskayML</a></td>
-		<td>Lagos , Nigeria</td>
-		<td>167</td>
-	</tr>
-	<tr>
-		<td>258</td>
-		<td>
-			<a href="https://github.com/edunelsonit">
-				<img src="https://avatars.githubusercontent.com/u/35198246?s=72&u=74a408294e3b210e753a8c03dff2396ce5af1c25&v=4" width="24" alt="Avatar of edunelsonit"> edunelsonit
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#edunelsonit">Copy rank badge</a><br/>
-			Nelson JM
-		</td>
-		<td>Nelsonict Services Limited </td>
-		<td><a href="https://twitter.com/edunelsonit">edunelsonit</a></td>
-		<td>Gembu, Taraba State, Nigeria</td>
-		<td>167</td>
-	</tr>
-	<tr>
-		<td>259</td>
-		<td>
-			<a href="https://github.com/kengoon">
-				<img src="https://avatars.githubusercontent.com/u/42192162?s=72&u=139bd8ab58fc8cb7537dc175415067467eb9524a&v=4" width="24" alt="Avatar of kengoon"> kengoon
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kengoon">Copy rank badge</a><br/>
-			Kenechukwu Akubue
-		</td>
-		<td>Farmi Ai Ltd @chopsome<br/><br/></td>
-		<td><a href="https://twitter.com/dev_kengo">dev_kengo</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>165</td>
-	</tr>
-	<tr>
-		<td>260</td>
+		<td>278</td>
 		<td>
 			<a href="https://github.com/Young-Einstein10">
 				<img src="https://avatars.githubusercontent.com/u/45533201?s=72&u=e4150de189c15d7a5eedbcef5c549780e8dc19cc&v=4" width="24" alt="Avatar of Young-Einstein10"> Young-Einstein10
@@ -3487,267 +3721,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>165</td>
 	</tr>
 	<tr>
-		<td>261</td>
-		<td>
-			<a href="https://github.com/othreecodes">
-				<img src="https://avatars.githubusercontent.com/u/18391371?s=72&u=48ccf518b349c1d6ed480fc238c819e3b87c6bb1&v=4" width="24" alt="Avatar of othreecodes"> othreecodes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#othreecodes">Copy rank badge</a><br/>
-			Obi Uchenna David
-		</td>
-		<td>@cowrywise  </td>
-		<td><a href="https://twitter.com/othreecodes">othreecodes</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>164</td>
-	</tr>
-	<tr>
-		<td>262</td>
-		<td>
-			<a href="https://github.com/GIDEON-BABALOLA">
-				<img src="https://avatars.githubusercontent.com/u/123841097?s=72&u=8ff4464db5bb26c868261eb4d08e16eb2760d076&v=4" width="24" alt="Avatar of GIDEON-BABALOLA"> GIDEON-BABALOLA
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#GIDEON-BABALOLA">Copy rank badge</a><br/>
-			GIDEON-BABALOLA
-		</td>
-		<td>Folben </td>
-		<td><a href="https://twitter.com/_gideonbabalola">_gideonbabalola</a></td>
-		<td>Nigeria</td>
-		<td>162</td>
-	</tr>
-	<tr>
-		<td>263</td>
-		<td>
-			<a href="https://github.com/AkinAguda">
-				<img src="https://avatars.githubusercontent.com/u/39712415?s=72&u=655862ed07a9a126f127b50536f95cc49584a5ee&v=4" width="24" alt="Avatar of AkinAguda"> AkinAguda
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AkinAguda">Copy rank badge</a><br/>
-			Akinwunmi Aguda
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>161</td>
-	</tr>
-	<tr>
-		<td>264</td>
-		<td>
-			<a href="https://github.com/adesikiru">
-				<img src="https://avatars.githubusercontent.com/u/77970450?s=72&u=255124b7f45c3fcb214d4bc440c1d4bcbbd4dca9&v=4" width="24" alt="Avatar of adesikiru"> adesikiru
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adesikiru">Copy rank badge</a><br/>
-			Sikiru Ademola
-		</td>
-		<td>Front-end Developer Africatrainovation Consulting<br/></td>
-		<td><a href="https://twitter.com/_adesikiru">_adesikiru</a></td>
-		<td>Lagos, Nigeria.</td>
-		<td>159</td>
-	</tr>
-	<tr>
-		<td>265</td>
-		<td>
-			<a href="https://github.com/topeogunleye">
-				<img src="https://avatars.githubusercontent.com/u/52934128?s=72&u=ccd40aef499fce0971aa56310e3cb9f5a6ee44c5&v=4" width="24" alt="Avatar of topeogunleye"> topeogunleye
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#topeogunleye">Copy rank badge</a><br/>
-			Temitope Ogunleye
-		</td>
-		<td>Microverse Inc </td>
-		<td><a href="https://twitter.com/tope_leye">tope_leye</a></td>
-		<td>Lagos, Nigeria </td>
-		<td>158</td>
-	</tr>
-	<tr>
-		<td>266</td>
-		<td>
-			<a href="https://github.com/edkluivert">
-				<img src="https://avatars.githubusercontent.com/u/39888432?s=72&u=09f896fb1ec813a2536a82bdaa72fe3d0368dcb6&v=4" width="24" alt="Avatar of edkluivert"> edkluivert
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#edkluivert">Copy rank badge</a><br/>
-			Kluivert Edegware
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Edkluivert">Edkluivert</a></td>
-		<td>Nigeria</td>
-		<td>158</td>
-	</tr>
-	<tr>
-		<td>267</td>
-		<td>
-			<a href="https://github.com/eoeefosa">
-				<img src="https://avatars.githubusercontent.com/u/84554840?s=72&u=03e86110aafa5a086535105d7eb9c5959a4c4b39&v=4" width="24" alt="Avatar of eoeefosa"> eoeefosa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#eoeefosa">Copy rank badge</a><br/>
-			Efosa 
-		</td>
-		<td>??? </td>
-		<td><a href="https://twitter.com/OsemwegieEfosa1">OsemwegieEfosa1</a></td>
-		<td>Edo State, Nigeria</td>
-		<td>157</td>
-	</tr>
-	<tr>
-		<td>268</td>
-		<td>
-			<a href="https://github.com/godstime-dev">
-				<img src="https://avatars.githubusercontent.com/u/250816403?s=72&u=c63d17a9068911cab904cb0c79e18da1955b0593&v=4" width="24" alt="Avatar of godstime-dev"> godstime-dev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#godstime-dev">Copy rank badge</a><br/>
-			Godstime
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>269</td>
-		<td>
-			<a href="https://github.com/mojoblanco">
-				<img src="https://avatars.githubusercontent.com/u/4370375?s=72&u=a06f1a1baa5802601cda76aadb6c0110cd058a2b&v=4" width="24" alt="Avatar of mojoblanco"> mojoblanco
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mojoblanco">Copy rank badge</a><br/>
-			John Olawale
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/themojoblanco">themojoblanco</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>270</td>
-		<td>
-			<a href="https://github.com/Samuellyworld">
-				<img src="https://avatars.githubusercontent.com/u/68618796?s=72&u=3eb719c56db699ac0a7e0cbcbe9b98be2f8ddff0&v=4" width="24" alt="Avatar of Samuellyworld"> Samuellyworld
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Samuellyworld">Copy rank badge</a><br/>
-			Samuel Tosin
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/flems_aspirin">flems_aspirin</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>271</td>
-		<td>
-			<a href="https://github.com/AB-IG">
-				<img src="https://avatars.githubusercontent.com/u/202628913?s=72&u=52a51e628d3266269bcfbf67ea97649eab89a650&v=4" width="24" alt="Avatar of AB-IG"> AB-IG
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AB-IG">Copy rank badge</a><br/>
-			Abraham Markus
-		</td>
-		<td>Gomycode </td>
-		<td>No Twitter Username</td>
-		<td>Abuja</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>272</td>
-		<td>
-			<a href="https://github.com/myckhel">
-				<img src="https://avatars.githubusercontent.com/u/34090541?s=72&u=3311c25c4cf293cefdae9893d4ef9c54c81b204e&v=4" width="24" alt="Avatar of myckhel"> myckhel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#myckhel">Copy rank badge</a><br/>
-			Michael Ishola
-		</td>
-		<td>@sawport </td>
-		<td><a href="https://twitter.com/myckhelz">myckhelz</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>273</td>
-		<td>
-			<a href="https://github.com/keneojiteli">
-				<img src="https://avatars.githubusercontent.com/u/50442660?s=72&u=36b7f242d26ad123f876870e00ffedec1ac9c53e&v=4" width="24" alt="Avatar of keneojiteli"> keneojiteli
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#keneojiteli">Copy rank badge</a><br/>
-			Kenechukwu Ojiteli
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>274</td>
-		<td>
-			<a href="https://github.com/mfonism">
-				<img src="https://avatars.githubusercontent.com/u/50708034?s=72&u=c1031dc82ac52a982168f5897a285694e4451c16&v=4" width="24" alt="Avatar of mfonism"> mfonism
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mfonism">Copy rank badge</a><br/>
-			Mfon Kiwi Eti-mfon
-		</td>
-		<td>Roygbivery </td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>156</td>
-	</tr>
-	<tr>
-		<td>275</td>
-		<td>
-			<a href="https://github.com/samfunso54">
-				<img src="https://avatars.githubusercontent.com/u/62176448?s=72&u=7169789351cd7b5d8d8ff9b0eb0094d0c9f91837&v=4" width="24" alt="Avatar of samfunso54"> samfunso54
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#samfunso54">Copy rank badge</a><br/>
-			Eyinade Samson Funso
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Mzbigbose">Mzbigbose</a></td>
-		<td>Nigeria</td>
-		<td>155</td>
-	</tr>
-	<tr>
-		<td>276</td>
-		<td>
-			<a href="https://github.com/Efiamotu-1">
-				<img src="https://avatars.githubusercontent.com/u/89055502?s=72&u=b85b720ac563a8cf894bb3ad95646b4a8f2dbd32&v=4" width="24" alt="Avatar of Efiamotu-1"> Efiamotu-1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Efiamotu-1">Copy rank badge</a><br/>
-			 Habeeb Efiamotu Musa Owolewa
-		</td>
-		<td>Code Reviewer At Microverse<br/></td>
-		<td><a href="https://twitter.com/EFYAMOTU">EFYAMOTU</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>154</td>
-	</tr>
-	<tr>
-		<td>277</td>
-		<td>
-			<a href="https://github.com/profmcdan">
-				<img src="https://avatars.githubusercontent.com/u/22466440?s=72&u=ff9c168ad4e676ff15aa14bfbccaa42f60647663&v=4" width="24" alt="Avatar of profmcdan"> profmcdan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#profmcdan">Copy rank badge</a><br/>
-			Daniel Ale
-		</td>
-		<td>@prunedge-dev-team  @zonetechpark </td>
-		<td><a href="https://twitter.com/danielale9291">danielale9291</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>154</td>
-	</tr>
-	<tr>
-		<td>278</td>
-		<td>
-			<a href="https://github.com/fazzy12">
-				<img src="https://avatars.githubusercontent.com/u/29349758?s=72&u=4902446530e11d371308293fcc12f3b57f65d7f1&v=4" width="24" alt="Avatar of fazzy12"> fazzy12
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fazzy12">Copy rank badge</a><br/>
-			ifeanyi kalu
-		</td>
-		<td>@agile-learning-inst </td>
-		<td><a href="https://twitter.com/devfazzy">devfazzy</a></td>
-		<td>lagos nigeria</td>
-		<td>152</td>
-	</tr>
-	<tr>
 		<td>279</td>
-		<td>
-			<a href="https://github.com/NedyUdombat">
-				<img src="https://avatars.githubusercontent.com/u/31692932?s=72&u=bf1e1b37e512e50ebcf771baed0051fe097166b8&v=4" width="24" alt="Avatar of NedyUdombat"> NedyUdombat
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NedyUdombat">Copy rank badge</a><br/>
-			nedy udombat
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/nedyudombat">nedyudombat</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>151</td>
-	</tr>
-	<tr>
-		<td>280</td>
-		<td>
-			<a href="https://github.com/Famzy077">
-				<img src="https://avatars.githubusercontent.com/u/149377080?s=72&u=1819ab921aef7d7765684302b3a02150b3dfa576&v=4" width="24" alt="Avatar of Famzy077"> Famzy077
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Famzy077">Copy rank badge</a><br/>
-			Akinola Femi
-		</td>
-		<td>Jodna Technology </td>
-		<td><a href="https://twitter.com/famzy_Tech">famzy_Tech</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>150</td>
-	</tr>
-	<tr>
-		<td>281</td>
 		<td>
 			<a href="https://github.com/Temitayo-spec">
 				<img src="https://avatars.githubusercontent.com/u/68566625?s=72&u=5c6e0ff044756294ed5799a894a55c6915154194&v=4" width="24" alt="Avatar of Temitayo-spec"> Temitayo-spec
@@ -3757,192 +3731,153 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Working From Home </td>
 		<td><a href="https://twitter.com/OlawanleTemita1">OlawanleTemita1</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>148</td>
+		<td>164</td>
+	</tr>
+	<tr>
+		<td>280</td>
+		<td>
+			<a href="https://github.com/dr-nzube-anthony-anyanwu">
+				<img src="https://avatars.githubusercontent.com/u/111020521?s=72&u=a828f8b79a19f1c89ea73ba392a90841e5b56a31&v=4" width="24" alt="Avatar of dr-nzube-anthony-anyanwu"> dr-nzube-anthony-anyanwu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dr-nzube-anthony-anyanwu">Copy rank badge</a><br/>
+			Dr. Nzube Anthony Anyanwu
+		</td>
+		<td>Freelancer </td>
+		<td><a href="https://twitter.com/DrNzubeAI">DrNzubeAI</a></td>
+		<td>FCT Abuja</td>
+		<td>163</td>
+	</tr>
+	<tr>
+		<td>281</td>
+		<td>
+			<a href="https://github.com/bumie-e">
+				<img src="https://avatars.githubusercontent.com/u/54020973?s=72&u=ea2e08766933b66e538cba3261d66e982cb28971&v=4" width="24" alt="Avatar of bumie-e"> bumie-e
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bumie-e">Copy rank badge</a><br/>
+			bumie
+		</td>
+		<td>Kochava </td>
+		<td><a href="https://twitter.com/bumie_rose">bumie_rose</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>162</td>
 	</tr>
 	<tr>
 		<td>282</td>
 		<td>
-			<a href="https://github.com/tobitech">
-				<img src="https://avatars.githubusercontent.com/u/8595853?s=72&u=74db09d1e24199e482f2c1596bc4587c39a3bc7b&v=4" width="24" alt="Avatar of tobitech"> tobitech
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tobitech">Copy rank badge</a><br/>
-			Tobi Omotayo
+			<a href="https://github.com/godstime-dev">
+				<img src="https://avatars.githubusercontent.com/u/250816403?s=72&u=c63d17a9068911cab904cb0c79e18da1955b0593&v=4" width="24" alt="Avatar of godstime-dev"> godstime-dev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#godstime-dev">Copy rank badge</a><br/>
+			Godstime
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/tobitech">tobitech</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>148</td>
+		<td>Moduloops </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>161</td>
 	</tr>
 	<tr>
 		<td>283</td>
 		<td>
-			<a href="https://github.com/Lordwill1">
-				<img src="https://avatars.githubusercontent.com/u/105258746?s=72&u=3d6bd11bcb56fca96d7f494c55c9cdf168b85ed1&v=4" width="24" alt="Avatar of Lordwill1"> Lordwill1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Lordwill1">Copy rank badge</a><br/>
-			Godswill Kalu (Lordwill)
+			<a href="https://github.com/geektutor">
+				<img src="https://avatars.githubusercontent.com/u/28659143?s=72&u=040f1dc9e829210866cedd666ec7a50660c51767&v=4" width="24" alt="Avatar of geektutor"> geektutor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#geektutor">Copy rank badge</a><br/>
+			Sodiq Akinjobi
 		</td>
-		<td>Silicon Africa </td>
-		<td><a href="https://twitter.com/IamLordwill">IamLordwill</a></td>
-		<td>Abuja</td>
-		<td>147</td>
+		<td>@dsc-unilag </td>
+		<td><a href="https://twitter.com/geektutor">geektutor</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>161</td>
 	</tr>
 	<tr>
 		<td>284</td>
 		<td>
-			<a href="https://github.com/Fv-tima">
-				<img src="https://avatars.githubusercontent.com/u/100707292?s=72&u=8a3bc453a082c57faea8f3d0596a337265b62500&v=4" width="24" alt="Avatar of Fv-tima"> Fv-tima
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Fv-tima">Copy rank badge</a><br/>
-			Fatima Oluwalogbon
+			<a href="https://github.com/edkluivert">
+				<img src="https://avatars.githubusercontent.com/u/39888432?s=72&u=09f896fb1ec813a2536a82bdaa72fe3d0368dcb6&v=4" width="24" alt="Avatar of edkluivert"> edkluivert
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#edkluivert">Copy rank badge</a><br/>
+			Kluivert Edegware
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Zvhra2">Zvhra2</a></td>
-		<td>Ilorin, Nigeria </td>
-		<td>146</td>
+		<td><a href="https://twitter.com/Edkluivert">Edkluivert</a></td>
+		<td>Nigeria</td>
+		<td>159</td>
 	</tr>
 	<tr>
 		<td>285</td>
 		<td>
-			<a href="https://github.com/Auwalms">
-				<img src="https://avatars.githubusercontent.com/u/11312931?s=72&u=279e36c6295c9e6f45e6acac2b8b54352eae007c&v=4" width="24" alt="Avatar of Auwalms"> Auwalms
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Auwalms">Copy rank badge</a><br/>
-			Auwal MS
+			<a href="https://github.com/Debbie-alt">
+				<img src="https://avatars.githubusercontent.com/u/115513115?s=72&u=4e304fefed516ecada0273318e3c6e5b25fffe9d&v=4" width="24" alt="Avatar of Debbie-alt"> Debbie-alt
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Debbie-alt">Copy rank badge</a><br/>
+			Funmilayo
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/auwalms">auwalms</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>145</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria </td>
+		<td>159</td>
 	</tr>
 	<tr>
 		<td>286</td>
 		<td>
-			<a href="https://github.com/ezesundayeze">
-				<img src="https://avatars.githubusercontent.com/u/12452884?s=72&u=94770452b18fbf8f976b9aa837146cefcbebf184&v=4" width="24" alt="Avatar of ezesundayeze"> ezesundayeze
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ezesundayeze">Copy rank badge</a><br/>
-			Eze Sunday
+			<a href="https://github.com/GIDEON-BABALOLA">
+				<img src="https://avatars.githubusercontent.com/u/123841097?s=72&u=8ff4464db5bb26c868261eb4d08e16eb2760d076&v=4" width="24" alt="Avatar of GIDEON-BABALOLA"> GIDEON-BABALOLA
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#GIDEON-BABALOLA">Copy rank badge</a><br/>
+			GIDEON-BABALOLA
 		</td>
-		<td>@librium </td>
-		<td><a href="https://twitter.com/notesbyeze">notesbyeze</a></td>
+		<td>Folben </td>
+		<td><a href="https://twitter.com/_gideonbabalola">_gideonbabalola</a></td>
 		<td>Nigeria</td>
-		<td>145</td>
+		<td>159</td>
 	</tr>
 	<tr>
 		<td>287</td>
 		<td>
-			<a href="https://github.com/S13G">
-				<img src="https://avatars.githubusercontent.com/u/69345599?s=72&u=f2ad82b5f0ed0410d921f48b9ed57ad450009d58&v=4" width="24" alt="Avatar of S13G"> S13G
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#S13G">Copy rank badge</a><br/>
-			S13G
+			<a href="https://github.com/samfunso54">
+				<img src="https://avatars.githubusercontent.com/u/62176448?s=72&u=7169789351cd7b5d8d8ff9b0eb0094d0c9f91837&v=4" width="24" alt="Avatar of samfunso54"> samfunso54
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#samfunso54">Copy rank badge</a><br/>
+			Eyinade Samson Funso
 		</td>
-		<td>Ayflix0@gmail.com </td>
-		<td><a href="https://twitter.com/NedSieg">NedSieg</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Mzbigbose">Mzbigbose</a></td>
 		<td>Nigeria</td>
-		<td>145</td>
+		<td>156</td>
 	</tr>
 	<tr>
 		<td>288</td>
 		<td>
-			<a href="https://github.com/NathanielWatife">
-				<img src="https://avatars.githubusercontent.com/u/115878201?s=72&u=bfe6365f78f7294960d5a5dd5b0160ad68149526&v=4" width="24" alt="Avatar of NathanielWatife"> NathanielWatife
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NathanielWatife">Copy rank badge</a><br/>
-			Awosanmi Boluwatife Nathaniel
+			<a href="https://github.com/PiusLucky">
+				<img src="https://avatars.githubusercontent.com/u/32282934?s=72&u=fe57fef74bb6c1e70b40fc9a0aaf2a0b0601e2f2&v=4" width="24" alt="Avatar of PiusLucky"> PiusLucky
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PiusLucky">Copy rank badge</a><br/>
+			Pius Lucky
 		</td>
-		<td>@ibloovcore @oikusdatltd </td>
+		<td>@sassify-crypto  </td>
 		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>145</td>
+		<td>Nigeria</td>
+		<td>155</td>
 	</tr>
 	<tr>
 		<td>289</td>
 		<td>
-			<a href="https://github.com/Davidevlops">
-				<img src="https://avatars.githubusercontent.com/u/91037972?s=72&u=162c3ed33afe924d5831a8d2222ab72769d5a231&v=4" width="24" alt="Avatar of Davidevlops"> Davidevlops
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Davidevlops">Copy rank badge</a><br/>
-			David
+			<a href="https://github.com/eskayML">
+				<img src="https://avatars.githubusercontent.com/u/71832907?s=72&u=e1196b28ff9047e5b25af49f9c025f9b756c760e&v=4" width="24" alt="Avatar of eskayML"> eskayML
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#eskayML">Copy rank badge</a><br/>
+			Samuel Kalu
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/0x1P2">0x1P2</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>144</td>
+		<td><a href="https://twitter.com/eskayML">eskayML</a></td>
+		<td>Lagos , Nigeria</td>
+		<td>155</td>
 	</tr>
 	<tr>
 		<td>290</td>
 		<td>
-			<a href="https://github.com/divinepatrick">
-				<img src="https://avatars.githubusercontent.com/u/132227658?s=72&u=ad19f94e0bee8c6dccb8bbc6d40e79c203ae0b7e&v=4" width="24" alt="Avatar of divinepatrick"> divinepatrick
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#divinepatrick">Copy rank badge</a><br/>
-			Divine Patrick
+			<a href="https://github.com/mfonism">
+				<img src="https://avatars.githubusercontent.com/u/50708034?s=72&u=c1031dc82ac52a982168f5897a285694e4451c16&v=4" width="24" alt="Avatar of mfonism"> mfonism
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mfonism">Copy rank badge</a><br/>
+			Mfon Kiwi Eti-mfon
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/divinepatrickk">divinepatrickk</a></td>
-		<td>Nigeria</td>
-		<td>143</td>
+		<td>Roygbivery </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>155</td>
 	</tr>
 	<tr>
 		<td>291</td>
-		<td>
-			<a href="https://github.com/ayobamy">
-				<img src="https://avatars.githubusercontent.com/u/59466195?s=72&u=c7387d0165685a738cb1f51f449900cbd405be92&v=4" width="24" alt="Avatar of ayobamy"> ayobamy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayobamy">Copy rank badge</a><br/>
-			Ahmed Olawale
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ahmed_olawale1">ahmed_olawale1</a></td>
-		<td>Ibadan, Nigeria</td>
-		<td>143</td>
-	</tr>
-	<tr>
-		<td>292</td>
-		<td>
-			<a href="https://github.com/nathanielnosa">
-				<img src="https://avatars.githubusercontent.com/u/52939265?s=72&u=1d07e1edf94e64c7a5caab9ad9d1a1ce37792775&v=4" width="24" alt="Avatar of nathanielnosa"> nathanielnosa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nathanielnosa">Copy rank badge</a><br/>
-			Nathaniel Nosa
-		</td>
-		<td>@anchorsoftacademy.c </td>
-		<td><a href="https://twitter.com/nathanielnosa">nathanielnosa</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>140</td>
-	</tr>
-	<tr>
-		<td>293</td>
-		<td>
-			<a href="https://github.com/olawanlejoel">
-				<img src="https://avatars.githubusercontent.com/u/57611810?s=72&u=9fa5f1f26e4ae7edae9e87fa9882bc2659910dab&v=4" width="24" alt="Avatar of olawanlejoel"> olawanlejoel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olawanlejoel">Copy rank badge</a><br/>
-			Joel Olawanle
-		</td>
-		<td>Kinsta </td>
-		<td><a href="https://twitter.com/olawanle_joel">olawanle_joel</a></td>
-		<td>Nigeria</td>
-		<td>139</td>
-	</tr>
-	<tr>
-		<td>294</td>
-		<td>
-			<a href="https://github.com/Gbahdeyboh">
-				<img src="https://avatars.githubusercontent.com/u/29985200?s=72&u=1c28c1c2fb19681c1bab14dfb4a0c88bbf9b91d1&v=4" width="24" alt="Avatar of Gbahdeyboh"> Gbahdeyboh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Gbahdeyboh">Copy rank badge</a><br/>
-			Bello Gbadebo
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Gbahdeyboh">Gbahdeyboh</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>139</td>
-	</tr>
-	<tr>
-		<td>295</td>
-		<td>
-			<a href="https://github.com/Curiouspaul1">
-				<img src="https://avatars.githubusercontent.com/u/45743339?s=72&u=05b803e6affc7a3d8ba13e3b6be62c983754e2db&v=4" width="24" alt="Avatar of Curiouspaul1"> Curiouspaul1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Curiouspaul1">Copy rank badge</a><br/>
-			Curious Paul
-		</td>
-		<td>Pied Piper </td>
-		<td><a href="https://twitter.com/Curiouspaul2">Curiouspaul2</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>138</td>
-	</tr>
-	<tr>
-		<td>296</td>
 		<td>
 			<a href="https://github.com/Mcsavvy">
 				<img src="https://avatars.githubusercontent.com/u/71782047?s=72&u=c269625db86c3f4d463ba7c57f761e9d8a52491a&v=4" width="24" alt="Avatar of Mcsavvy"> Mcsavvy
@@ -3952,62 +3887,231 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Futurdevs </td>
 		<td><a href="https://twitter.com/davemcsavvy">davemcsavvy</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>137</td>
+		<td>154</td>
+	</tr>
+	<tr>
+		<td>292</td>
+		<td>
+			<a href="https://github.com/othreecodes">
+				<img src="https://avatars.githubusercontent.com/u/18391371?s=72&u=48ccf518b349c1d6ed480fc238c819e3b87c6bb1&v=4" width="24" alt="Avatar of othreecodes"> othreecodes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#othreecodes">Copy rank badge</a><br/>
+			Obi Uchenna David
+		</td>
+		<td>@cowrywise  </td>
+		<td><a href="https://twitter.com/othreecodes">othreecodes</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>153</td>
+	</tr>
+	<tr>
+		<td>293</td>
+		<td>
+			<a href="https://github.com/Destiny-Ed">
+				<img src="https://avatars.githubusercontent.com/u/58268579?s=72&u=19548ad0393d4bc6015dcbda770d48d0d6794756&v=4" width="24" alt="Avatar of Destiny-Ed"> Destiny-Ed
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Destiny-Ed">Copy rank badge</a><br/>
+			Destiny Ed
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/DestinyEd8">DestinyEd8</a></td>
+		<td>Nigeria</td>
+		<td>150</td>
+	</tr>
+	<tr>
+		<td>294</td>
+		<td>
+			<a href="https://github.com/Mosope16">
+				<img src="https://avatars.githubusercontent.com/u/115270838?s=72&u=91d22b6a1ab8d17648f1f3e71c417bd83e048262&v=4" width="24" alt="Avatar of Mosope16"> Mosope16
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Mosope16">Copy rank badge</a><br/>
+			Mosopefoluwa
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Mowe, Ogun State, Nigeria.</td>
+		<td>150</td>
+	</tr>
+	<tr>
+		<td>295</td>
+		<td>
+			<a href="https://github.com/olawanlejoel">
+				<img src="https://avatars.githubusercontent.com/u/57611810?s=72&u=9fa5f1f26e4ae7edae9e87fa9882bc2659910dab&v=4" width="24" alt="Avatar of olawanlejoel"> olawanlejoel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olawanlejoel">Copy rank badge</a><br/>
+			Joel Olawanle
+		</td>
+		<td>Kinsta </td>
+		<td><a href="https://twitter.com/olawanle_joel">olawanle_joel</a></td>
+		<td>Nigeria</td>
+		<td>144</td>
+	</tr>
+	<tr>
+		<td>296</td>
+		<td>
+			<a href="https://github.com/ezesundayeze">
+				<img src="https://avatars.githubusercontent.com/u/12452884?s=72&u=94770452b18fbf8f976b9aa837146cefcbebf184&v=4" width="24" alt="Avatar of ezesundayeze"> ezesundayeze
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ezesundayeze">Copy rank badge</a><br/>
+			Eze Sunday
+		</td>
+		<td>@librium </td>
+		<td><a href="https://twitter.com/notesbyeze">notesbyeze</a></td>
+		<td>Nigeria</td>
+		<td>144</td>
 	</tr>
 	<tr>
 		<td>297</td>
 		<td>
-			<a href="https://github.com/IbnAbass1401">
-				<img src="https://avatars.githubusercontent.com/u/264724500?s=72&u=2c4e2dc807b73411e319b48d4d55196393692e43&v=4" width="24" alt="Avatar of IbnAbass1401"> IbnAbass1401
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IbnAbass1401">Copy rank badge</a><br/>
-			Abass A.
+			<a href="https://github.com/NathanielWatife">
+				<img src="https://avatars.githubusercontent.com/u/115878201?s=72&u=bfe6365f78f7294960d5a5dd5b0160ad68149526&v=4" width="24" alt="Avatar of NathanielWatife"> NathanielWatife
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NathanielWatife">Copy rank badge</a><br/>
+			Awosanmi Boluwatife Nathaniel
 		</td>
-		<td>No Company</td>
+		<td>@ibloovcore @oikusdatltd </td>
 		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>135</td>
+		<td>Lagos, Nigeria</td>
+		<td>143</td>
 	</tr>
 	<tr>
 		<td>298</td>
 		<td>
-			<a href="https://github.com/smartcloud2023">
-				<img src="https://avatars.githubusercontent.com/u/126778413?s=72&u=9e236b7d0b7dccb2ae5248ef95229c11f797420c&v=4" width="24" alt="Avatar of smartcloud2023"> smartcloud2023
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#smartcloud2023">Copy rank badge</a><br/>
-			SMART
+			<a href="https://github.com/nathanielnosa">
+				<img src="https://avatars.githubusercontent.com/u/52939265?s=72&u=1d07e1edf94e64c7a5caab9ad9d1a1ce37792775&v=4" width="24" alt="Avatar of nathanielnosa"> nathanielnosa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#nathanielnosa">Copy rank badge</a><br/>
+			Nathaniel Nosa
 		</td>
-		<td>Activedge Technologies </td>
-		<td>No Twitter Username</td>
-		<td>ActivEdge Technologies, 4b Utomi Aire Ave, Lekki Phase I, Lagos 106104, Lagos</td>
-		<td>134</td>
+		<td>@anchorsoftacademy.c </td>
+		<td><a href="https://twitter.com/nathanielnosa">nathanielnosa</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>142</td>
 	</tr>
 	<tr>
 		<td>299</td>
 		<td>
-			<a href="https://github.com/KaffyDevelops">
-				<img src="https://avatars.githubusercontent.com/u/64654420?s=72&u=8ebf8d8759c43a7172bf5667bda0dfd13a2c3cba&v=4" width="24" alt="Avatar of KaffyDevelops"> KaffyDevelops
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#KaffyDevelops">Copy rank badge</a><br/>
-			Kafayat Faniran
+			<a href="https://github.com/samglish">
+				<img src="https://avatars.githubusercontent.com/u/77502731?s=72&u=23c51bb489d85b0727e552225988a00e4c52c2e5&v=4" width="24" alt="Avatar of samglish"> samglish
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#samglish">Copy rank badge</a><br/>
+			BEIDI DINA SAMUEL
 		</td>
-		<td>Kaffy In Cloud Security<br/></td>
-		<td><a href="https://twitter.com/kaffyincloud">kaffyincloud</a></td>
-		<td>Lagos State</td>
-		<td>134</td>
+		<td>@samglish-inc  </td>
+		<td><a href="https://twitter.com/BeidiSamuel">BeidiSamuel</a></td>
+		<td>Nigeria, Yola</td>
+		<td>141</td>
 	</tr>
 	<tr>
 		<td>300</td>
 		<td>
-			<a href="https://github.com/RhymezxCode">
-				<img src="https://avatars.githubusercontent.com/u/20394557?s=72&u=2a740e980b183331e4067b5dd0b450e295a99a89&v=4" width="24" alt="Avatar of RhymezxCode"> RhymezxCode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RhymezxCode">Copy rank badge</a><br/>
-			Babajide Awodire Samuel
+			<a href="https://github.com/timothymayor">
+				<img src="https://avatars.githubusercontent.com/u/20861004?s=72&u=9f2a6653816513f3081686944ea4fe27f62d4a47&v=4" width="24" alt="Avatar of timothymayor"> timothymayor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#timothymayor">Copy rank badge</a><br/>
+			Timothy Mayor
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/rhymezx_code">rhymezx_code</a></td>
-		<td>Nigeria</td>
-		<td>133</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>141</td>
 	</tr>
 	<tr>
 		<td>301</td>
+		<td>
+			<a href="https://github.com/segunajibola">
+				<img src="https://avatars.githubusercontent.com/u/74687658?s=72&u=cccd067b54129d82100b5ca090d2c41b7e0ca906&v=4" width="24" alt="Avatar of segunajibola"> segunajibola
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#segunajibola">Copy rank badge</a><br/>
+			Segun Ajibola
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/iamsegunajibola">iamsegunajibola</a></td>
+		<td>Lagos, Nigeria. </td>
+		<td>139</td>
+	</tr>
+	<tr>
+		<td>302</td>
+		<td>
+			<a href="https://github.com/kehindeBankole">
+				<img src="https://avatars.githubusercontent.com/u/33335391?s=72&u=e13047afa0d6abee2471d2c5e2427d21a2f7f2cd&v=4" width="24" alt="Avatar of kehindeBankole"> kehindeBankole
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kehindeBankole">Copy rank badge</a><br/>
+			kehinde
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>lagos</td>
+		<td>139</td>
+	</tr>
+	<tr>
+		<td>303</td>
+		<td>
+			<a href="https://github.com/osiota10">
+				<img src="https://avatars.githubusercontent.com/u/73504914?s=72&u=e5a79d98fc1b5b7622c9f0df52151ab7cc9e1769&v=4" width="24" alt="Avatar of osiota10"> osiota10
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#osiota10">Copy rank badge</a><br/>
+			Osiota Samuel Obrozie
+		</td>
+		<td>@codehub-technologie  </td>
+		<td><a href="https://twitter.com/OsiotaO">OsiotaO</a></td>
+		<td>Asaba, Nigeria</td>
+		<td>139</td>
+	</tr>
+	<tr>
+		<td>304</td>
+		<td>
+			<a href="https://github.com/tomcyrus">
+				<img src="https://avatars.githubusercontent.com/u/29742632?s=72&u=1b83fdadfbf74fb77ec71291242f3296d92963e3&v=4" width="24" alt="Avatar of tomcyrus"> tomcyrus
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tomcyrus">Copy rank badge</a><br/>
+			Tomcyrus
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>139</td>
+	</tr>
+	<tr>
+		<td>305</td>
+		<td>
+			<a href="https://github.com/Curiouspaul1">
+				<img src="https://avatars.githubusercontent.com/u/45743339?s=72&u=05b803e6affc7a3d8ba13e3b6be62c983754e2db&v=4" width="24" alt="Avatar of Curiouspaul1"> Curiouspaul1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Curiouspaul1">Copy rank badge</a><br/>
+			Curious Paul
+		</td>
+		<td>Pied Piper </td>
+		<td><a href="https://twitter.com/Curiouspaul2">Curiouspaul2</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>139</td>
+	</tr>
+	<tr>
+		<td>306</td>
+		<td>
+			<a href="https://github.com/mojoblanco">
+				<img src="https://avatars.githubusercontent.com/u/4370375?s=72&u=a06f1a1baa5802601cda76aadb6c0110cd058a2b&v=4" width="24" alt="Avatar of mojoblanco"> mojoblanco
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mojoblanco">Copy rank badge</a><br/>
+			John Olawale
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/themojoblanco">themojoblanco</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>138</td>
+	</tr>
+	<tr>
+		<td>307</td>
+		<td>
+			<a href="https://github.com/S13G">
+				<img src="https://avatars.githubusercontent.com/u/69345599?s=72&u=f2ad82b5f0ed0410d921f48b9ed57ad450009d58&v=4" width="24" alt="Avatar of S13G"> S13G
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#S13G">Copy rank badge</a><br/>
+			S13G
+		</td>
+		<td>Ayflix0@gmail.com </td>
+		<td><a href="https://twitter.com/NedSieg">NedSieg</a></td>
+		<td>Nigeria</td>
+		<td>138</td>
+	</tr>
+	<tr>
+		<td>308</td>
+		<td>
+			<a href="https://github.com/davepartner">
+				<img src="https://avatars.githubusercontent.com/u/1010556?s=72&u=618b90dd0a78e2a315d5dce26b2d47fd682e6eb3&v=4" width="24" alt="Avatar of davepartner"> davepartner
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#davepartner">Copy rank badge</a><br/>
+			Dave
+		</td>
+		<td>Braintemple </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>137</td>
+	</tr>
+	<tr>
+		<td>309</td>
 		<td>
 			<a href="https://github.com/jalasem">
 				<img src="https://avatars.githubusercontent.com/u/7319749?s=72&u=dfa536a155af9ba40f3b17d32053e0031aace498&v=4" width="24" alt="Avatar of jalasem"> jalasem
@@ -4020,59 +4124,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>133</td>
 	</tr>
 	<tr>
-		<td>302</td>
+		<td>310</td>
 		<td>
-			<a href="https://github.com/seunayolu">
-				<img src="https://avatars.githubusercontent.com/u/125929672?s=72&u=e4be520d59bb984842736ff5457100127449b34e&v=4" width="24" alt="Avatar of seunayolu"> seunayolu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#seunayolu">Copy rank badge</a><br/>
-			Oluwaseun Alausa
+			<a href="https://github.com/smartcloud2023">
+				<img src="https://avatars.githubusercontent.com/u/126778413?s=72&u=9e236b7d0b7dccb2ae5248ef95229c11f797420c&v=4" width="24" alt="Avatar of smartcloud2023"> smartcloud2023
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#smartcloud2023">Copy rank badge</a><br/>
+			SMART
 		</td>
-		<td>No Company</td>
+		<td>Activedge Technologies </td>
 		<td>No Twitter Username</td>
-		<td>Nigeria</td>
+		<td>ActivEdge Technologies, 4b Utomi Aire Ave, Lekki Phase I, Lagos 106104, Lagos</td>
 		<td>133</td>
 	</tr>
 	<tr>
-		<td>303</td>
-		<td>
-			<a href="https://github.com/codewithesinwo">
-				<img src="https://avatars.githubusercontent.com/u/209627443?s=72&u=1d7f257ad89bb1a7235dfcc63e846f5481d366a3&v=4" width="24" alt="Avatar of codewithesinwo"> codewithesinwo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codewithesinwo">Copy rank badge</a><br/>
-			ABASIUBONG ESINWO 
-		</td>
-		<td>Florintech Computer Collage </td>
-		<td><a href="https://twitter.com/codewithesinwo">codewithesinwo</a></td>
-		<td>NIGERIA</td>
-		<td>132</td>
-	</tr>
-	<tr>
-		<td>304</td>
-		<td>
-			<a href="https://github.com/timothymayor">
-				<img src="https://avatars.githubusercontent.com/u/20861004?s=72&u=9f2a6653816513f3081686944ea4fe27f62d4a47&v=4" width="24" alt="Avatar of timothymayor"> timothymayor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#timothymayor">Copy rank badge</a><br/>
-			Timothy Mayor
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>131</td>
-	</tr>
-	<tr>
-		<td>305</td>
-		<td>
-			<a href="https://github.com/PiusLucky">
-				<img src="https://avatars.githubusercontent.com/u/32282934?s=72&u=fe57fef74bb6c1e70b40fc9a0aaf2a0b0601e2f2&v=4" width="24" alt="Avatar of PiusLucky"> PiusLucky
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PiusLucky">Copy rank badge</a><br/>
-			Pius Lucky
-		</td>
-		<td>@sassify-crypto  </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>130</td>
-	</tr>
-	<tr>
-		<td>306</td>
+		<td>311</td>
 		<td>
 			<a href="https://github.com/tobisamcode">
 				<img src="https://avatars.githubusercontent.com/u/70437868?s=72&u=5b4301f6c25bee779529b180d05521addd59f559&v=4" width="24" alt="Avatar of tobisamcode"> tobisamcode
@@ -4082,72 +4147,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/tobisam100">tobisam100</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>130</td>
-	</tr>
-	<tr>
-		<td>307</td>
-		<td>
-			<a href="https://github.com/ammezie">
-				<img src="https://avatars.githubusercontent.com/u/6279134?s=72&u=4c2034edae05dc0b1379218fd1bb113da495456b&v=4" width="24" alt="Avatar of ammezie"> ammezie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ammezie">Copy rank badge</a><br/>
-			Chimezie Enyinnaya
-		</td>
-		<td>Mezie Labs </td>
-		<td><a href="https://twitter.com/ammezie_">ammezie_</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>129</td>
-	</tr>
-	<tr>
-		<td>308</td>
-		<td>
-			<a href="https://github.com/vermilion4">
-				<img src="https://avatars.githubusercontent.com/u/49479307?s=72&u=3f7f4765036ff9fb49b84f17c5863b8f6a0cb748&v=4" width="24" alt="Avatar of vermilion4"> vermilion4
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vermilion4">Copy rank badge</a><br/>
-			Adaeze Ndupu 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/what_is_a_swat">what_is_a_swat</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>129</td>
-	</tr>
-	<tr>
-		<td>309</td>
-		<td>
-			<a href="https://github.com/blyncnov">
-				<img src="https://avatars.githubusercontent.com/u/66668114?s=72&u=e352960f1e54aeb91068abdada555dd236ee98f6&v=4" width="24" alt="Avatar of blyncnov"> blyncnov
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#blyncnov">Copy rank badge</a><br/>
-			Taiwo "Jeremy" Boluwatife
-		</td>
-		<td>Jeremytechie  </td>
-		<td><a href="https://twitter.com/jeremytechie">jeremytechie</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>127</td>
-	</tr>
-	<tr>
-		<td>310</td>
-		<td>
-			<a href="https://github.com/Ochuwa-sophie">
-				<img src="https://avatars.githubusercontent.com/u/25169298?s=72&u=1a1f35caa988bc120f6f461e295b98342a915deb&v=4" width="24" alt="Avatar of Ochuwa-sophie"> Ochuwa-sophie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ochuwa-sophie">Copy rank badge</a><br/>
-			Sophie Obomighie
-		</td>
-		<td>Jaffa Technologies </td>
-		<td><a href="https://twitter.com/obomighiesophie">obomighiesophie</a></td>
-		<td>FCT, Nigeria</td>
-		<td>127</td>
-	</tr>
-	<tr>
-		<td>311</td>
-		<td>
-			<a href="https://github.com/wiztemple">
-				<img src="https://avatars.githubusercontent.com/u/25081005?s=72&u=efa36efcc382444e0ccb4333b64d9ba8b95d6585&v=4" width="24" alt="Avatar of wiztemple"> wiztemple
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#wiztemple">Copy rank badge</a><br/>
-			Sullivan Wisdom
-		</td>
-		<td>@univelcity @gitstarthq  </td>
-		<td><a href="https://twitter.com/_wizsullivan">_wizsullivan</a></td>
-		<td>Lagos</td>
-		<td>125</td>
+		<td>133</td>
 	</tr>
 	<tr>
 		<td>312</td>
@@ -4160,36 +4160,101 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>125</td>
+		<td>133</td>
 	</tr>
 	<tr>
 		<td>313</td>
 		<td>
-			<a href="https://github.com/dapoadedire">
-				<img src="https://avatars.githubusercontent.com/u/95668340?s=72&u=74e9ec06e7901d1fa81ad4a971a3a10f21c7ec3c&v=4" width="24" alt="Avatar of dapoadedire"> dapoadedire
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dapoadedire">Copy rank badge</a><br/>
-			No Name
+			<a href="https://github.com/KaffyDevelops">
+				<img src="https://avatars.githubusercontent.com/u/64654420?s=72&u=8ebf8d8759c43a7172bf5667bda0dfd13a2c3cba&v=4" width="24" alt="Avatar of KaffyDevelops"> KaffyDevelops
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#KaffyDevelops">Copy rank badge</a><br/>
+			Kafayat Faniran
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/dapo_adedire">dapo_adedire</a></td>
-		<td>Nigeria</td>
-		<td>124</td>
+		<td>Kaffy In Cloud Security<br/></td>
+		<td><a href="https://twitter.com/kaffyincloud">kaffyincloud</a></td>
+		<td>Lagos State</td>
+		<td>133</td>
 	</tr>
 	<tr>
 		<td>314</td>
 		<td>
-			<a href="https://github.com/ioedeveloper">
-				<img src="https://avatars.githubusercontent.com/u/23282059?s=72&u=687d81b94f5ca6330692a6bf07f5f42f5d8cae5c&v=4" width="24" alt="Avatar of ioedeveloper"> ioedeveloper
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ioedeveloper">Copy rank badge</a><br/>
-			David Disu
+			<a href="https://github.com/HENRYKC24">
+				<img src="https://avatars.githubusercontent.com/u/45668340?s=72&u=ebb37f7777c9a2eae10d5cb78b9cf49f193c29e3&v=4" width="24" alt="Avatar of HENRYKC24"> HENRYKC24
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#HENRYKC24">Copy rank badge</a><br/>
+			Henry KC
 		</td>
-		<td>@ethereum </td>
-		<td><a href="https://twitter.com/ioedeveloper">ioedeveloper</a></td>
-		<td>Nigeria</td>
-		<td>122</td>
+		<td>Miingl Inc., United States<br/></td>
+		<td><a href="https://twitter.com/henrykc24">henrykc24</a></td>
+		<td>Enugu State, Nigeria</td>
+		<td>132</td>
 	</tr>
 	<tr>
 		<td>315</td>
+		<td>
+			<a href="https://github.com/blyncnov">
+				<img src="https://avatars.githubusercontent.com/u/66668114?s=72&u=e352960f1e54aeb91068abdada555dd236ee98f6&v=4" width="24" alt="Avatar of blyncnov"> blyncnov
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#blyncnov">Copy rank badge</a><br/>
+			Taiwo "Jeremy" Boluwatife
+		</td>
+		<td>Jeremytechie  </td>
+		<td><a href="https://twitter.com/jeremytechie">jeremytechie</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>129</td>
+	</tr>
+	<tr>
+		<td>316</td>
+		<td>
+			<a href="https://github.com/myckhel">
+				<img src="https://avatars.githubusercontent.com/u/34090541?s=72&u=93c8f7f9ad525e8d21eac94e439068eb40f989b8&v=4" width="24" alt="Avatar of myckhel"> myckhel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#myckhel">Copy rank badge</a><br/>
+			Michael Ishola
+		</td>
+		<td>@sawport </td>
+		<td><a href="https://twitter.com/myckhelz">myckhelz</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>128</td>
+	</tr>
+	<tr>
+		<td>317</td>
+		<td>
+			<a href="https://github.com/paularah">
+				<img src="https://avatars.githubusercontent.com/u/37967706?s=72&u=165f012f229ef2a2745a503b8cd05e2dacaa5bcd&v=4" width="24" alt="Avatar of paularah"> paularah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#paularah">Copy rank badge</a><br/>
+			Paul Arah
+		</td>
+		<td>Isovalent </td>
+		<td><a href="https://twitter.com/arahpaul">arahpaul</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>127</td>
+	</tr>
+	<tr>
+		<td>318</td>
+		<td>
+			<a href="https://github.com/Ochuwa-sophie">
+				<img src="https://avatars.githubusercontent.com/u/25169298?s=72&u=1a1f35caa988bc120f6f461e295b98342a915deb&v=4" width="24" alt="Avatar of Ochuwa-sophie"> Ochuwa-sophie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ochuwa-sophie">Copy rank badge</a><br/>
+			Sophie Obomighie
+		</td>
+		<td>Jaffa Technologies </td>
+		<td><a href="https://twitter.com/obomighiesophie">obomighiesophie</a></td>
+		<td>FCT, Nigeria</td>
+		<td>127</td>
+	</tr>
+	<tr>
+		<td>319</td>
+		<td>
+			<a href="https://github.com/theoafactor">
+				<img src="https://avatars.githubusercontent.com/u/13960537?s=72&u=91933d45cbf86209a803574b6bddaffdd254637c&v=4" width="24" alt="Avatar of theoafactor"> theoafactor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#theoafactor">Copy rank badge</a><br/>
+			Olu Adeyemo
+		</td>
+		<td>Cyclobold </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>127</td>
+	</tr>
+	<tr>
+		<td>320</td>
 		<td>
 			<a href="https://github.com/aagbotemi">
 				<img src="https://avatars.githubusercontent.com/u/63763418?s=72&u=1ac78a70b66931e74f8d7f2b763ff50cfb0523af&v=4" width="24" alt="Avatar of aagbotemi"> aagbotemi
@@ -4199,36 +4264,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/_abiodunAwoyemi">_abiodunAwoyemi</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>122</td>
+		<td>125</td>
 	</tr>
 	<tr>
-		<td>316</td>
-		<td>
-			<a href="https://github.com/markessien">
-				<img src="https://avatars.githubusercontent.com/u/373021?s=72&u=f763c90be591b57ade330c65793e9fed41c3557e&v=4" width="24" alt="Avatar of markessien"> markessien
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#markessien">Copy rank badge</a><br/>
-			Mark Essien
-		</td>
-		<td>Hng </td>
-		<td><a href="https://twitter.com/markessien">markessien</a></td>
-		<td>Nigeria and Germany</td>
-		<td>121</td>
-	</tr>
-	<tr>
-		<td>317</td>
-		<td>
-			<a href="https://github.com/myquery">
-				<img src="https://avatars.githubusercontent.com/u/349462?s=72&u=6aa537d20bfc94f7c05b83fc09cdd87b30093120&v=4" width="24" alt="Avatar of myquery"> myquery
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#myquery">Copy rank badge</a><br/>
-			Ibe Arua
-		</td>
-		<td>Astan Technologies Nigeria Limited<br/></td>
-		<td><a href="https://twitter.com/ibearua">ibearua</a></td>
-		<td>Lagos</td>
-		<td>119</td>
-	</tr>
-	<tr>
-		<td>318</td>
+		<td>321</td>
 		<td>
 			<a href="https://github.com/stephenjude">
 				<img src="https://avatars.githubusercontent.com/u/31182887?s=72&u=e7def2d51af6b454eaa8b72f337001274437ef17&v=4" width="24" alt="Avatar of stephenjude"> stephenjude
@@ -4238,49 +4277,101 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/stephenjude_">stephenjude_</a></td>
 		<td>Abuja, Nigeria</td>
-		<td>118</td>
-	</tr>
-	<tr>
-		<td>319</td>
-		<td>
-			<a href="https://github.com/OgbuEsther">
-				<img src="https://avatars.githubusercontent.com/u/114070834?s=72&u=5917c82b9cd059b917376fc569272c21984a107e&v=4" width="24" alt="Avatar of OgbuEsther"> OgbuEsther
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OgbuEsther">Copy rank badge</a><br/>
-			Esther Uzoma Ogbu
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos.</td>
-		<td>118</td>
-	</tr>
-	<tr>
-		<td>320</td>
-		<td>
-			<a href="https://github.com/NobleOsinachi">
-				<img src="https://avatars.githubusercontent.com/u/56831744?s=72&u=c665dc51275f7e9c9fb4d3101669ee24bdc38a0c&v=4" width="24" alt="Avatar of NobleOsinachi"> NobleOsinachi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NobleOsinachi">Copy rank badge</a><br/>
-			Noble Osinachi
-		</td>
-		<td>@elbonconcepts  </td>
-		<td><a href="https://twitter.com/NobleOsinachi">NobleOsinachi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>117</td>
-	</tr>
-	<tr>
-		<td>321</td>
-		<td>
-			<a href="https://github.com/Timi-Leyin">
-				<img src="https://avatars.githubusercontent.com/u/67488936?s=72&u=d19fb61a48a85c0376350d8fa533243faeb88352&v=4" width="24" alt="Avatar of Timi-Leyin"> Timi-Leyin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timi-Leyin">Copy rank badge</a><br/>
-			Timileyin Oyelekan
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/originalTimi">originalTimi</a></td>
-		<td>Nigeria</td>
-		<td>117</td>
+		<td>123</td>
 	</tr>
 	<tr>
 		<td>322</td>
+		<td>
+			<a href="https://github.com/solomonmarvel97">
+				<img src="https://avatars.githubusercontent.com/u/35879689?s=72&u=9f3121c87e4c2dee32addd31679252dc1fc064e9&v=4" width="24" alt="Avatar of solomonmarvel97"> solomonmarvel97
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#solomonmarvel97">Copy rank badge</a><br/>
+			Marvelous Solomon
+		</td>
+		<td>@the-boltcliq-compan </td>
+		<td><a href="https://twitter.com/marvmargic">marvmargic</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>122</td>
+	</tr>
+	<tr>
+		<td>323</td>
+		<td>
+			<a href="https://github.com/codewithesinwo">
+				<img src="https://avatars.githubusercontent.com/u/209627443?s=72&u=1d7f257ad89bb1a7235dfcc63e846f5481d366a3&v=4" width="24" alt="Avatar of codewithesinwo"> codewithesinwo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codewithesinwo">Copy rank badge</a><br/>
+			ABASIUBONG ESINWO 
+		</td>
+		<td>Florintech Computer Collage </td>
+		<td><a href="https://twitter.com/codewithesinwo">codewithesinwo</a></td>
+		<td>NIGERIA</td>
+		<td>121</td>
+	</tr>
+	<tr>
+		<td>324</td>
+		<td>
+			<a href="https://github.com/ioedeveloper">
+				<img src="https://avatars.githubusercontent.com/u/23282059?s=72&u=687d81b94f5ca6330692a6bf07f5f42f5d8cae5c&v=4" width="24" alt="Avatar of ioedeveloper"> ioedeveloper
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ioedeveloper">Copy rank badge</a><br/>
+			David Disu
+		</td>
+		<td>@ethereum </td>
+		<td><a href="https://twitter.com/ioedeveloper">ioedeveloper</a></td>
+		<td>Nigeria</td>
+		<td>119</td>
+	</tr>
+	<tr>
+		<td>325</td>
+		<td>
+			<a href="https://github.com/Elvis10ten">
+				<img src="https://avatars.githubusercontent.com/u/4107815?s=72&u=cc6cf9d528dae16321aeb6164cba4d85d65fd3a4&v=4" width="24" alt="Avatar of Elvis10ten"> Elvis10ten
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Elvis10ten">Copy rank badge</a><br/>
+			Elvis Chidera
+		</td>
+		<td>@dotlearn </td>
+		<td><a href="https://twitter.com/elvisnchidera">elvisnchidera</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>119</td>
+	</tr>
+	<tr>
+		<td>326</td>
+		<td>
+			<a href="https://github.com/Errytagedesign">
+				<img src="https://avatars.githubusercontent.com/u/79514299?s=72&u=d3cddefda570cda014c27f552f2fb628ac6fead4&v=4" width="24" alt="Avatar of Errytagedesign"> Errytagedesign
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Errytagedesign">Copy rank badge</a><br/>
+			Sodeeq Olaide Awoyemi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/errytage">errytage</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>119</td>
+	</tr>
+	<tr>
+		<td>327</td>
+		<td>
+			<a href="https://github.com/timigod">
+				<img src="https://avatars.githubusercontent.com/u/8492819?s=72&u=0ad0da3b9b32cf17440583306e0db6ec573d12be&v=4" width="24" alt="Avatar of timigod"> timigod
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#timigod">Copy rank badge</a><br/>
+			Timi Ajiboye
+		</td>
+		<td>@buycoinsafrica @backdrop-photo </td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>118</td>
+	</tr>
+	<tr>
+		<td>328</td>
+		<td>
+			<a href="https://github.com/andreyscott">
+				<img src="https://avatars.githubusercontent.com/u/62455784?s=72&u=75dd798e1d669931e16c8e42beea5040a76c9c02&v=4" width="24" alt="Avatar of andreyscott"> andreyscott
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#andreyscott">Copy rank badge</a><br/>
+			Andrew Irorere
+		</td>
+		<td>Remote </td>
+		<td><a href="https://twitter.com/Andreyscott247">Andreyscott247</a></td>
+		<td>Lagos</td>
+		<td>116</td>
+	</tr>
+	<tr>
+		<td>329</td>
 		<td>
 			<a href="https://github.com/judeiwuji">
 				<img src="https://avatars.githubusercontent.com/u/105007942?s=72&u=858218a9d09ce297eeaf86ad765777ff36549010&v=4" width="24" alt="Avatar of judeiwuji"> judeiwuji
@@ -4293,111 +4384,111 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>116</td>
 	</tr>
 	<tr>
-		<td>323</td>
+		<td>330</td>
 		<td>
-			<a href="https://github.com/abdulsamadayoade">
-				<img src="https://avatars.githubusercontent.com/u/66149753?s=72&v=4" width="24" alt="Avatar of abdulsamadayoade"> abdulsamadayoade
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abdulsamadayoade">Copy rank badge</a><br/>
-			AbdulSamad Ayoade
+			<a href="https://github.com/myquery">
+				<img src="https://avatars.githubusercontent.com/u/349462?s=72&u=6aa537d20bfc94f7c05b83fc09cdd87b30093120&v=4" width="24" alt="Avatar of myquery"> myquery
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#myquery">Copy rank badge</a><br/>
+			Ibe Arua
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/abdullllsamad">abdullllsamad</a></td>
-		<td>Nigeria</td>
-		<td>116</td>
-	</tr>
-	<tr>
-		<td>324</td>
-		<td>
-			<a href="https://github.com/timigod">
-				<img src="https://avatars.githubusercontent.com/u/8492819?s=72&u=0ad0da3b9b32cf17440583306e0db6ec573d12be&v=4" width="24" alt="Avatar of timigod"> timigod
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#timigod">Copy rank badge</a><br/>
-			Timi Ajiboye
-		</td>
-		<td>@buycoinsafrica @backdrop-photo </td>
-		<td>No Twitter Username</td>
+		<td>Astan Technologies Nigeria Limited<br/></td>
+		<td><a href="https://twitter.com/ibearua">ibearua</a></td>
 		<td>Lagos</td>
-		<td>113</td>
+		<td>115</td>
 	</tr>
 	<tr>
-		<td>325</td>
+		<td>331</td>
 		<td>
-			<a href="https://github.com/kayprogrammer">
-				<img src="https://avatars.githubusercontent.com/u/70513168?s=72&u=972742587eac06fe4e2321860ab0b2d07f785a2a&v=4" width="24" alt="Avatar of kayprogrammer"> kayprogrammer
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kayprogrammer">Copy rank badge</a><br/>
-			Kenechi Ifeanyi
+			<a href="https://github.com/dha-stix">
+				<img src="https://avatars.githubusercontent.com/u/67129211?s=72&u=916ca97a6a0311ecb718d654d74e773dcdc95dd8&v=4" width="24" alt="Avatar of dha-stix"> dha-stix
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dha-stix">Copy rank badge</a><br/>
+			David Asaolu
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/KenechiIfeanyi">KenechiIfeanyi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>113</td>
-	</tr>
-	<tr>
-		<td>326</td>
-		<td>
-			<a href="https://github.com/Elvis10ten">
-				<img src="https://avatars.githubusercontent.com/u/4107815?s=72&u=cc6cf9d528dae16321aeb6164cba4d85d65fd3a4&v=4" width="24" alt="Avatar of Elvis10ten"> Elvis10ten
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Elvis10ten">Copy rank badge</a><br/>
-			Elvis Chidera
-		</td>
-		<td>@dotlearn </td>
-		<td><a href="https://twitter.com/elvisnchidera">elvisnchidera</a></td>
+		<td>Software Engineer And Technical<br/>Writer<br/></td>
+		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
 		<td>112</td>
 	</tr>
 	<tr>
-		<td>327</td>
+		<td>332</td>
 		<td>
-			<a href="https://github.com/Grandbusta">
-				<img src="https://avatars.githubusercontent.com/u/58105742?s=72&u=473d67f6ab9ca7595f9d35bccd19194814bdb576&v=4" width="24" alt="Avatar of Grandbusta"> Grandbusta
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Grandbusta">Copy rank badge</a><br/>
-			Olaifa Boluwatife
+			<a href="https://github.com/vermilion4">
+				<img src="https://avatars.githubusercontent.com/u/49479307?s=72&u=3f7f4765036ff9fb49b84f17c5863b8f6a0cb748&v=4" width="24" alt="Avatar of vermilion4"> vermilion4
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vermilion4">Copy rank badge</a><br/>
+			Adaeze Ndupu 
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/grandbusta">grandbusta</a></td>
-		<td>Nigeria</td>
-		<td>112</td>
-	</tr>
-	<tr>
-		<td>328</td>
-		<td>
-			<a href="https://github.com/paularah">
-				<img src="https://avatars.githubusercontent.com/u/37967706?s=72&u=165f012f229ef2a2745a503b8cd05e2dacaa5bcd&v=4" width="24" alt="Avatar of paularah"> paularah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#paularah">Copy rank badge</a><br/>
-			Paul Arah
-		</td>
-		<td>Isovalent </td>
-		<td><a href="https://twitter.com/arahpaul">arahpaul</a></td>
+		<td><a href="https://twitter.com/what_is_a_swat">what_is_a_swat</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>111</td>
 	</tr>
 	<tr>
-		<td>329</td>
+		<td>333</td>
 		<td>
-			<a href="https://github.com/Yourmix0x">
-				<img src="https://avatars.githubusercontent.com/u/113351277?s=72&u=100aa8a16951070412bc6c35de00fe1dfd3ce893&v=4" width="24" alt="Avatar of Yourmix0x"> Yourmix0x
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yourmix0x">Copy rank badge</a><br/>
-			Michael Victor
+			<a href="https://github.com/markessien">
+				<img src="https://avatars.githubusercontent.com/u/373021?s=72&u=f763c90be591b57ade330c65793e9fed41c3557e&v=4" width="24" alt="Avatar of markessien"> markessien
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#markessien">Copy rank badge</a><br/>
+			Mark Essien
 		</td>
-		<td>@nexora-hq </td>
-		<td><a href="https://twitter.com/Yourmix0x">Yourmix0x</a></td>
-		<td>Nigeria</td>
+		<td>Hng </td>
+		<td><a href="https://twitter.com/markessien">markessien</a></td>
+		<td>Nigeria and Germany</td>
 		<td>110</td>
 	</tr>
 	<tr>
-		<td>330</td>
+		<td>334</td>
 		<td>
-			<a href="https://github.com/Jamilamasa">
-				<img src="https://avatars.githubusercontent.com/u/95282243?s=72&u=45028dcb63f4b261203119f3d3aa245960fb2416&v=4" width="24" alt="Avatar of Jamilamasa"> Jamilamasa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Jamilamasa">Copy rank badge</a><br/>
-			Jamil
+			<a href="https://github.com/DanielMabadeje">
+				<img src="https://avatars.githubusercontent.com/u/44170956?s=72&u=62ef0b722771366f9f689ca018699af8bcafc764&v=4" width="24" alt="Avatar of DanielMabadeje"> DanielMabadeje
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DanielMabadeje">Copy rank badge</a><br/>
+			Daniel Mabadeje
+		</td>
+		<td>@phptalks </td>
+		<td><a href="https://twitter.com/mabadejedaniel1">mabadejedaniel1</a></td>
+		<td>Uyo, Nigeria</td>
+		<td>110</td>
+	</tr>
+	<tr>
+		<td>335</td>
+		<td>
+			<a href="https://github.com/tobitech">
+				<img src="https://avatars.githubusercontent.com/u/8595853?s=72&u=74db09d1e24199e482f2c1596bc4587c39a3bc7b&v=4" width="24" alt="Avatar of tobitech"> tobitech
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tobitech">Copy rank badge</a><br/>
+			Tobi Omotayo
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Jamilamasa">Jamilamasa</a></td>
-		<td>Lagos Nigeria</td>
+		<td><a href="https://twitter.com/tobitech">tobitech</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>110</td>
+	</tr>
+	<tr>
+		<td>336</td>
+		<td>
+			<a href="https://github.com/Daniel-16">
+				<img src="https://avatars.githubusercontent.com/u/52180799?s=72&u=2ccffca6048858d6d05109d7063237e4c13c8d68&v=4" width="24" alt="Avatar of Daniel-16"> Daniel-16
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Daniel-16">Copy rank badge</a><br/>
+			Daniel Toba
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/danieltoba_">danieltoba_</a></td>
+		<td>Nigeria</td>
 		<td>109</td>
 	</tr>
 	<tr>
-		<td>331</td>
+		<td>337</td>
+		<td>
+			<a href="https://github.com/Tomilola-ng">
+				<img src="https://avatars.githubusercontent.com/u/93817917?s=72&u=537a9104fa03e67b6c21b202d79f541abc8cb37f&v=4" width="24" alt="Avatar of Tomilola-ng"> Tomilola-ng
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tomilola-ng">Copy rank badge</a><br/>
+			Tomilola Oluwafemi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/tomilola_ng">tomilola_ng</a></td>
+		<td>Nigeria </td>
+		<td>109</td>
+	</tr>
+	<tr>
+		<td>338</td>
 		<td>
 			<a href="https://github.com/ezege895">
 				<img src="https://avatars.githubusercontent.com/u/113116258?s=72&u=0888f0b44de2430721ec4ea18cb61685960f6454&v=4" width="24" alt="Avatar of ezege895"> ezege895
@@ -4410,85 +4501,98 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>109</td>
 	</tr>
 	<tr>
-		<td>332</td>
+		<td>339</td>
 		<td>
-			<a href="https://github.com/inidaname">
-				<img src="https://avatars.githubusercontent.com/u/5090590?s=72&u=5494a5d3d659a6815d46c9ad50e069cf7f06ed91&v=4" width="24" alt="Avatar of inidaname"> inidaname
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#inidaname">Copy rank badge</a><br/>
-			Hassan Sani
+			<a href="https://github.com/adesikiru">
+				<img src="https://avatars.githubusercontent.com/u/77970450?s=72&u=255124b7f45c3fcb214d4bc440c1d4bcbbd4dca9&v=4" width="24" alt="Avatar of adesikiru"> adesikiru
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adesikiru">Copy rank badge</a><br/>
+			Sikiru Ademola
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/inidaname">inidaname</a></td>
-		<td>Abuja, Nigeria</td>
+		<td>Front-end Developer Africatrainovation Consulting<br/></td>
+		<td><a href="https://twitter.com/_adesikiru">_adesikiru</a></td>
+		<td>Lagos, Nigeria.</td>
 		<td>108</td>
 	</tr>
 	<tr>
-		<td>333</td>
+		<td>340</td>
 		<td>
-			<a href="https://github.com/Simplyvoda">
-				<img src="https://avatars.githubusercontent.com/u/99282239?s=72&u=7eaee45759940233232623502ac1b2ef9f1caaac&v=4" width="24" alt="Avatar of Simplyvoda"> Simplyvoda
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Simplyvoda">Copy rank badge</a><br/>
-			Vodina  Efem
+			<a href="https://github.com/ginika-chinonso">
+				<img src="https://avatars.githubusercontent.com/u/30329696?s=72&u=0f30d646741025fa18cde2308ab3cc0d55d05168&v=4" width="24" alt="Avatar of ginika-chinonso"> ginika-chinonso
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ginika-chinonso">Copy rank badge</a><br/>
+			Ginika Chinonso
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/only1franchesco">only1franchesco</a></td>
+		<td>Nigeria</td>
+		<td>107</td>
+	</tr>
+	<tr>
+		<td>341</td>
+		<td>
+			<a href="https://github.com/Jamilamasa">
+				<img src="https://avatars.githubusercontent.com/u/95282243?s=72&u=45028dcb63f4b261203119f3d3aa245960fb2416&v=4" width="24" alt="Avatar of Jamilamasa"> Jamilamasa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Jamilamasa">Copy rank badge</a><br/>
+			Jamil
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Jamilamasa">Jamilamasa</a></td>
 		<td>Lagos Nigeria</td>
-		<td>108</td>
+		<td>107</td>
 	</tr>
 	<tr>
-		<td>334</td>
+		<td>342</td>
 		<td>
-			<a href="https://github.com/JasperEssien2">
-				<img src="https://avatars.githubusercontent.com/u/24453401?s=72&v=4" width="24" alt="Avatar of JasperEssien2"> JasperEssien2
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JasperEssien2">Copy rank badge</a><br/>
-			JasperEssien
+			<a href="https://github.com/chukaibejih">
+				<img src="https://avatars.githubusercontent.com/u/29266211?s=72&u=2366a4395a444b1a7fbd05b7c97d66a48fbe8a48&v=4" width="24" alt="Avatar of chukaibejih"> chukaibejih
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chukaibejih">Copy rank badge</a><br/>
+			Chukwuka Ibejih
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/EssienJasper">EssienJasper</a></td>
-		<td>Port Harcourt, Nigeria</td>
+		<td><a href="https://twitter.com/_ibejih">_ibejih</a></td>
+		<td>Lagos, Nigeria </td>
+		<td>107</td>
+	</tr>
+	<tr>
+		<td>343</td>
+		<td>
+			<a href="https://github.com/Giddy-chordz">
+				<img src="https://avatars.githubusercontent.com/u/110996022?s=72&u=da1b7388a69beebd2b101a06e600d4b4294da09e&v=4" width="24" alt="Avatar of Giddy-chordz"> Giddy-chordz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Giddy-chordz">Copy rank badge</a><br/>
+			Oyegbami Gideon Akinpelumi
+		</td>
+		<td>Eon Tech </td>
+		<td><a href="https://twitter.com/GideonAkinpelu1">GideonAkinpelu1</a></td>
+		<td>Ogun state Nigeria </td>
 		<td>106</td>
 	</tr>
 	<tr>
-		<td>335</td>
+		<td>344</td>
 		<td>
-			<a href="https://github.com/iTranscend">
-				<img src="https://avatars.githubusercontent.com/u/24459595?s=72&u=2cefa6ec59e7a9b60ff39e1fce93ce1a3756ab6f&v=4" width="24" alt="Avatar of iTranscend"> iTranscend
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iTranscend">Copy rank badge</a><br/>
-			Femi Bankole
+			<a href="https://github.com/seunayolu">
+				<img src="https://avatars.githubusercontent.com/u/125929672?s=72&u=e4be520d59bb984842736ff5457100127449b34e&v=4" width="24" alt="Avatar of seunayolu"> seunayolu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#seunayolu">Copy rank badge</a><br/>
+			Oluwaseun Alausa
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/i__transcend">i__transcend</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>106</td>
+	</tr>
+	<tr>
+		<td>345</td>
+		<td>
+			<a href="https://github.com/Lordwill1">
+				<img src="https://avatars.githubusercontent.com/u/105258746?s=72&u=3d6bd11bcb56fca96d7f494c55c9cdf168b85ed1&v=4" width="24" alt="Avatar of Lordwill1"> Lordwill1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Lordwill1">Copy rank badge</a><br/>
+			Godswill Kalu (Lordwill)
+		</td>
+		<td>Silicon Africa </td>
+		<td><a href="https://twitter.com/IamLordwill">IamLordwill</a></td>
+		<td>Abuja</td>
 		<td>105</td>
 	</tr>
 	<tr>
-		<td>336</td>
-		<td>
-			<a href="https://github.com/Tomilola-ng">
-				<img src="https://avatars.githubusercontent.com/u/93817917?s=72&u=537a9104fa03e67b6c21b202d79f541abc8cb37f&v=4" width="24" alt="Avatar of Tomilola-ng"> Tomilola-ng
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tomilola-ng">Copy rank badge</a><br/>
-			Tomilola Oluwafemi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/tomilola_ng">tomilola_ng</a></td>
-		<td>Nigeria </td>
-		<td>105</td>
-	</tr>
-	<tr>
-		<td>337</td>
-		<td>
-			<a href="https://github.com/Errytagedesign">
-				<img src="https://avatars.githubusercontent.com/u/79514299?s=72&u=d3cddefda570cda014c27f552f2fb628ac6fead4&v=4" width="24" alt="Avatar of Errytagedesign"> Errytagedesign
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Errytagedesign">Copy rank badge</a><br/>
-			Sodeeq Olaide Awoyemi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/errytage">errytage</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>105</td>
-	</tr>
-	<tr>
-		<td>338</td>
+		<td>346</td>
 		<td>
 			<a href="https://github.com/thenaijacarguy">
 				<img src="https://avatars.githubusercontent.com/u/100445540?s=72&v=4" width="24" alt="Avatar of thenaijacarguy"> thenaijacarguy
@@ -4501,121 +4605,17 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>105</td>
 	</tr>
 	<tr>
-		<td>339</td>
-		<td>
-			<a href="https://github.com/AhmadTigress">
-				<img src="https://avatars.githubusercontent.com/u/139285648?s=72&u=923a940d2deb6702f2f1e30e810a520cec615655&v=4" width="24" alt="Avatar of AhmadTigress"> AhmadTigress
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AhmadTigress">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/AhmadTigress">AhmadTigress</a></td>
-		<td>Nigeria</td>
-		<td>103</td>
-	</tr>
-	<tr>
-		<td>340</td>
-		<td>
-			<a href="https://github.com/cscoderr">
-				<img src="https://avatars.githubusercontent.com/u/51103897?s=72&u=c9bda54fba3f719453171da09feed2266017b9f7&v=4" width="24" alt="Avatar of cscoderr"> cscoderr
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cscoderr">Copy rank badge</a><br/>
-			Tomiwa Idowu
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/cscoderr">cscoderr</a></td>
-		<td>Nigeria</td>
-		<td>103</td>
-	</tr>
-	<tr>
-		<td>341</td>
-		<td>
-			<a href="https://github.com/thekingslee">
-				<img src="https://avatars.githubusercontent.com/u/55883854?s=72&u=8422bd2b6bad1020951be0a977cfae9fb0f50f1f&v=4" width="24" alt="Avatar of thekingslee"> thekingslee
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thekingslee">Copy rank badge</a><br/>
-			The kingslee
-		</td>
-		<td>Roqqu </td>
-		<td><a href="https://twitter.com/thekingslee">thekingslee</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>103</td>
-	</tr>
-	<tr>
-		<td>342</td>
-		<td>
-			<a href="https://github.com/Timmydrax">
-				<img src="https://avatars.githubusercontent.com/u/106827260?s=72&u=2003e904631cdd6fc52f73da95edc007420e882a&v=4" width="24" alt="Avatar of Timmydrax"> Timmydrax
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timmydrax">Copy rank badge</a><br/>
-			Timmydrax
-		</td>
-		<td>Jcitechplatform </td>
-		<td><a href="https://twitter.com/DraxTimmy">DraxTimmy</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>100</td>
-	</tr>
-	<tr>
-		<td>343</td>
-		<td>
-			<a href="https://github.com/dha-stix">
-				<img src="https://avatars.githubusercontent.com/u/67129211?s=72&u=bf9ec2e9504faaecde77901a55687eb712ee2a5a&v=4" width="24" alt="Avatar of dha-stix"> dha-stix
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dha-stix">Copy rank badge</a><br/>
-			David Asaolu
-		</td>
-		<td>Freelancer </td>
-		<td><a href="https://twitter.com/Dayvid_JS">Dayvid_JS</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>100</td>
-	</tr>
-	<tr>
-		<td>344</td>
-		<td>
-			<a href="https://github.com/cicerothoma">
-				<img src="https://avatars.githubusercontent.com/u/48290993?s=72&u=fe56f124b142f33757883e42ba117f99ae30624d&v=4" width="24" alt="Avatar of cicerothoma"> cicerothoma
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cicerothoma">Copy rank badge</a><br/>
-			Collins Thomas
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/CiceroThoma">CiceroThoma</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>97</td>
-	</tr>
-	<tr>
-		<td>345</td>
-		<td>
-			<a href="https://github.com/ajumobiisaac96">
-				<img src="https://avatars.githubusercontent.com/u/94201052?s=72&u=c3e4bcae2c11bf3fcf3cc37633ccbf16e8523ba8&v=4" width="24" alt="Avatar of ajumobiisaac96"> ajumobiisaac96
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ajumobiisaac96">Copy rank badge</a><br/>
-			Oluwadamisi Ajumobi
-		</td>
-		<td>Amatip Digital Box (united<br/>Kingdom)<br/></td>
-		<td>No Twitter Username</td>
-		<td>Abuja</td>
-		<td>97</td>
-	</tr>
-	<tr>
-		<td>346</td>
-		<td>
-			<a href="https://github.com/Praisecodes">
-				<img src="https://avatars.githubusercontent.com/u/73062242?s=72&u=9c3e44a162990128594a97f6c0f30317ebe6196f&v=4" width="24" alt="Avatar of Praisecodes"> Praisecodes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Praisecodes">Copy rank badge</a><br/>
-			Praise Codes
-		</td>
-		<td>@livdottech </td>
-		<td><a href="https://twitter.com/PraiseCodes">PraiseCodes</a></td>
-		<td>Nigeria</td>
-		<td>97</td>
-	</tr>
-	<tr>
 		<td>347</td>
 		<td>
-			<a href="https://github.com/Macaulayfamous">
-				<img src="https://avatars.githubusercontent.com/u/70769970?s=72&u=1b0b3c974cccaaa23b4515d456a1d48a60f3a7b7&v=4" width="24" alt="Avatar of Macaulayfamous"> Macaulayfamous
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Macaulayfamous">Copy rank badge</a><br/>
-			Macaulayfamous
+			<a href="https://github.com/danieledjang1-jpg">
+				<img src="https://avatars.githubusercontent.com/u/305431150?s=72&u=c2f2cee0b5cd713427e1b699abb66a9810092d21&v=4" width="24" alt="Avatar of danieledjang1-jpg"> danieledjang1-jpg
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#danieledjang1-jpg">Copy rank badge</a><br/>
+			Daniel Edjang
 		</td>
-		<td>Maclayacademy  </td>
+		<td>Freelance </td>
 		<td>No Twitter Username</td>
-		<td>Nigeria,  Delta  State </td>
-		<td>97</td>
+		<td>Nigeria</td>
+		<td>102</td>
 	</tr>
 	<tr>
 		<td>348</td>
@@ -4628,88 +4628,75 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Lagos Bureau Of Statistics<br/></td>
 		<td>No Twitter Username</td>
 		<td>Canada/Nigeria</td>
-		<td>96</td>
+		<td>102</td>
 	</tr>
 	<tr>
 		<td>349</td>
 		<td>
-			<a href="https://github.com/Timibadass">
-				<img src="https://avatars.githubusercontent.com/u/25494586?s=72&u=42e5e76e67a20c15c0935a3c727e902c5b8d6ddd&v=4" width="24" alt="Avatar of Timibadass"> Timibadass
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timibadass">Copy rank badge</a><br/>
-			Timi Omoyeni
+			<a href="https://github.com/tecnosam">
+				<img src="https://avatars.githubusercontent.com/u/49947131?s=72&u=09b421f54a0e0c8e2c884a64e2a8a8258cd9bade&v=4" width="24" alt="Avatar of tecnosam"> tecnosam
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tecnosam">Copy rank badge</a><br/>
+			Samuel Abolo
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/timipapi">timipapi</a></td>
-		<td>Nigeria </td>
-		<td>96</td>
+		<td><a href="https://twitter.com/samuel_abolo">samuel_abolo</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>102</td>
 	</tr>
 	<tr>
 		<td>350</td>
 		<td>
-			<a href="https://github.com/victoroab">
-				<img src="https://avatars.githubusercontent.com/u/96608980?s=72&u=cc8f3f4f6cb7deaae510c3817a68441814013f24&v=4" width="24" alt="Avatar of victoroab"> victoroab
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#victoroab">Copy rank badge</a><br/>
-			Victor
+			<a href="https://github.com/divinepatrick">
+				<img src="https://avatars.githubusercontent.com/u/132227658?s=72&u=ad19f94e0bee8c6dccb8bbc6d40e79c203ae0b7e&v=4" width="24" alt="Avatar of divinepatrick"> divinepatrick
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#divinepatrick">Copy rank badge</a><br/>
+			Divine Patrick
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos/Nigeria</td>
-		<td>95</td>
+		<td><a href="https://twitter.com/divinepatrickk">divinepatrickk</a></td>
+		<td>Nigeria</td>
+		<td>101</td>
 	</tr>
 	<tr>
 		<td>351</td>
 		<td>
-			<a href="https://github.com/Giddy-chordz">
-				<img src="https://avatars.githubusercontent.com/u/110996022?s=72&u=da1b7388a69beebd2b101a06e600d4b4294da09e&v=4" width="24" alt="Avatar of Giddy-chordz"> Giddy-chordz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Giddy-chordz">Copy rank badge</a><br/>
-			Oyegbami Gideon Akinpelumi
+			<a href="https://github.com/guruskid">
+				<img src="https://avatars.githubusercontent.com/u/19473166?s=72&u=e2607600dd1b30e12ac398114730f0db92ac9369&v=4" width="24" alt="Avatar of guruskid"> guruskid
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#guruskid">Copy rank badge</a><br/>
+			Bright Robert
 		</td>
-		<td>Eon Tech </td>
-		<td><a href="https://twitter.com/GideonAkinpelu1">GideonAkinpelu1</a></td>
-		<td>Ogun state Nigeria </td>
-		<td>94</td>
+		<td>Intellitech Technologies Limited </td>
+		<td><a href="https://twitter.com/IamRobertBright">IamRobertBright</a></td>
+		<td>Port Harcourt</td>
+		<td>101</td>
 	</tr>
 	<tr>
 		<td>352</td>
 		<td>
-			<a href="https://github.com/OgaDavid">
-				<img src="https://avatars.githubusercontent.com/u/104001201?s=72&u=f408f39ef7a335d4feb33551b7bc5f1b8fa4521b&v=4" width="24" alt="Avatar of OgaDavid"> OgaDavid
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OgaDavid">Copy rank badge</a><br/>
-			David Oga
+			<a href="https://github.com/dapoadedire">
+				<img src="https://avatars.githubusercontent.com/u/95668340?s=72&u=74e9ec06e7901d1fa81ad4a971a3a10f21c7ec3c&v=4" width="24" alt="Avatar of dapoadedire"> dapoadedire
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dapoadedire">Copy rank badge</a><br/>
+			No Name
 		</td>
-		<td>@oneport365-inc </td>
-		<td>No Twitter Username</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/dapo_adedire">dapo_adedire</a></td>
 		<td>Nigeria</td>
-		<td>93</td>
+		<td>100</td>
 	</tr>
 	<tr>
 		<td>353</td>
 		<td>
-			<a href="https://github.com/PeterEkwere">
-				<img src="https://avatars.githubusercontent.com/u/105059347?s=72&u=883cccd2a08efd3d7f69794985bb655f3d0759bd&v=4" width="24" alt="Avatar of PeterEkwere"> PeterEkwere
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PeterEkwere">Copy rank badge</a><br/>
-			Peter Udeme Ekwere
+			<a href="https://github.com/IfeOlulesi">
+				<img src="https://avatars.githubusercontent.com/u/53560106?s=72&u=659a9c157765f093cbced1af74681b9e65d8d502&v=4" width="24" alt="Avatar of IfeOlulesi"> IfeOlulesi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IfeOlulesi">Copy rank badge</a><br/>
+			Ife Abimbola-Olulesi
 		</td>
-		<td>Forefada </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>92</td>
+		<td>Mtn Nigeria </td>
+		<td><a href="https://twitter.com/IfeOlulesi">IfeOlulesi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>100</td>
 	</tr>
 	<tr>
 		<td>354</td>
-		<td>
-			<a href="https://github.com/Iyamokuma">
-				<img src="https://avatars.githubusercontent.com/u/111306511?s=72&u=5bd27dad01ad3848368cd85ab65b6bb419d07b99&v=4" width="24" alt="Avatar of Iyamokuma"> Iyamokuma
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Iyamokuma">Copy rank badge</a><br/>
-			MX-DEV
-		</td>
-		<td>Aada Codebase </td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>91</td>
-	</tr>
-	<tr>
-		<td>355</td>
 		<td>
 			<a href="https://github.com/dsamdave">
 				<img src="https://avatars.githubusercontent.com/u/28826040?s=72&u=e1fd48bac182145d22079ee68bb13e622313bd83&v=4" width="24" alt="Avatar of dsamdave"> dsamdave
@@ -4719,23 +4706,88 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Virtualsavvy Ng </td>
 		<td><a href="https://twitter.com/DSamdave">DSamdave</a></td>
 		<td>Port Harcourt, Rivers State, Nigeria.</td>
-		<td>91</td>
+		<td>98</td>
+	</tr>
+	<tr>
+		<td>355</td>
+		<td>
+			<a href="https://github.com/Praisecodes">
+				<img src="https://avatars.githubusercontent.com/u/73062242?s=72&u=9c3e44a162990128594a97f6c0f30317ebe6196f&v=4" width="24" alt="Avatar of Praisecodes"> Praisecodes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Praisecodes">Copy rank badge</a><br/>
+			Praise Codes
+		</td>
+		<td>@livdottech </td>
+		<td><a href="https://twitter.com/PraiseCodes">PraiseCodes</a></td>
+		<td>Nigeria</td>
+		<td>97</td>
 	</tr>
 	<tr>
 		<td>356</td>
 		<td>
-			<a href="https://github.com/Samadeen">
-				<img src="https://avatars.githubusercontent.com/u/85469034?s=72&u=437ba7c211d2cb7cf879905081cf159204ccbd20&v=4" width="24" alt="Avatar of Samadeen"> Samadeen
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Samadeen">Copy rank badge</a><br/>
-			Abdul.tsx
+			<a href="https://github.com/John-Daniels">
+				<img src="https://avatars.githubusercontent.com/u/68996992?s=72&u=f1783de81e258439b663f45319b3e3b6bdff1b6c&v=4" width="24" alt="Avatar of John-Daniels"> John-Daniels
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#John-Daniels">Copy rank badge</a><br/>
+			John Daniels
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/ibn_momoh">ibn_momoh</a></td>
-		<td>Abuja, Nigeria.</td>
-		<td>90</td>
+		<td><a href="https://twitter.com/johnkoder">johnkoder</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>97</td>
 	</tr>
 	<tr>
 		<td>357</td>
+		<td>
+			<a href="https://github.com/Macaulayfamous">
+				<img src="https://avatars.githubusercontent.com/u/70769970?s=72&u=1b0b3c974cccaaa23b4515d456a1d48a60f3a7b7&v=4" width="24" alt="Avatar of Macaulayfamous"> Macaulayfamous
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Macaulayfamous">Copy rank badge</a><br/>
+			Macaulayfamous
+		</td>
+		<td>Maclayacademy  </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria,  Delta  State </td>
+		<td>97</td>
+	</tr>
+	<tr>
+		<td>358</td>
+		<td>
+			<a href="https://github.com/OgbuEsther">
+				<img src="https://avatars.githubusercontent.com/u/114070834?s=72&u=5917c82b9cd059b917376fc569272c21984a107e&v=4" width="24" alt="Avatar of OgbuEsther"> OgbuEsther
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OgbuEsther">Copy rank badge</a><br/>
+			Esther Uzoma Ogbu
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos.</td>
+		<td>96</td>
+	</tr>
+	<tr>
+		<td>359</td>
+		<td>
+			<a href="https://github.com/NobleOsinachi">
+				<img src="https://avatars.githubusercontent.com/u/56831744?s=72&u=c665dc51275f7e9c9fb4d3101669ee24bdc38a0c&v=4" width="24" alt="Avatar of NobleOsinachi"> NobleOsinachi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NobleOsinachi">Copy rank badge</a><br/>
+			Noble Osinachi
+		</td>
+		<td>@elbonconcepts  </td>
+		<td><a href="https://twitter.com/NobleOsinachi">NobleOsinachi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>95</td>
+	</tr>
+	<tr>
+		<td>360</td>
+		<td>
+			<a href="https://github.com/PeterEkwere">
+				<img src="https://avatars.githubusercontent.com/u/105059347?s=72&u=883cccd2a08efd3d7f69794985bb655f3d0759bd&v=4" width="24" alt="Avatar of PeterEkwere"> PeterEkwere
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PeterEkwere">Copy rank badge</a><br/>
+			Peter Udeme Ekwere
+		</td>
+		<td>Forefada </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>94</td>
+	</tr>
+	<tr>
+		<td>361</td>
 		<td>
 			<a href="https://github.com/aremufatiu258">
 				<img src="https://avatars.githubusercontent.com/u/260422511?s=72&v=4" width="24" alt="Avatar of aremufatiu258"> aremufatiu258
@@ -4745,10 +4797,62 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
-		<td>89</td>
+		<td>93</td>
 	</tr>
 	<tr>
-		<td>358</td>
+		<td>362</td>
+		<td>
+			<a href="https://github.com/Timibadass">
+				<img src="https://avatars.githubusercontent.com/u/25494586?s=72&u=42e5e76e67a20c15c0935a3c727e902c5b8d6ddd&v=4" width="24" alt="Avatar of Timibadass"> Timibadass
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timibadass">Copy rank badge</a><br/>
+			Timi Omoyeni
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/timipapi">timipapi</a></td>
+		<td>Nigeria </td>
+		<td>93</td>
+	</tr>
+	<tr>
+		<td>363</td>
+		<td>
+			<a href="https://github.com/iTranscend">
+				<img src="https://avatars.githubusercontent.com/u/24459595?s=72&u=2cefa6ec59e7a9b60ff39e1fce93ce1a3756ab6f&v=4" width="24" alt="Avatar of iTranscend"> iTranscend
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iTranscend">Copy rank badge</a><br/>
+			Femi Bankole
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/i__transcend">i__transcend</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>90</td>
+	</tr>
+	<tr>
+		<td>364</td>
+		<td>
+			<a href="https://github.com/thekingslee">
+				<img src="https://avatars.githubusercontent.com/u/55883854?s=72&u=8422bd2b6bad1020951be0a977cfae9fb0f50f1f&v=4" width="24" alt="Avatar of thekingslee"> thekingslee
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#thekingslee">Copy rank badge</a><br/>
+			The kingslee
+		</td>
+		<td>Roqqu </td>
+		<td><a href="https://twitter.com/thekingslee">thekingslee</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>90</td>
+	</tr>
+	<tr>
+		<td>365</td>
+		<td>
+			<a href="https://github.com/chukwudi34">
+				<img src="https://avatars.githubusercontent.com/u/100300891?s=72&u=e5eb0ea16c328d092c0e91434bd8b90eddcac3d0&v=4" width="24" alt="Avatar of chukwudi34"> chukwudi34
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chukwudi34">Copy rank badge</a><br/>
+			Chukwudi Nwafor
+		</td>
+		<td>Software Developer </td>
+		<td><a href="https://twitter.com/chukwudinw43943">chukwudinw43943</a></td>
+		<td>Nigeria</td>
+		<td>90</td>
+	</tr>
+	<tr>
+		<td>366</td>
 		<td>
 			<a href="https://github.com/Babatunde80">
 				<img src="https://avatars.githubusercontent.com/u/104716439?s=72&u=7bdaf17459e149cc5419bb42c6fc1972c190ef76&v=4" width="24" alt="Avatar of Babatunde80"> Babatunde80
@@ -4761,98 +4865,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>89</td>
 	</tr>
 	<tr>
-		<td>359</td>
+		<td>367</td>
 		<td>
-			<a href="https://github.com/solomonmarvel97">
-				<img src="https://avatars.githubusercontent.com/u/35879689?s=72&u=9f3121c87e4c2dee32addd31679252dc1fc064e9&v=4" width="24" alt="Avatar of solomonmarvel97"> solomonmarvel97
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#solomonmarvel97">Copy rank badge</a><br/>
-			Marvelous Solomon
+			<a href="https://github.com/ajumobiisaac96">
+				<img src="https://avatars.githubusercontent.com/u/94201052?s=72&u=c3e4bcae2c11bf3fcf3cc37633ccbf16e8523ba8&v=4" width="24" alt="Avatar of ajumobiisaac96"> ajumobiisaac96
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ajumobiisaac96">Copy rank badge</a><br/>
+			Oluwadamisi Ajumobi
 		</td>
-		<td>@the-boltcliq-compan </td>
-		<td><a href="https://twitter.com/marvmargic">marvmargic</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>Amatip Digital Box (united<br/>Kingdom)<br/></td>
+		<td>No Twitter Username</td>
+		<td>Abuja</td>
+		<td>89</td>
+	</tr>
+	<tr>
+		<td>368</td>
+		<td>
+			<a href="https://github.com/AhmadTigress">
+				<img src="https://avatars.githubusercontent.com/u/139285648?s=72&u=923a940d2deb6702f2f1e30e810a520cec615655&v=4" width="24" alt="Avatar of AhmadTigress"> AhmadTigress
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AhmadTigress">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/AhmadTigress">AhmadTigress</a></td>
+		<td>Nigeria</td>
 		<td>88</td>
 	</tr>
 	<tr>
-		<td>360</td>
-		<td>
-			<a href="https://github.com/sammyalwayscode">
-				<img src="https://avatars.githubusercontent.com/u/71500190?s=72&u=f400bd825dd8bf2f1c2fd41c62747703b7f9bf6c&v=4" width="24" alt="Avatar of sammyalwayscode"> sammyalwayscode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sammyalwayscode">Copy rank badge</a><br/>
-			Olorunda Samuel
-		</td>
-		<td>Codelab </td>
-		<td>No Twitter Username</td>
-		<td>13 Idewu Street Olodi Apapa Lagos Nigeria</td>
-		<td>87</td>
-	</tr>
-	<tr>
-		<td>361</td>
-		<td>
-			<a href="https://github.com/sansa-zyno">
-				<img src="https://avatars.githubusercontent.com/u/69856348?s=72&u=7ed8ce2f8cc31a6808fc76986a3e4d44f179270c&v=4" width="24" alt="Avatar of sansa-zyno"> sansa-zyno
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sansa-zyno">Copy rank badge</a><br/>
-			Sansaliu Hassan
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/zynogino">zynogino</a></td>
-		<td>Nigeria</td>
-		<td>87</td>
-	</tr>
-	<tr>
-		<td>362</td>
-		<td>
-			<a href="https://github.com/Akajiaku11">
-				<img src="https://avatars.githubusercontent.com/u/112183089?s=72&u=6381737573e81dd88a988b4094b583c6cdfdb7c2&v=4" width="24" alt="Avatar of Akajiaku11"> Akajiaku11
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Akajiaku11">Copy rank badge</a><br/>
-			Ugochukwu Charles Akajiaku
-		</td>
-		<td>Golden Viosam Nig. Ltd<br/><br/></td>
-		<td>No Twitter Username</td>
-		<td>Portharcourt,Rivers State,  Nigeria</td>
-		<td>86</td>
-	</tr>
-	<tr>
-		<td>363</td>
-		<td>
-			<a href="https://github.com/tomiwaajayi">
-				<img src="https://avatars.githubusercontent.com/u/16718548?s=72&u=4d1f3c019ebd347c2eaca438eb45578be87d55cf&v=4" width="24" alt="Avatar of tomiwaajayi"> tomiwaajayi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tomiwaajayi">Copy rank badge</a><br/>
-			Tomiwa Ajayi
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>86</td>
-	</tr>
-	<tr>
-		<td>364</td>
-		<td>
-			<a href="https://github.com/petprog">
-				<img src="https://avatars.githubusercontent.com/u/42515318?s=72&u=5e23774bd134d4bbb97560c2c2310db76bdea5c7&v=4" width="24" alt="Avatar of petprog"> petprog
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#petprog">Copy rank badge</a><br/>
-			Taiwo Farinu
-		</td>
-		<td>Remote - Earth </td>
-		<td><a href="https://twitter.com/petprog">petprog</a></td>
-		<td>Nigeria</td>
-		<td>86</td>
-	</tr>
-	<tr>
-		<td>365</td>
-		<td>
-			<a href="https://github.com/John-Daniels">
-				<img src="https://avatars.githubusercontent.com/u/68996992?s=72&u=f1783de81e258439b663f45319b3e3b6bdff1b6c&v=4" width="24" alt="Avatar of John-Daniels"> John-Daniels
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#John-Daniels">Copy rank badge</a><br/>
-			John Daniels
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/johnkoder">johnkoder</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>86</td>
-	</tr>
-	<tr>
-		<td>366</td>
+		<td>369</td>
 		<td>
 			<a href="https://github.com/abasiubongesinwo">
 				<img src="https://avatars.githubusercontent.com/u/289290904?s=72&u=9e172b2e2bf664ac5fe7553589ea489a15260f72&v=4" width="24" alt="Avatar of abasiubongesinwo"> abasiubongesinwo
@@ -4862,49 +4901,114 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Florintech Computer Collage </td>
 		<td><a href="https://twitter.com/abasiubongesi">abasiubongesi</a></td>
 		<td>NIGERIA</td>
-		<td>85</td>
-	</tr>
-	<tr>
-		<td>367</td>
-		<td>
-			<a href="https://github.com/tomcyrus">
-				<img src="https://avatars.githubusercontent.com/u/29742632?s=72&u=1b83fdadfbf74fb77ec71291242f3296d92963e3&v=4" width="24" alt="Avatar of tomcyrus"> tomcyrus
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tomcyrus">Copy rank badge</a><br/>
-			Tomcyrus
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>83</td>
-	</tr>
-	<tr>
-		<td>368</td>
-		<td>
-			<a href="https://github.com/Alagwudavid">
-				<img src="https://avatars.githubusercontent.com/u/57830927?s=72&u=7242778c723e2a681cb5d266b8dc53890253540f&v=4" width="24" alt="Avatar of Alagwudavid"> Alagwudavid
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Alagwudavid">Copy rank badge</a><br/>
-			David (Favour) Alagwu
-		</td>
-		<td>Wynx, Llc </td>
-		<td><a href="https://twitter.com/AlagwuDavid">AlagwuDavid</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>83</td>
-	</tr>
-	<tr>
-		<td>369</td>
-		<td>
-			<a href="https://github.com/Dogiye12">
-				<img src="https://avatars.githubusercontent.com/u/205510717?s=72&u=8e215233e32fbf073de757342c5446b3186d16ff&v=4" width="24" alt="Avatar of Dogiye12"> Dogiye12
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Dogiye12">Copy rank badge</a><br/>
-			Amos  Meremu Dogiye
-		</td>
-		<td>Geosoft Global Innovation Limited<br/><br/></td>
-		<td>No Twitter Username</td>
-		<td>Portharcourt,Rivers State,  Nigeria</td>
-		<td>82</td>
+		<td>88</td>
 	</tr>
 	<tr>
 		<td>370</td>
+		<td>
+			<a href="https://github.com/chibuezeio">
+				<img src="https://avatars.githubusercontent.com/u/45382676?s=72&u=79e8975768ad53eba447ee62a62883fa9d6b5fee&v=4" width="24" alt="Avatar of chibuezeio"> chibuezeio
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chibuezeio">Copy rank badge</a><br/>
+			CHIBUEZE
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/chibuezeio">chibuezeio</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>87</td>
+	</tr>
+	<tr>
+		<td>371</td>
+		<td>
+			<a href="https://github.com/cicerothoma">
+				<img src="https://avatars.githubusercontent.com/u/48290993?s=72&u=fe56f124b142f33757883e42ba117f99ae30624d&v=4" width="24" alt="Avatar of cicerothoma"> cicerothoma
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cicerothoma">Copy rank badge</a><br/>
+			Collins Thomas
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/CiceroThoma">CiceroThoma</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>86</td>
+	</tr>
+	<tr>
+		<td>372</td>
+		<td>
+			<a href="https://github.com/Samadeen">
+				<img src="https://avatars.githubusercontent.com/u/85469034?s=72&u=437ba7c211d2cb7cf879905081cf159204ccbd20&v=4" width="24" alt="Avatar of Samadeen"> Samadeen
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Samadeen">Copy rank badge</a><br/>
+			Abdul.tsx
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ibn_momoh">ibn_momoh</a></td>
+		<td>Abuja, Nigeria.</td>
+		<td>85</td>
+	</tr>
+	<tr>
+		<td>373</td>
+		<td>
+			<a href="https://github.com/tomiwaajayi">
+				<img src="https://avatars.githubusercontent.com/u/16718548?s=72&u=4d1f3c019ebd347c2eaca438eb45578be87d55cf&v=4" width="24" alt="Avatar of tomiwaajayi"> tomiwaajayi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tomiwaajayi">Copy rank badge</a><br/>
+			Tomiwa Ajayi
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>85</td>
+	</tr>
+	<tr>
+		<td>374</td>
+		<td>
+			<a href="https://github.com/Sahar009">
+				<img src="https://avatars.githubusercontent.com/u/102046091?s=72&u=f5b7c3a433e18579b688dbb4522c6d7a200d7b50&v=4" width="24" alt="Avatar of Sahar009"> Sahar009
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Sahar009">Copy rank badge</a><br/>
+			Akinwumi sehinde
+		</td>
+		<td>Chesseventhub </td>
+		<td><a href="https://twitter.com/saharmufc">saharmufc</a></td>
+		<td>Lagos</td>
+		<td>85</td>
+	</tr>
+	<tr>
+		<td>375</td>
+		<td>
+			<a href="https://github.com/Innocent9712">
+				<img src="https://avatars.githubusercontent.com/u/46821948?s=72&u=9c21d798ba4a441d5b6f07d15617cff7d697391d&v=4" width="24" alt="Avatar of Innocent9712"> Innocent9712
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Innocent9712">Copy rank badge</a><br/>
+			Innocent Chukwuemeka
+		</td>
+		<td>@onepipeio </td>
+		<td><a href="https://twitter.com/brainmode">brainmode</a></td>
+		<td>Nigeria</td>
+		<td>84</td>
+	</tr>
+	<tr>
+		<td>376</td>
+		<td>
+			<a href="https://github.com/1FarukDev">
+				<img src="https://avatars.githubusercontent.com/u/101510395?s=72&u=cb51ecd1389ae5e046f304dcae3cdc0f74c1c4e2&v=4" width="24" alt="Avatar of 1FarukDev"> 1FarukDev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#1FarukDev">Copy rank badge</a><br/>
+			Ajibade Faruk
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/farukdev_">farukdev_</a></td>
+		<td>Lagos</td>
+		<td>84</td>
+	</tr>
+	<tr>
+		<td>377</td>
+		<td>
+			<a href="https://github.com/njokdan">
+				<img src="https://avatars.githubusercontent.com/u/14214330?s=72&u=360e8ab8dfd639dd4f90cd9438f2d977bff2005f&v=4" width="24" alt="Avatar of njokdan"> njokdan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#njokdan">Copy rank badge</a><br/>
+			Daniel Njoku
+		</td>
+		<td>Infoassure </td>
+		<td><a href="https://twitter.com/njokudanielo">njokudanielo</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>82</td>
+	</tr>
+	<tr>
+		<td>378</td>
 		<td>
 			<a href="https://github.com/YusufsDesigns">
 				<img src="https://avatars.githubusercontent.com/u/104525596?s=72&u=acdda8f9889c772c8ea3472a82ebfa5597caf5c3&v=4" width="24" alt="Avatar of YusufsDesigns"> YusufsDesigns
@@ -4917,20 +5021,85 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>82</td>
 	</tr>
 	<tr>
-		<td>371</td>
+		<td>379</td>
 		<td>
-			<a href="https://github.com/fayeloja">
-				<img src="https://avatars.githubusercontent.com/u/19909621?s=72&u=30fcace7fa1c5546487bdda75d519059680484d5&v=4" width="24" alt="Avatar of fayeloja"> fayeloja
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fayeloja">Copy rank badge</a><br/>
-			Fatai Ayeloja
+			<a href="https://github.com/idoqo">
+				<img src="https://avatars.githubusercontent.com/u/10512379?s=72&u=b75b0ea78c7dcff35351d2bf5364157772e32e9a&v=4" width="24" alt="Avatar of idoqo"> idoqo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#idoqo">Copy rank badge</a><br/>
+			Michael Okoko
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/fayeloja">fayeloja</a></td>
+		<td><a href="https://twitter.com/rxrog">rxrog</a></td>
+		<td>Nigeria</td>
+		<td>81</td>
+	</tr>
+	<tr>
+		<td>380</td>
+		<td>
+			<a href="https://github.com/cscoderr">
+				<img src="https://avatars.githubusercontent.com/u/51103897?s=72&u=c9bda54fba3f719453171da09feed2266017b9f7&v=4" width="24" alt="Avatar of cscoderr"> cscoderr
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cscoderr">Copy rank badge</a><br/>
+			Tomiwa Idowu
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/cscoderr">cscoderr</a></td>
 		<td>Nigeria</td>
 		<td>80</td>
 	</tr>
 	<tr>
-		<td>372</td>
+		<td>381</td>
+		<td>
+			<a href="https://github.com/sansa-zyno">
+				<img src="https://avatars.githubusercontent.com/u/69856348?s=72&u=7ed8ce2f8cc31a6808fc76986a3e4d44f179270c&v=4" width="24" alt="Avatar of sansa-zyno"> sansa-zyno
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sansa-zyno">Copy rank badge</a><br/>
+			Sansaliu Hassan
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/zynogino">zynogino</a></td>
+		<td>Nigeria</td>
+		<td>80</td>
+	</tr>
+	<tr>
+		<td>382</td>
+		<td>
+			<a href="https://github.com/Nonines">
+				<img src="https://avatars.githubusercontent.com/u/105732838?s=72&u=fb051342d5a43017f8a15201ea8db9390d248f69&v=4" width="24" alt="Avatar of Nonines"> Nonines
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nonines">Copy rank badge</a><br/>
+			Banky
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/str4wwbb3rry">str4wwbb3rry</a></td>
+		<td>Nigeria</td>
+		<td>80</td>
+	</tr>
+	<tr>
+		<td>383</td>
+		<td>
+			<a href="https://github.com/Yourmix0x">
+				<img src="https://avatars.githubusercontent.com/u/113351277?s=72&u=100aa8a16951070412bc6c35de00fe1dfd3ce893&v=4" width="24" alt="Avatar of Yourmix0x"> Yourmix0x
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yourmix0x">Copy rank badge</a><br/>
+			Michael Victor
+		</td>
+		<td>@nexora-hq </td>
+		<td><a href="https://twitter.com/Yourmix0x">Yourmix0x</a></td>
+		<td>Nigeria</td>
+		<td>79</td>
+	</tr>
+	<tr>
+		<td>384</td>
+		<td>
+			<a href="https://github.com/petprog">
+				<img src="https://avatars.githubusercontent.com/u/42515318?s=72&u=5e23774bd134d4bbb97560c2c2310db76bdea5c7&v=4" width="24" alt="Avatar of petprog"> petprog
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#petprog">Copy rank badge</a><br/>
+			Taiwo Farinu
+		</td>
+		<td>Remote - Earth </td>
+		<td><a href="https://twitter.com/petprog">petprog</a></td>
+		<td>Nigeria</td>
+		<td>79</td>
+	</tr>
+	<tr>
+		<td>385</td>
 		<td>
 			<a href="https://github.com/lukmanaj">
 				<img src="https://avatars.githubusercontent.com/u/110518958?s=72&u=bdd42554a16840bbee6b0ef119c3acb88e71226d&v=4" width="24" alt="Avatar of lukmanaj"> lukmanaj
@@ -4940,101 +5109,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/LukmanAJJK">LukmanAJJK</a></td>
 		<td>Kaduna, Nigeria</td>
-		<td>80</td>
+		<td>79</td>
 	</tr>
 	<tr>
-		<td>373</td>
-		<td>
-			<a href="https://github.com/b3h3rkz">
-				<img src="https://avatars.githubusercontent.com/u/9025305?s=72&u=cfd6615557d3f2a68a2d8d6c1d4a9edcb3c42299&v=4" width="24" alt="Avatar of b3h3rkz"> b3h3rkz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#b3h3rkz">Copy rank badge</a><br/>
-			Bernard Parah
-		</td>
-		<td>@bitnob </td>
-		<td>No Twitter Username</td>
-		<td>Jos, Nigeria</td>
-		<td>77</td>
-	</tr>
-	<tr>
-		<td>374</td>
-		<td>
-			<a href="https://github.com/andreyscott">
-				<img src="https://avatars.githubusercontent.com/u/62455784?s=72&u=75dd798e1d669931e16c8e42beea5040a76c9c02&v=4" width="24" alt="Avatar of andreyscott"> andreyscott
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#andreyscott">Copy rank badge</a><br/>
-			Andrew Irorere
-		</td>
-		<td>Remote </td>
-		<td><a href="https://twitter.com/Andreyscott247">Andreyscott247</a></td>
-		<td>Lagos</td>
-		<td>76</td>
-	</tr>
-	<tr>
-		<td>375</td>
-		<td>
-			<a href="https://github.com/adeojoemmanuel">
-				<img src="https://avatars.githubusercontent.com/u/11583109?s=72&u=652f55fe250380a26782121246736830cba3f4e5&v=4" width="24" alt="Avatar of adeojoemmanuel"> adeojoemmanuel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeojoemmanuel">Copy rank badge</a><br/>
-			professor
-		</td>
-		<td>Www </td>
-		<td>No Twitter Username</td>
-		<td>nigeria</td>
-		<td>76</td>
-	</tr>
-	<tr>
-		<td>376</td>
-		<td>
-			<a href="https://github.com/prolajumokeoni">
-				<img src="https://avatars.githubusercontent.com/u/69638013?s=72&u=4863dbbac2af40987bf40564687f14a4a4a99512&v=4" width="24" alt="Avatar of prolajumokeoni"> prolajumokeoni
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#prolajumokeoni">Copy rank badge</a><br/>
-			Oni Olajumoke Priscilla 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/prolajumokeoni">prolajumokeoni</a></td>
-		<td>Nigeria</td>
-		<td>75</td>
-	</tr>
-	<tr>
-		<td>377</td>
-		<td>
-			<a href="https://github.com/Bibiwei-Pere">
-				<img src="https://avatars.githubusercontent.com/u/106984663?s=72&u=4c9b2628589d2dee947cca67d2652d779ab562a5&v=4" width="24" alt="Avatar of Bibiwei-Pere"> Bibiwei-Pere
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bibiwei-Pere">Copy rank badge</a><br/>
-			Bibiwei Pere
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Bibiwei_Pere">Bibiwei_Pere</a></td>
-		<td>Bayelsa, Nigeria</td>
-		<td>75</td>
-	</tr>
-	<tr>
-		<td>378</td>
-		<td>
-			<a href="https://github.com/Innocent9712">
-				<img src="https://avatars.githubusercontent.com/u/46821948?s=72&u=9c21d798ba4a441d5b6f07d15617cff7d697391d&v=4" width="24" alt="Avatar of Innocent9712"> Innocent9712
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Innocent9712">Copy rank badge</a><br/>
-			Innocent Chukwuemeka
-		</td>
-		<td>@onepipeio </td>
-		<td><a href="https://twitter.com/brainmode">brainmode</a></td>
-		<td>Nigeria</td>
-		<td>75</td>
-	</tr>
-	<tr>
-		<td>379</td>
-		<td>
-			<a href="https://github.com/msodiq19">
-				<img src="https://avatars.githubusercontent.com/u/48282579?s=72&u=5e3755c31e6d576d987c21623bdff23be32554fa&v=4" width="24" alt="Avatar of msodiq19"> msodiq19
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#msodiq19">Copy rank badge</a><br/>
-			Sodiq Muhammed
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/dmsodiq">dmsodiq</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>75</td>
-	</tr>
-	<tr>
-		<td>380</td>
+		<td>386</td>
 		<td>
 			<a href="https://github.com/AbdullahiAbdulkabir">
 				<img src="https://avatars.githubusercontent.com/u/33360580?s=72&u=63949c046bad11033e1567dc069fbf4ede6f1aba&v=4" width="24" alt="Avatar of AbdullahiAbdulkabir"> AbdullahiAbdulkabir
@@ -5044,114 +5122,49 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/abdullahiCap">abdullahiCap</a></td>
 		<td>Lagos</td>
-		<td>75</td>
-	</tr>
-	<tr>
-		<td>381</td>
-		<td>
-			<a href="https://github.com/abduleneye">
-				<img src="https://avatars.githubusercontent.com/u/77331525?s=72&u=112b797e8e57559f909525a37c565df8884caf2e&v=4" width="24" alt="Avatar of abduleneye"> abduleneye
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abduleneye">Copy rank badge</a><br/>
-			Abdulhameed Abdulhakeem eneye 
-		</td>
-		<td>Freelancer </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria, FCTA Abuja</td>
-		<td>74</td>
-	</tr>
-	<tr>
-		<td>382</td>
-		<td>
-			<a href="https://github.com/chukaibejih">
-				<img src="https://avatars.githubusercontent.com/u/29266211?s=72&u=2366a4395a444b1a7fbd05b7c97d66a48fbe8a48&v=4" width="24" alt="Avatar of chukaibejih"> chukaibejih
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chukaibejih">Copy rank badge</a><br/>
-			Chukwuka Ibejih
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/_ibejih">_ibejih</a></td>
-		<td>Lagos, Nigeria </td>
-		<td>74</td>
-	</tr>
-	<tr>
-		<td>383</td>
-		<td>
-			<a href="https://github.com/njokdan">
-				<img src="https://avatars.githubusercontent.com/u/14214330?s=72&u=360e8ab8dfd639dd4f90cd9438f2d977bff2005f&v=4" width="24" alt="Avatar of njokdan"> njokdan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#njokdan">Copy rank badge</a><br/>
-			Daniel Njoku
-		</td>
-		<td>Infoassure </td>
-		<td><a href="https://twitter.com/njokudanielo">njokudanielo</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>73</td>
-	</tr>
-	<tr>
-		<td>384</td>
-		<td>
-			<a href="https://github.com/chibuezeio">
-				<img src="https://avatars.githubusercontent.com/u/45382676?s=72&u=79e8975768ad53eba447ee62a62883fa9d6b5fee&v=4" width="24" alt="Avatar of chibuezeio"> chibuezeio
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chibuezeio">Copy rank badge</a><br/>
-			CHIBUEZE
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/chibuezeio">chibuezeio</a></td>
-		<td>Port-Harcourt, Nigeria</td>
-		<td>73</td>
-	</tr>
-	<tr>
-		<td>385</td>
-		<td>
-			<a href="https://github.com/hamzayawa">
-				<img src="https://avatars.githubusercontent.com/u/34207308?s=72&u=699890a7fe6fa0a60fa412133fbeacf4afbcaae8&v=4" width="24" alt="Avatar of hamzayawa"> hamzayawa
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#hamzayawa">Copy rank badge</a><br/>
-			Hamza Abdullahi
-		</td>
-		<td>Hamzayawa </td>
-		<td><a href="https://twitter.com/hamza_yawa">hamza_yawa</a></td>
-		<td>Sokoto, Nigeria</td>
-		<td>71</td>
-	</tr>
-	<tr>
-		<td>386</td>
-		<td>
-			<a href="https://github.com/AjayiMike">
-				<img src="https://avatars.githubusercontent.com/u/48073701?s=72&u=d1b3d3d5e962fb5b097f4c7c29c4ca3265faecaa&v=4" width="24" alt="Avatar of AjayiMike"> AjayiMike
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AjayiMike">Copy rank badge</a><br/>
-			Ajayi Adekunle Michael
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/0xAdek">0xAdek</a></td>
-		<td>Abuja, Federal Capital Territory, Nigera</td>
-		<td>68</td>
+		<td>79</td>
 	</tr>
 	<tr>
 		<td>387</td>
 		<td>
-			<a href="https://github.com/TechLord05">
-				<img src="https://avatars.githubusercontent.com/u/132861160?s=72&u=32077ba35f996adf38503b525ca9c5edbf60795c&v=4" width="24" alt="Avatar of TechLord05"> TechLord05
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TechLord05">Copy rank badge</a><br/>
-			Adebayo Ifeoluwa
+			<a href="https://github.com/Davidevlops">
+				<img src="https://avatars.githubusercontent.com/u/91037972?s=72&u=162c3ed33afe924d5831a8d2222ab72769d5a231&v=4" width="24" alt="Avatar of Davidevlops"> Davidevlops
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Davidevlops">Copy rank badge</a><br/>
+			David
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/_Techlord">_Techlord</a></td>
-		<td>Nigeria </td>
-		<td>68</td>
+		<td><a href="https://twitter.com/0x1P2">0x1P2</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>77</td>
 	</tr>
 	<tr>
 		<td>388</td>
 		<td>
-			<a href="https://github.com/davidinmichael">
-				<img src="https://avatars.githubusercontent.com/u/117750183?s=72&u=33696b2341d4cb37ee268ee7dc9650ae81010fb0&v=4" width="24" alt="Avatar of davidinmichael"> davidinmichael
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#davidinmichael">Copy rank badge</a><br/>
-			David Michael
+			<a href="https://github.com/msodiq19">
+				<img src="https://avatars.githubusercontent.com/u/48282579?s=72&u=5e3755c31e6d576d987c21623bdff23be32554fa&v=4" width="24" alt="Avatar of msodiq19"> msodiq19
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#msodiq19">Copy rank badge</a><br/>
+			Sodiq Muhammed
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/davidinmichael">davidinmichael</a></td>
-		<td>Port Harcourt, Nigeria</td>
-		<td>67</td>
+		<td><a href="https://twitter.com/dmsodiq">dmsodiq</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>77</td>
 	</tr>
 	<tr>
 		<td>389</td>
+		<td>
+			<a href="https://github.com/Alagwudavid">
+				<img src="https://avatars.githubusercontent.com/u/57830927?s=72&u=7242778c723e2a681cb5d266b8dc53890253540f&v=4" width="24" alt="Avatar of Alagwudavid"> Alagwudavid
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Alagwudavid">Copy rank badge</a><br/>
+			David (Favour) Alagwu
+		</td>
+		<td>Wynx, Llc </td>
+		<td><a href="https://twitter.com/AlagwuDavid">AlagwuDavid</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>77</td>
+	</tr>
+	<tr>
+		<td>390</td>
 		<td>
 			<a href="https://github.com/Oyefolu-CodeWizard">
 				<img src="https://avatars.githubusercontent.com/u/139375966?s=72&u=8450223d92d303affce3a7c428377c2ec0d62285&v=4" width="24" alt="Avatar of Oyefolu-CodeWizard"> Oyefolu-CodeWizard
@@ -5161,62 +5174,166 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/toyyiboyefolu">toyyiboyefolu</a></td>
 		<td>Lagos State, Nigeria</td>
-		<td>67</td>
-	</tr>
-	<tr>
-		<td>390</td>
-		<td>
-			<a href="https://github.com/maddiiedev">
-				<img src="https://avatars.githubusercontent.com/u/97199841?s=72&u=fdfff77345d7d91ad91fd0282a992fe80f8eb560&v=4" width="24" alt="Avatar of maddiiedev"> maddiiedev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#maddiiedev">Copy rank badge</a><br/>
-			Magdalene Dim
-		</td>
-		<td>Vinosta.com </td>
-		<td><a href="https://twitter.com/maddiiedev">maddiiedev</a></td>
-		<td>Nigeria</td>
-		<td>67</td>
+		<td>76</td>
 	</tr>
 	<tr>
 		<td>391</td>
 		<td>
-			<a href="https://github.com/king101-bit">
-				<img src="https://avatars.githubusercontent.com/u/69579338?s=72&u=c59a9be41538491e36054c21286005f8fa982532&v=4" width="24" alt="Avatar of king101-bit"> king101-bit
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#king101-bit">Copy rank badge</a><br/>
-			Zack
+			<a href="https://github.com/jasonalakiri">
+				<img src="https://avatars.githubusercontent.com/u/253530562?s=72&u=5d3ed17724bb449b99d24c8d86d4a6a5a67c7ff4&v=4" width="24" alt="Avatar of jasonalakiri"> jasonalakiri
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#jasonalakiri">Copy rank badge</a><br/>
+			Jason Alakiri
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Nigeria</td>
-		<td>67</td>
+		<td>75</td>
 	</tr>
 	<tr>
 		<td>392</td>
 		<td>
-			<a href="https://github.com/unkletayo">
-				<img src="https://avatars.githubusercontent.com/u/48031746?s=72&u=26359f57610abb75b326ab0cc9125d6df569bf3c&v=4" width="24" alt="Avatar of unkletayo"> unkletayo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#unkletayo">Copy rank badge</a><br/>
-			Adetayo Akinsanya
+			<a href="https://github.com/Davidosky007">
+				<img src="https://avatars.githubusercontent.com/u/52497246?s=72&u=3bafc15732d90df8eea2c432c74407584db820a7&v=4" width="24" alt="Avatar of Davidosky007"> Davidosky007
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Davidosky007">Copy rank badge</a><br/>
+			David Bassey
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/unkletayor">unkletayor</a></td>
+		<td>Theskillgarage </td>
+		<td><a href="https://twitter.com/davidosky2">davidosky2</a></td>
 		<td>Nigeria</td>
-		<td>67</td>
+		<td>75</td>
 	</tr>
 	<tr>
 		<td>393</td>
 		<td>
-			<a href="https://github.com/Adesoji1">
-				<img src="https://avatars.githubusercontent.com/u/20457308?s=72&u=513dc462479037dd33996ac8e5ea701c113ab670&v=4" width="24" alt="Avatar of Adesoji1"> Adesoji1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Adesoji1">Copy rank badge</a><br/>
-			Adesoji Alu
+			<a href="https://github.com/davidinmichael">
+				<img src="https://avatars.githubusercontent.com/u/117750183?s=72&u=33696b2341d4cb37ee268ee7dc9650ae81010fb0&v=4" width="24" alt="Avatar of davidinmichael"> davidinmichael
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#davidinmichael">Copy rank badge</a><br/>
+			David Michael
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/aealu">aealu</a></td>
-		<td>Nigeria</td>
-		<td>66</td>
+		<td><a href="https://twitter.com/davidinmichael">davidinmichael</a></td>
+		<td>Port Harcourt, Nigeria</td>
+		<td>73</td>
 	</tr>
 	<tr>
 		<td>394</td>
+		<td>
+			<a href="https://github.com/cyberomin">
+				<img src="https://avatars.githubusercontent.com/u/1224829?s=72&u=7eab45199b2260773503295dac20c80ff4febf4b&v=4" width="24" alt="Avatar of cyberomin"> cyberomin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cyberomin">Copy rank badge</a><br/>
+			Celestine Omin
+		</td>
+		<td>Klump </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>73</td>
+	</tr>
+	<tr>
+		<td>395</td>
+		<td>
+			<a href="https://github.com/Timmydrax">
+				<img src="https://avatars.githubusercontent.com/u/106827260?s=72&u=2003e904631cdd6fc52f73da95edc007420e882a&v=4" width="24" alt="Avatar of Timmydrax"> Timmydrax
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Timmydrax">Copy rank badge</a><br/>
+			Timmydrax
+		</td>
+		<td>Jcitechplatform </td>
+		<td><a href="https://twitter.com/DraxTimmy">DraxTimmy</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>73</td>
+	</tr>
+	<tr>
+		<td>396</td>
+		<td>
+			<a href="https://github.com/mcObd">
+				<img src="https://avatars.githubusercontent.com/u/177794379?s=72&u=9faa2e11668fef66485cd66e2323a372c3f9b1cd&v=4" width="24" alt="Avatar of mcObd"> mcObd
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mcObd">Copy rank badge</a><br/>
+			Mcquendie Obodos
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>71</td>
+	</tr>
+	<tr>
+		<td>397</td>
+		<td>
+			<a href="https://github.com/elishaukpong">
+				<img src="https://avatars.githubusercontent.com/u/31503827?s=72&u=4df38231c27f88543e230e8cd02d32b05bdf9f46&v=4" width="24" alt="Avatar of elishaukpong"> elishaukpong
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elishaukpong">Copy rank badge</a><br/>
+			Elisha Ukpong
+		</td>
+		<td>@erudite-africa @agnimble-platform </td>
+		<td><a href="https://twitter.com/drumzminister">drumzminister</a></td>
+		<td>Akwa Ibom,Nigeria</td>
+		<td>71</td>
+	</tr>
+	<tr>
+		<td>398</td>
+		<td>
+			<a href="https://github.com/Taycode">
+				<img src="https://avatars.githubusercontent.com/u/36048005?s=72&u=930ad798ac663b424a408d62514ea63b2c415e3b&v=4" width="24" alt="Avatar of Taycode"> Taycode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Taycode">Copy rank badge</a><br/>
+			Abdulmateen Tairu
+		</td>
+		<td>Invisible Technologies </td>
+		<td><a href="https://twitter.com/taycode">taycode</a></td>
+		<td>Nigeria</td>
+		<td>71</td>
+	</tr>
+	<tr>
+		<td>399</td>
+		<td>
+			<a href="https://github.com/b3h3rkz">
+				<img src="https://avatars.githubusercontent.com/u/9025305?s=72&u=cfd6615557d3f2a68a2d8d6c1d4a9edcb3c42299&v=4" width="24" alt="Avatar of b3h3rkz"> b3h3rkz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#b3h3rkz">Copy rank badge</a><br/>
+			Bernard Parah
+		</td>
+		<td>@bitnob </td>
+		<td>No Twitter Username</td>
+		<td>Jos, Nigeria</td>
+		<td>69</td>
+	</tr>
+	<tr>
+		<td>400</td>
+		<td>
+			<a href="https://github.com/fykio">
+				<img src="https://avatars.githubusercontent.com/u/187876479?s=72&u=c41ea416dc65c795f2d43645cc747ce11c835085&v=4" width="24" alt="Avatar of fykio"> fykio
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fykio">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>69</td>
+	</tr>
+	<tr>
+		<td>401</td>
+		<td>
+			<a href="https://github.com/prolajumokeoni">
+				<img src="https://avatars.githubusercontent.com/u/69638013?s=72&u=4863dbbac2af40987bf40564687f14a4a4a99512&v=4" width="24" alt="Avatar of prolajumokeoni"> prolajumokeoni
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#prolajumokeoni">Copy rank badge</a><br/>
+			Oni Olajumoke Priscilla 
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/prolajumokeoni">prolajumokeoni</a></td>
+		<td>Nigeria</td>
+		<td>67</td>
+	</tr>
+	<tr>
+		<td>402</td>
+		<td>
+			<a href="https://github.com/gospelin">
+				<img src="https://avatars.githubusercontent.com/u/30786005?s=72&u=1f96c4e3aacd35fb990609a987c5112ba9799405&v=4" width="24" alt="Avatar of gospelin"> gospelin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gospelin">Copy rank badge</a><br/>
+			GIGO
+		</td>
+		<td>Gigo Technologies  </td>
+		<td><a href="https://twitter.com/GospelIsaac1">GospelIsaac1</a></td>
+		<td>Aba, Abia State, Nigeria.</td>
+		<td>67</td>
+	</tr>
+	<tr>
+		<td>403</td>
 		<td>
 			<a href="https://github.com/dinakajoy">
 				<img src="https://avatars.githubusercontent.com/u/39722740?s=72&u=99ce9dd2f0018f378269346aad4ef3514664f42b&v=4" width="24" alt="Avatar of dinakajoy"> dinakajoy
@@ -5226,10 +5343,62 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/dinakajoy">dinakajoy</a></td>
 		<td>Nigeria</td>
+		<td>67</td>
+	</tr>
+	<tr>
+		<td>404</td>
+		<td>
+			<a href="https://github.com/dejibimbolaAyo">
+				<img src="https://avatars.githubusercontent.com/u/19390809?s=72&u=025b608c92424060941d6146cf2164aa90f305b5&v=4" width="24" alt="Avatar of dejibimbolaAyo"> dejibimbolaAyo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dejibimbolaAyo">Copy rank badge</a><br/>
+			Deji Abimbola
+		</td>
+		<td>Bitsix Ltd. </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>67</td>
+	</tr>
+	<tr>
+		<td>405</td>
+		<td>
+			<a href="https://github.com/rammyblog">
+				<img src="https://avatars.githubusercontent.com/u/36502131?s=72&u=a53a4c2f9fd283a7bd27e3b5ba9751c8ec1eeb26&v=4" width="24" alt="Avatar of rammyblog"> rammyblog
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#rammyblog">Copy rank badge</a><br/>
+			Babatunde Onasanya
+		</td>
+		<td>@kudobuzz  </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
 		<td>66</td>
 	</tr>
 	<tr>
-		<td>395</td>
+		<td>406</td>
+		<td>
+			<a href="https://github.com/OgaDavid">
+				<img src="https://avatars.githubusercontent.com/u/104001201?s=72&u=f408f39ef7a335d4feb33551b7bc5f1b8fa4521b&v=4" width="24" alt="Avatar of OgaDavid"> OgaDavid
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OgaDavid">Copy rank badge</a><br/>
+			David Oga
+		</td>
+		<td>@oneport365-inc </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>66</td>
+	</tr>
+	<tr>
+		<td>407</td>
+		<td>
+			<a href="https://github.com/adefemi">
+				<img src="https://avatars.githubusercontent.com/u/12401108?s=72&u=7a058d7895003ec04793cc0456caf38553d4c651&v=4" width="24" alt="Avatar of adefemi"> adefemi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adefemi">Copy rank badge</a><br/>
+			Adefemi Oseni
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/GreatAdefemi">GreatAdefemi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>66</td>
+	</tr>
+	<tr>
+		<td>408</td>
 		<td>
 			<a href="https://github.com/DataScienceNigeria">
 				<img src="https://avatars.githubusercontent.com/u/40419106?s=72&u=3b49785014a4944e3b76344ca7490a7966f68919&v=4" width="24" alt="Avatar of DataScienceNigeria"> DataScienceNigeria
@@ -5242,189 +5411,163 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>65</td>
 	</tr>
 	<tr>
-		<td>396</td>
-		<td>
-			<a href="https://github.com/Pelumiade">
-				<img src="https://avatars.githubusercontent.com/u/107613799?s=72&u=daf1e1a5e0416d7ffd2fbfedf54e0e321e98a0f5&v=4" width="24" alt="Avatar of Pelumiade"> Pelumiade
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pelumiade">Copy rank badge</a><br/>
-			_Labbie
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Afo_labbie">Afo_labbie</a></td>
-		<td>Nigeria </td>
-		<td>64</td>
-	</tr>
-	<tr>
-		<td>397</td>
-		<td>
-			<a href="https://github.com/Davidosky007">
-				<img src="https://avatars.githubusercontent.com/u/52497246?s=72&u=3bafc15732d90df8eea2c432c74407584db820a7&v=4" width="24" alt="Avatar of Davidosky007"> Davidosky007
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Davidosky007">Copy rank badge</a><br/>
-			David Bassey
-		</td>
-		<td>Theskillgarage </td>
-		<td><a href="https://twitter.com/davidosky2">davidosky2</a></td>
-		<td>Nigeria</td>
-		<td>64</td>
-	</tr>
-	<tr>
-		<td>398</td>
-		<td>
-			<a href="https://github.com/adeleke123">
-				<img src="https://avatars.githubusercontent.com/u/51156057?s=72&u=cd207e8394afef2957761ab33709abbc769a202a&v=4" width="24" alt="Avatar of adeleke123"> adeleke123
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeleke123">Copy rank badge</a><br/>
-			Bakare Muideen Adeleke
-		</td>
-		<td>Miva Open University </td>
-		<td><a href="https://twitter.com/BBakare1234">BBakare1234</a></td>
-		<td>Lagos </td>
-		<td>64</td>
-	</tr>
-	<tr>
-		<td>399</td>
-		<td>
-			<a href="https://github.com/adefemi">
-				<img src="https://avatars.githubusercontent.com/u/12401108?s=72&u=7a058d7895003ec04793cc0456caf38553d4c651&v=4" width="24" alt="Avatar of adefemi"> adefemi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adefemi">Copy rank badge</a><br/>
-			Adefemi Oseni
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/GreatAdefemi">GreatAdefemi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>64</td>
-	</tr>
-	<tr>
-		<td>400</td>
-		<td>
-			<a href="https://github.com/gold-olar">
-				<img src="https://avatars.githubusercontent.com/u/43508719?s=72&u=6139a7cb509bddc8c95de7a0c95f058b9b2f32f4&v=4" width="24" alt="Avatar of gold-olar"> gold-olar
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gold-olar">Copy rank badge</a><br/>
-			Samuel Olamide
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/gold_olar">gold_olar</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>63</td>
-	</tr>
-	<tr>
-		<td>401</td>
-		<td>
-			<a href="https://github.com/IfeOlulesi">
-				<img src="https://avatars.githubusercontent.com/u/53560106?s=72&u=659a9c157765f093cbced1af74681b9e65d8d502&v=4" width="24" alt="Avatar of IfeOlulesi"> IfeOlulesi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IfeOlulesi">Copy rank badge</a><br/>
-			Ife Abimbola-Olulesi
-		</td>
-		<td>Mtn Nigeria </td>
-		<td><a href="https://twitter.com/IfeOlulesi">IfeOlulesi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>63</td>
-	</tr>
-	<tr>
-		<td>402</td>
-		<td>
-			<a href="https://github.com/DanielMabadeje">
-				<img src="https://avatars.githubusercontent.com/u/44170956?s=72&u=62ef0b722771366f9f689ca018699af8bcafc764&v=4" width="24" alt="Avatar of DanielMabadeje"> DanielMabadeje
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DanielMabadeje">Copy rank badge</a><br/>
-			Daniel Mabadeje
-		</td>
-		<td>@phptalks </td>
-		<td><a href="https://twitter.com/mabadejedaniel1">mabadejedaniel1</a></td>
-		<td>Uyo, Nigeria</td>
-		<td>62</td>
-	</tr>
-	<tr>
-		<td>403</td>
-		<td>
-			<a href="https://github.com/tecnosam">
-				<img src="https://avatars.githubusercontent.com/u/49947131?s=72&u=09b421f54a0e0c8e2c884a64e2a8a8258cd9bade&v=4" width="24" alt="Avatar of tecnosam"> tecnosam
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tecnosam">Copy rank badge</a><br/>
-			Samuel Abolo
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/samuel_abolo">samuel_abolo</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>62</td>
-	</tr>
-	<tr>
-		<td>404</td>
-		<td>
-			<a href="https://github.com/Daniel-16">
-				<img src="https://avatars.githubusercontent.com/u/52180799?s=72&u=2ccffca6048858d6d05109d7063237e4c13c8d68&v=4" width="24" alt="Avatar of Daniel-16"> Daniel-16
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Daniel-16">Copy rank badge</a><br/>
-			Daniel Toba
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/danieltoba_">danieltoba_</a></td>
-		<td>Nigeria</td>
-		<td>60</td>
-	</tr>
-	<tr>
-		<td>405</td>
-		<td>
-			<a href="https://github.com/fadebowaley">
-				<img src="https://avatars.githubusercontent.com/u/13501307?s=72&u=bbd9bd5d5f4d942969739fd372091a327430aa9e&v=4" width="24" alt="Avatar of fadebowaley"> fadebowaley
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fadebowaley">Copy rank badge</a><br/>
-			Ademola Adebowale
-		</td>
-		<td>Brvcase Llc </td>
-		<td><a href="https://twitter.com/fadebowaley">fadebowaley</a></td>
-		<td>Lagos </td>
-		<td>60</td>
-	</tr>
-	<tr>
-		<td>406</td>
-		<td>
-			<a href="https://github.com/Yczar">
-				<img src="https://avatars.githubusercontent.com/u/32166619?s=72&u=ce83e6ff83c7b14235c7374454bf00eb373500fc&v=4" width="24" alt="Avatar of Yczar"> Yczar
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yczar">Copy rank badge</a><br/>
-			Ayotomide
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/czarify">czarify</a></td>
-		<td>Nigeria</td>
-		<td>59</td>
-	</tr>
-	<tr>
-		<td>407</td>
-		<td>
-			<a href="https://github.com/DavidCyrilTech">
-				<img src="https://avatars.githubusercontent.com/u/207528589?s=72&u=8b4d329efe8f8986429903e6b4c8b785860f1167&v=4" width="24" alt="Avatar of DavidCyrilTech"> DavidCyrilTech
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DavidCyrilTech">Copy rank badge</a><br/>
-			David Cyril
-		</td>
-		<td>@davidcyriltech </td>
-		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria</td>
-		<td>59</td>
-	</tr>
-	<tr>
-		<td>408</td>
-		<td>
-			<a href="https://github.com/mcObd">
-				<img src="https://avatars.githubusercontent.com/u/177794379?s=72&u=9faa2e11668fef66485cd66e2323a372c3f9b1cd&v=4" width="24" alt="Avatar of mcObd"> mcObd
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mcObd">Copy rank badge</a><br/>
-			Mcquendie Obodos
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>59</td>
-	</tr>
-	<tr>
 		<td>409</td>
 		<td>
-			<a href="https://github.com/Otutu11">
-				<img src="https://avatars.githubusercontent.com/u/187104055?s=72&u=bae9b691c35736dde7304972f920d9a3170b7368&v=4" width="24" alt="Avatar of Otutu11"> Otutu11
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Otutu11">Copy rank badge</a><br/>
-			Otutu Anslem Onyebuchi
+			<a href="https://github.com/coderonfleek">
+				<img src="https://avatars.githubusercontent.com/u/23564221?s=72&u=91513e0ca9563bf604495c9cdf988aa40f9fe044&v=4" width="24" alt="Avatar of coderonfleek"> coderonfleek
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#coderonfleek">Copy rank badge</a><br/>
+			Fikayo Adepoju
 		</td>
-		<td>Golden Viosam Nig. Ltd<br/></td>
+		<td>Fikitout Ict Solutions Ltd<br/></td>
 		<td>No Twitter Username</td>
-		<td>Portharcourt,Rivers State,  Nigeria</td>
-		<td>59</td>
+		<td>Nigeria</td>
+		<td>65</td>
 	</tr>
 	<tr>
 		<td>410</td>
+		<td>
+			<a href="https://github.com/inidaname">
+				<img src="https://avatars.githubusercontent.com/u/5090590?s=72&u=5494a5d3d659a6815d46c9ad50e069cf7f06ed91&v=4" width="24" alt="Avatar of inidaname"> inidaname
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#inidaname">Copy rank badge</a><br/>
+			Hassan Sani
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/inidaname">inidaname</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>62</td>
+	</tr>
+	<tr>
+		<td>411</td>
+		<td>
+			<a href="https://github.com/Dogiye12">
+				<img src="https://avatars.githubusercontent.com/u/205510717?s=72&u=8e215233e32fbf073de757342c5446b3186d16ff&v=4" width="24" alt="Avatar of Dogiye12"> Dogiye12
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Dogiye12">Copy rank badge</a><br/>
+			Amos  Meremu Dogiye
+		</td>
+		<td>Geosoft Global Innovation Limited<br/><br/></td>
+		<td>No Twitter Username</td>
+		<td>Portharcourt,Rivers State,  Nigeria</td>
+		<td>62</td>
+	</tr>
+	<tr>
+		<td>412</td>
+		<td>
+			<a href="https://github.com/Akajiaku11">
+				<img src="https://avatars.githubusercontent.com/u/112183089?s=72&u=6381737573e81dd88a988b4094b583c6cdfdb7c2&v=4" width="24" alt="Avatar of Akajiaku11"> Akajiaku11
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Akajiaku11">Copy rank badge</a><br/>
+			Ugochukwu Charles Akajiaku
+		</td>
+		<td>Golden Viosam Nig. Ltd<br/><br/></td>
+		<td>No Twitter Username</td>
+		<td>Portharcourt,Rivers State,  Nigeria</td>
+		<td>61</td>
+	</tr>
+	<tr>
+		<td>413</td>
+		<td>
+			<a href="https://github.com/sec-fortress">
+				<img src="https://avatars.githubusercontent.com/u/132317714?s=72&u=b9e5390aa1ac7a174f89f23bc47d1ba66d64397b&v=4" width="24" alt="Avatar of sec-fortress"> sec-fortress
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sec-fortress">Copy rank badge</a><br/>
+			Olaoluwa
+		</td>
+		<td>@5h4d0wbr0k3r5 </td>
+		<td><a href="https://twitter.com/Secfortress">Secfortress</a></td>
+		<td>Nigeria</td>
+		<td>60</td>
+	</tr>
+	<tr>
+		<td>414</td>
+		<td>
+			<a href="https://github.com/UfereSamuel">
+				<img src="https://avatars.githubusercontent.com/u/29275874?s=72&u=aef12ca7d384e47875e43ca8deb4c07f9fda826e&v=4" width="24" alt="Avatar of UfereSamuel"> UfereSamuel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#UfereSamuel">Copy rank badge</a><br/>
+			Ufere Samuel
+		</td>
+		<td>Nhub Nigeria </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>60</td>
+	</tr>
+	<tr>
+		<td>415</td>
+		<td>
+			<a href="https://github.com/sammyalwayscode">
+				<img src="https://avatars.githubusercontent.com/u/71500190?s=72&u=f400bd825dd8bf2f1c2fd41c62747703b7f9bf6c&v=4" width="24" alt="Avatar of sammyalwayscode"> sammyalwayscode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sammyalwayscode">Copy rank badge</a><br/>
+			Olorunda Samuel
+		</td>
+		<td>Codelab </td>
+		<td>No Twitter Username</td>
+		<td>13 Idewu Street Olodi Apapa Lagos Nigeria</td>
+		<td>59</td>
+	</tr>
+	<tr>
+		<td>416</td>
+		<td>
+			<a href="https://github.com/fayeloja">
+				<img src="https://avatars.githubusercontent.com/u/19909621?s=72&u=30fcace7fa1c5546487bdda75d519059680484d5&v=4" width="24" alt="Avatar of fayeloja"> fayeloja
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fayeloja">Copy rank badge</a><br/>
+			Fatai Ayeloja
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/fayeloja">fayeloja</a></td>
+		<td>Nigeria</td>
+		<td>59</td>
+	</tr>
+	<tr>
+		<td>417</td>
+		<td>
+			<a href="https://github.com/chibie">
+				<img src="https://avatars.githubusercontent.com/u/6025509?s=72&u=032b09450837ebf8a5c2e2aab7f4bb4f6680ae8c&v=4" width="24" alt="Avatar of chibie"> chibie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chibie">Copy rank badge</a><br/>
+			No Name
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/stchibie">stchibie</a></td>
+		<td>Nigeria</td>
+		<td>59</td>
+	</tr>
+	<tr>
+		<td>418</td>
+		<td>
+			<a href="https://github.com/elishatofunmi">
+				<img src="https://avatars.githubusercontent.com/u/26313302?s=72&u=4a42f22d1b6b218df3a1031fb37f515ec976ad1c&v=4" width="24" alt="Avatar of elishatofunmi"> elishatofunmi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elishatofunmi">Copy rank badge</a><br/>
+			Odemakinde Elisha Jesutofunmi
+		</td>
+		<td>@rectlabs </td>
+		<td><a href="https://twitter.com/elishatofunmi">elishatofunmi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>59</td>
+	</tr>
+	<tr>
+		<td>419</td>
+		<td>
+			<a href="https://github.com/hamzayawa">
+				<img src="https://avatars.githubusercontent.com/u/34207308?s=72&u=699890a7fe6fa0a60fa412133fbeacf4afbcaae8&v=4" width="24" alt="Avatar of hamzayawa"> hamzayawa
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#hamzayawa">Copy rank badge</a><br/>
+			Hamza Abdullahi
+		</td>
+		<td>Hamzayawa </td>
+		<td><a href="https://twitter.com/hamza_yawa">hamza_yawa</a></td>
+		<td>Sokoto, Nigeria</td>
+		<td>59</td>
+	</tr>
+	<tr>
+		<td>420</td>
+		<td>
+			<a href="https://github.com/Bibiwei-Pere">
+				<img src="https://avatars.githubusercontent.com/u/106984663?s=72&u=4c9b2628589d2dee947cca67d2652d779ab562a5&v=4" width="24" alt="Avatar of Bibiwei-Pere"> Bibiwei-Pere
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bibiwei-Pere">Copy rank badge</a><br/>
+			Bibiwei Pere
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Bibiwei_Pere">Bibiwei_Pere</a></td>
+		<td>Bayelsa, Nigeria</td>
+		<td>58</td>
+	</tr>
+	<tr>
+		<td>421</td>
 		<td>
 			<a href="https://github.com/Kiraadaves">
 				<img src="https://avatars.githubusercontent.com/u/85520528?s=72&u=7d3d3315e67cfc1bce095a24bf53e4b15c5ed865&v=4" width="24" alt="Avatar of Kiraadaves"> Kiraadaves
@@ -5437,33 +5580,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>58</td>
 	</tr>
 	<tr>
-		<td>411</td>
-		<td>
-			<a href="https://github.com/fykio">
-				<img src="https://avatars.githubusercontent.com/u/187876479?s=72&u=c41ea416dc65c795f2d43645cc747ce11c835085&v=4" width="24" alt="Avatar of fykio"> fykio
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fykio">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>58</td>
-	</tr>
-	<tr>
-		<td>412</td>
-		<td>
-			<a href="https://github.com/Youngestdev">
-				<img src="https://avatars.githubusercontent.com/u/31009679?s=72&u=9bb64ab616e010e0052acba0f49e5c9b85be4d2b&v=4" width="24" alt="Avatar of Youngestdev"> Youngestdev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Youngestdev">Copy rank badge</a><br/>
-			Abdulazeez Abdulazeez Adeshina
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria.</td>
-		<td>57</td>
-	</tr>
-	<tr>
-		<td>413</td>
+		<td>422</td>
 		<td>
 			<a href="https://github.com/Mcdavid95">
 				<img src="https://avatars.githubusercontent.com/u/26982204?s=72&u=43e07ce001a8c704cf0ec60842ca87bedca9b704&v=4" width="24" alt="Avatar of Mcdavid95"> Mcdavid95
@@ -5476,7 +5593,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>57</td>
 	</tr>
 	<tr>
-		<td>414</td>
+		<td>423</td>
 		<td>
 			<a href="https://github.com/KidiIT">
 				<img src="https://avatars.githubusercontent.com/u/146373396?s=72&u=5dd95c9aee68130cec33191d88f010a30eea5cb9&v=4" width="24" alt="Avatar of KidiIT"> KidiIT
@@ -5489,173 +5606,56 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>57</td>
 	</tr>
 	<tr>
-		<td>415</td>
-		<td>
-			<a href="https://github.com/techwithsam">
-				<img src="https://avatars.githubusercontent.com/u/42917957?s=72&u=8fd3a833adcae1548c2d84356eee9c387dfd2c07&v=4" width="24" alt="Avatar of techwithsam"> techwithsam
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#techwithsam">Copy rank badge</a><br/>
-			Samuel Adekunle
-		</td>
-		<td>1app Technologies  </td>
-		<td><a href="https://twitter.com/techwithsam_">techwithsam_</a></td>
-		<td>Nigeria</td>
-		<td>57</td>
-	</tr>
-	<tr>
-		<td>416</td>
-		<td>
-			<a href="https://github.com/sauban">
-				<img src="https://avatars.githubusercontent.com/u/3104856?s=72&u=b942a9bca3546f4e271adcd2d0e4d127835e024f&v=4" width="24" alt="Avatar of sauban"> sauban
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sauban">Copy rank badge</a><br/>
-			Lawal Sauban
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/__sauban">__sauban</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>56</td>
-	</tr>
-	<tr>
-		<td>417</td>
-		<td>
-			<a href="https://github.com/Princexz">
-				<img src="https://avatars.githubusercontent.com/u/77865154?s=72&u=7776e5f915cd5ce6d1339caaa4f0187d530cedfe&v=4" width="24" alt="Avatar of Princexz"> Princexz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Princexz">Copy rank badge</a><br/>
-			Prince Solomon 💻
-		</td>
-		<td>Google It Support Engineer<br/><br/></td>
-		<td><a href="https://twitter.com/datasoft_tech">datasoft_tech</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>55</td>
-	</tr>
-	<tr>
-		<td>418</td>
-		<td>
-			<a href="https://github.com/rammyblog">
-				<img src="https://avatars.githubusercontent.com/u/36502131?s=72&u=a53a4c2f9fd283a7bd27e3b5ba9751c8ec1eeb26&v=4" width="24" alt="Avatar of rammyblog"> rammyblog
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#rammyblog">Copy rank badge</a><br/>
-			Babatunde Onasanya
-		</td>
-		<td>@kudobuzz  </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>55</td>
-	</tr>
-	<tr>
-		<td>419</td>
-		<td>
-			<a href="https://github.com/kenzycodex">
-				<img src="https://avatars.githubusercontent.com/u/173614282?s=72&u=f87bfa618477bc3d82af83b473b3a1e8760ecd6d&v=4" width="24" alt="Avatar of kenzycodex"> kenzycodex
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kenzycodex">Copy rank badge</a><br/>
-			Creator Kenzy 💙
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/creatorkenzy">creatorkenzy</a></td>
-		<td>Nigeria</td>
-		<td>55</td>
-	</tr>
-	<tr>
-		<td>420</td>
-		<td>
-			<a href="https://github.com/vicodevv">
-				<img src="https://avatars.githubusercontent.com/u/55485439?s=72&u=3b5a3775791b1a194ea59f257f113a96a62eb44b&v=4" width="24" alt="Avatar of vicodevv"> vicodevv
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vicodevv">Copy rank badge</a><br/>
-			Omoniyi Victor
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>55</td>
-	</tr>
-	<tr>
-		<td>421</td>
-		<td>
-			<a href="https://github.com/jasonalakiri">
-				<img src="https://avatars.githubusercontent.com/u/253530562?s=72&u=5d3ed17724bb449b99d24c8d86d4a6a5a67c7ff4&v=4" width="24" alt="Avatar of jasonalakiri"> jasonalakiri
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#jasonalakiri">Copy rank badge</a><br/>
-			Jason Alakiri
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>54</td>
-	</tr>
-	<tr>
-		<td>422</td>
-		<td>
-			<a href="https://github.com/dr-nzube-anthony-anyanwu">
-				<img src="https://avatars.githubusercontent.com/u/111020521?s=72&u=a828f8b79a19f1c89ea73ba392a90841e5b56a31&v=4" width="24" alt="Avatar of dr-nzube-anthony-anyanwu"> dr-nzube-anthony-anyanwu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dr-nzube-anthony-anyanwu">Copy rank badge</a><br/>
-			Dr. Nzube Anthony Anyanwu
-		</td>
-		<td>Freelancer </td>
-		<td><a href="https://twitter.com/DrNzubeAI">DrNzubeAI</a></td>
-		<td>FCT Abuja</td>
-		<td>54</td>
-	</tr>
-	<tr>
-		<td>423</td>
-		<td>
-			<a href="https://github.com/sec-fortress">
-				<img src="https://avatars.githubusercontent.com/u/132317714?s=72&u=b9e5390aa1ac7a174f89f23bc47d1ba66d64397b&v=4" width="24" alt="Avatar of sec-fortress"> sec-fortress
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sec-fortress">Copy rank badge</a><br/>
-			Olaoluwa
-		</td>
-		<td>@5h4d0wbr0k3r5 </td>
-		<td><a href="https://twitter.com/Secfortress">Secfortress</a></td>
-		<td>Nigeria</td>
-		<td>54</td>
-	</tr>
-	<tr>
 		<td>424</td>
 		<td>
-			<a href="https://github.com/Tinny-Robot">
-				<img src="https://avatars.githubusercontent.com/u/87228776?s=72&u=f43fa5c0086aeaf06b1b93914f8831e25f4e4fdf&v=4" width="24" alt="Avatar of Tinny-Robot"> Tinny-Robot
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tinny-Robot">Copy rank badge</a><br/>
-			Handan, Nathaniel Treasure 
+			<a href="https://github.com/gentcod">
+				<img src="https://avatars.githubusercontent.com/u/55517265?s=72&u=cfc988a48f6d36a9ee56b13fc4a63a69e987944e&v=4" width="24" alt="Avatar of gentcod"> gentcod
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gentcod">Copy rank badge</a><br/>
+			Oyefule Oluwatayo
 		</td>
-		<td>@aibauchi  </td>
-		<td><a href="https://twitter.com/DeRealHandan">DeRealHandan</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>54</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/gentcod">gentcod</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>57</td>
 	</tr>
 	<tr>
 		<td>425</td>
 		<td>
-			<a href="https://github.com/TechByDami">
-				<img src="https://avatars.githubusercontent.com/u/110563322?s=72&u=bd8a06b8f1c590f6e7010d4fbd9e784b3f7758bf&v=4" width="24" alt="Avatar of TechByDami"> TechByDami
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TechByDami">Copy rank badge</a><br/>
-			AGBOOLA OLAWALE DAMILOLA
+			<a href="https://github.com/gloverola">
+				<img src="https://avatars.githubusercontent.com/u/59847935?s=72&u=64c123a6670dad22ef532e306ed4251e6662b25d&v=4" width="24" alt="Avatar of gloverola"> gloverola
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gloverola">Copy rank badge</a><br/>
+			Glover Olaoluwa
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/cybertech_03">cybertech_03</a></td>
-		<td>Nigeria</td>
-		<td>53</td>
+		<td>Bazaar Africa </td>
+		<td><a href="https://twitter.com/_itsglover">_itsglover</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>57</td>
 	</tr>
 	<tr>
 		<td>426</td>
 		<td>
-			<a href="https://github.com/devfunsho">
-				<img src="https://avatars.githubusercontent.com/u/11805571?s=72&u=269d5921c5478afbc95431f0c7836efe68880192&v=4" width="24" alt="Avatar of devfunsho"> devfunsho
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#devfunsho">Copy rank badge</a><br/>
-			Okubanjo Oluwafunsho
+			<a href="https://github.com/AkinAguda">
+				<img src="https://avatars.githubusercontent.com/u/39712415?s=72&u=655862ed07a9a126f127b50536f95cc49584a5ee&v=4" width="24" alt="Avatar of AkinAguda"> AkinAguda
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AkinAguda">Copy rank badge</a><br/>
+			Akinwunmi Aguda
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/devfunsho">devfunsho</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>53</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>57</td>
 	</tr>
 	<tr>
 		<td>427</td>
 		<td>
-			<a href="https://github.com/Taycode">
-				<img src="https://avatars.githubusercontent.com/u/36048005?s=72&u=930ad798ac663b424a408d62514ea63b2c415e3b&v=4" width="24" alt="Avatar of Taycode"> Taycode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Taycode">Copy rank badge</a><br/>
-			Abdulmateen Tairu
+			<a href="https://github.com/fazzy12">
+				<img src="https://avatars.githubusercontent.com/u/29349758?s=72&u=4902446530e11d371308293fcc12f3b57f65d7f1&v=4" width="24" alt="Avatar of fazzy12"> fazzy12
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fazzy12">Copy rank badge</a><br/>
+			ifeanyi kalu
 		</td>
-		<td>Invisible Technologies </td>
-		<td><a href="https://twitter.com/taycode">taycode</a></td>
-		<td>Nigeria</td>
-		<td>53</td>
+		<td>@agile-learning-inst </td>
+		<td><a href="https://twitter.com/devfazzy">devfazzy</a></td>
+		<td>lagos nigeria</td>
+		<td>57</td>
 	</tr>
 	<tr>
 		<td>428</td>
@@ -5668,10 +5668,114 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/samsss_a">samsss_a</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>53</td>
+		<td>56</td>
 	</tr>
 	<tr>
 		<td>429</td>
+		<td>
+			<a href="https://github.com/Adesoji1">
+				<img src="https://avatars.githubusercontent.com/u/20457308?s=72&u=513dc462479037dd33996ac8e5ea701c113ab670&v=4" width="24" alt="Avatar of Adesoji1"> Adesoji1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Adesoji1">Copy rank badge</a><br/>
+			Adesoji Alu
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/aealu">aealu</a></td>
+		<td>Nigeria</td>
+		<td>55</td>
+	</tr>
+	<tr>
+		<td>430</td>
+		<td>
+			<a href="https://github.com/CoderNamedHendrick">
+				<img src="https://avatars.githubusercontent.com/u/52936414?s=72&u=69c06ff46078e9a7a25808e1bd24bbff68147fb6&v=4" width="24" alt="Avatar of CoderNamedHendrick"> CoderNamedHendrick
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CoderNamedHendrick">Copy rank badge</a><br/>
+			Sebastine Odeh
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/H3ndrick_">H3ndrick_</a></td>
+		<td>Lagos, NG</td>
+		<td>55</td>
+	</tr>
+	<tr>
+		<td>431</td>
+		<td>
+			<a href="https://github.com/Kingsconsult">
+				<img src="https://avatars.githubusercontent.com/u/46958081?s=72&u=a882c07feb1cd23cb451f40c1450e65c7fdf16e5&v=4" width="24" alt="Avatar of Kingsconsult"> Kingsconsult
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Kingsconsult">Copy rank badge</a><br/>
+			Kingsley Okpara
+		</td>
+		<td>Bluechip Technologies </td>
+		<td><a href="https://twitter.com/KingsOkpara">KingsOkpara</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>55</td>
+	</tr>
+	<tr>
+		<td>432</td>
+		<td>
+			<a href="https://github.com/adeojoemmanuel">
+				<img src="https://avatars.githubusercontent.com/u/11583109?s=72&u=652f55fe250380a26782121246736830cba3f4e5&v=4" width="24" alt="Avatar of adeojoemmanuel"> adeojoemmanuel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeojoemmanuel">Copy rank badge</a><br/>
+			professor
+		</td>
+		<td>Www </td>
+		<td>No Twitter Username</td>
+		<td>nigeria</td>
+		<td>55</td>
+	</tr>
+	<tr>
+		<td>433</td>
+		<td>
+			<a href="https://github.com/Pelumiade">
+				<img src="https://avatars.githubusercontent.com/u/107613799?s=72&u=daf1e1a5e0416d7ffd2fbfedf54e0e321e98a0f5&v=4" width="24" alt="Avatar of Pelumiade"> Pelumiade
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pelumiade">Copy rank badge</a><br/>
+			_Labbie
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Afo_labbie">Afo_labbie</a></td>
+		<td>Nigeria </td>
+		<td>54</td>
+	</tr>
+	<tr>
+		<td>434</td>
+		<td>
+			<a href="https://github.com/Brymes">
+				<img src="https://avatars.githubusercontent.com/u/31880602?s=72&u=241ee87244ca39a10258e5eb2d85c183d15b70a6&v=4" width="24" alt="Avatar of Brymes"> Brymes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Brymes">Copy rank badge</a><br/>
+			Timothy Odebunmi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/OdebunmiTimothy">OdebunmiTimothy</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>54</td>
+	</tr>
+	<tr>
+		<td>435</td>
+		<td>
+			<a href="https://github.com/TechByDami">
+				<img src="https://avatars.githubusercontent.com/u/110563322?s=72&u=bd8a06b8f1c590f6e7010d4fbd9e784b3f7758bf&v=4" width="24" alt="Avatar of TechByDami"> TechByDami
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TechByDami">Copy rank badge</a><br/>
+			AGBOOLA OLAWALE DAMILOLA
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/cybertech_03">cybertech_03</a></td>
+		<td>Nigeria</td>
+		<td>53</td>
+	</tr>
+	<tr>
+		<td>436</td>
+		<td>
+			<a href="https://github.com/AjayiMike">
+				<img src="https://avatars.githubusercontent.com/u/48073701?s=72&u=d1b3d3d5e962fb5b097f4c7c29c4ca3265faecaa&v=4" width="24" alt="Avatar of AjayiMike"> AjayiMike
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AjayiMike">Copy rank badge</a><br/>
+			Ajayi Adekunle Michael
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Abuja, Federal Capital Territory, Nigera</td>
+		<td>53</td>
+	</tr>
+	<tr>
+		<td>437</td>
 		<td>
 			<a href="https://github.com/Uhiene">
 				<img src="https://avatars.githubusercontent.com/u/107491357?s=72&u=22e3f51fddef7f0e52a42867fee719ef16db6951&v=4" width="24" alt="Avatar of Uhiene"> Uhiene
@@ -5684,111 +5788,98 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>52</td>
 	</tr>
 	<tr>
-		<td>430</td>
+		<td>438</td>
 		<td>
-			<a href="https://github.com/heisdeku">
-				<img src="https://avatars.githubusercontent.com/u/42687078?s=72&u=09cc40a90efed09c4b2d20c0bf089d97250ff674&v=4" width="24" alt="Avatar of heisdeku"> heisdeku
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#heisdeku">Copy rank badge</a><br/>
-			Oluwaferanmi Adedokun
+			<a href="https://github.com/olumidayy">
+				<img src="https://avatars.githubusercontent.com/u/45070360?s=72&u=2eb41078496cc8235d2f9c5c84639b8b0733e671&v=4" width="24" alt="Avatar of olumidayy"> olumidayy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olumidayy">Copy rank badge</a><br/>
+			Olumide Nwosu
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td>@risevest  </td>
+		<td><a href="https://twitter.com/olumidenwosu">olumidenwosu</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>52</td>
+	</tr>
+	<tr>
+		<td>439</td>
+		<td>
+			<a href="https://github.com/Princexz">
+				<img src="https://avatars.githubusercontent.com/u/77865154?s=72&u=7776e5f915cd5ce6d1339caaa4f0187d530cedfe&v=4" width="24" alt="Avatar of Princexz"> Princexz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Princexz">Copy rank badge</a><br/>
+			Prince Solomon 💻
+		</td>
+		<td>Google It Support Engineer<br/><br/></td>
+		<td><a href="https://twitter.com/datasoft_tech">datasoft_tech</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>51</td>
 	</tr>
 	<tr>
-		<td>431</td>
+		<td>440</td>
 		<td>
-			<a href="https://github.com/adeniyii">
-				<img src="https://avatars.githubusercontent.com/u/52568775?s=72&u=d63f75fff6f7991747a3571c0901814debe09078&v=4" width="24" alt="Avatar of adeniyii"> adeniyii
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeniyii">Copy rank badge</a><br/>
-			dayo
-		</td>
-		<td>Mastraai </td>
-		<td><a href="https://twitter.com/dayodeniyi">dayodeniyi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>51</td>
-	</tr>
-	<tr>
-		<td>432</td>
-		<td>
-			<a href="https://github.com/KolaAdetola">
-				<img src="https://avatars.githubusercontent.com/u/167089100?s=72&u=e94fccaa7df07a2182af1ba6f3c1f7a64ddc54a1&v=4" width="24" alt="Avatar of KolaAdetola"> KolaAdetola
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#KolaAdetola">Copy rank badge</a><br/>
-			Kolawole Adetola
+			<a href="https://github.com/king101-bit">
+				<img src="https://avatars.githubusercontent.com/u/69579338?s=72&u=2c6b376299f9734727a5648ac35da5c1e326cb54&v=4" width="24" alt="Avatar of king101-bit"> king101-bit
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#king101-bit">Copy rank badge</a><br/>
+			Zack
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria </td>
+		<td>Nigeria</td>
 		<td>51</td>
 	</tr>
 	<tr>
-		<td>433</td>
+		<td>441</td>
 		<td>
-			<a href="https://github.com/Nonso-Analytics">
-				<img src="https://avatars.githubusercontent.com/u/103311967?s=72&u=c0e44807c872cae7134fa4a37bd1eda108c39f45&v=4" width="24" alt="Avatar of Nonso-Analytics"> Nonso-Analytics
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nonso-Analytics">Copy rank badge</a><br/>
-			Chinonso Okonkwo
+			<a href="https://github.com/adeleke123">
+				<img src="https://avatars.githubusercontent.com/u/51156057?s=72&u=cd207e8394afef2957761ab33709abbc769a202a&v=4" width="24" alt="Avatar of adeleke123"> adeleke123
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeleke123">Copy rank badge</a><br/>
+			Bakare Muideen Adeleke
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Nonso_Analytics">Nonso_Analytics</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>50</td>
+		<td>Miva Open University </td>
+		<td><a href="https://twitter.com/BBakare1234">BBakare1234</a></td>
+		<td>Lagos </td>
+		<td>51</td>
 	</tr>
 	<tr>
-		<td>434</td>
+		<td>442</td>
 		<td>
-			<a href="https://github.com/dejmartins">
-				<img src="https://avatars.githubusercontent.com/u/85448311?s=72&v=4" width="24" alt="Avatar of dejmartins"> dejmartins
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dejmartins">Copy rank badge</a><br/>
-			Jonathan Martins
+			<a href="https://github.com/techwithsam">
+				<img src="https://avatars.githubusercontent.com/u/42917957?s=72&u=8fd3a833adcae1548c2d84356eee9c387dfd2c07&v=4" width="24" alt="Avatar of techwithsam"> techwithsam
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#techwithsam">Copy rank badge</a><br/>
+			Samuel Adekunle
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>50</td>
-	</tr>
-	<tr>
-		<td>435</td>
-		<td>
-			<a href="https://github.com/aeadedoyin">
-				<img src="https://avatars.githubusercontent.com/u/20503883?s=72&u=7781c6655082ef885170a6d1819758b1110ac2b0&v=4" width="24" alt="Avatar of aeadedoyin"> aeadedoyin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#aeadedoyin">Copy rank badge</a><br/>
-			Adedoyin Akande
-		</td>
-		<td>@paystackhq  </td>
-		<td><a href="https://twitter.com/aeadedoyin">aeadedoyin</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>50</td>
-	</tr>
-	<tr>
-		<td>436</td>
-		<td>
-			<a href="https://github.com/TG-Codes">
-				<img src="https://avatars.githubusercontent.com/u/44888315?s=72&u=38b81811d0e4c71fbddcc93d81330e5cf39e13d9&v=4" width="24" alt="Avatar of TG-Codes"> TG-Codes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TG-Codes">Copy rank badge</a><br/>
-			ThankGod Kalu
-		</td>
-		<td>Abia Tech Hub </td>
-		<td><a href="https://twitter.com/tgblinkss">tgblinkss</a></td>
+		<td>1app Technologies  </td>
+		<td><a href="https://twitter.com/techwithsam_">techwithsam_</a></td>
 		<td>Nigeria</td>
 		<td>50</td>
 	</tr>
 	<tr>
-		<td>437</td>
+		<td>443</td>
 		<td>
-			<a href="https://github.com/Joshuafolorunsho">
-				<img src="https://avatars.githubusercontent.com/u/55793353?s=72&u=4096307be039e049c05d0a75ed5ce756faa8fc8b&v=4" width="24" alt="Avatar of Joshuafolorunsho"> Joshuafolorunsho
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Joshuafolorunsho">Copy rank badge</a><br/>
-			Joshua Folorunsho
+			<a href="https://github.com/segunfrancis">
+				<img src="https://avatars.githubusercontent.com/u/19410276?s=72&u=d4558a0387c2fc666c4a1823db070a3fbb63bf39&v=4" width="24" alt="Avatar of segunfrancis"> segunfrancis
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#segunfrancis">Copy rank badge</a><br/>
+			Segun Francis
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/joshfolorunsho">joshfolorunsho</a></td>
-		<td>Lagos</td>
-		<td>49</td>
+		<td>No Twitter Username</td>
+		<td>Port Harcourt, Nigeria</td>
+		<td>50</td>
 	</tr>
 	<tr>
-		<td>438</td>
+		<td>444</td>
+		<td>
+			<a href="https://github.com/fadebowaley">
+				<img src="https://avatars.githubusercontent.com/u/13501307?s=72&u=bbd9bd5d5f4d942969739fd372091a327430aa9e&v=4" width="24" alt="Avatar of fadebowaley"> fadebowaley
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#fadebowaley">Copy rank badge</a><br/>
+			Ademola Adebowale
+		</td>
+		<td>Brvcase Llc </td>
+		<td><a href="https://twitter.com/fadebowaley">fadebowaley</a></td>
+		<td>Lagos </td>
+		<td>50</td>
+	</tr>
+	<tr>
+		<td>445</td>
 		<td>
 			<a href="https://github.com/TaslimOseni">
 				<img src="https://avatars.githubusercontent.com/u/19727515?s=72&u=aade56111423a4c5a354d4b6e22e5ab32f11b90f&v=4" width="24" alt="Avatar of TaslimOseni"> TaslimOseni
@@ -5801,46 +5892,72 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>49</td>
 	</tr>
 	<tr>
-		<td>439</td>
+		<td>446</td>
 		<td>
-			<a href="https://github.com/gloverola">
-				<img src="https://avatars.githubusercontent.com/u/59847935?s=72&u=64c123a6670dad22ef532e306ed4251e6662b25d&v=4" width="24" alt="Avatar of gloverola"> gloverola
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gloverola">Copy rank badge</a><br/>
-			Glover Olaoluwa
+			<a href="https://github.com/developerslearnit">
+				<img src="https://avatars.githubusercontent.com/u/19668944?s=72&u=716f672327e3586cf503a66b7bc8d55f2943b6bf&v=4" width="24" alt="Avatar of developerslearnit"> developerslearnit
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#developerslearnit">Copy rank badge</a><br/>
+			Adesina Mark Omoniyi
 		</td>
-		<td>Bazaar Africa </td>
-		<td><a href="https://twitter.com/_itsglover">_itsglover</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>48</td>
-	</tr>
-	<tr>
-		<td>440</td>
-		<td>
-			<a href="https://github.com/alli-Codes">
-				<img src="https://avatars.githubusercontent.com/u/89625091?s=72&u=3fe9c0fd3c70a04bb375869ac892f08e9d65bb95&v=4" width="24" alt="Avatar of alli-Codes"> alli-Codes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#alli-Codes">Copy rank badge</a><br/>
-			Evans Allison
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/alli_codes">alli_codes</a></td>
-		<td>Bonny Island, Rivers State, Nigeria</td>
-		<td>48</td>
-	</tr>
-	<tr>
-		<td>441</td>
-		<td>
-			<a href="https://github.com/mildsam">
-				<img src="https://avatars.githubusercontent.com/u/110861638?s=72&u=6c53ea1c17d03d13e73265dfd4f33f50062e11f2&v=4" width="24" alt="Avatar of mildsam"> mildsam
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mildsam">Copy rank badge</a><br/>
-			Samuel Idakwo
-		</td>
-		<td>No Company</td>
+		<td>Simplex Business Solutions </td>
 		<td>No Twitter Username</td>
-		<td>Nigeria</td>
+		<td>Lagos, Nigeria</td>
+		<td>49</td>
+	</tr>
+	<tr>
+		<td>447</td>
+		<td>
+			<a href="https://github.com/taiwofelix35">
+				<img src="https://avatars.githubusercontent.com/u/74764413?s=72&u=8d6e5ed5f5bb2f7d9cc3d54d87152507bbcc5389&v=4" width="24" alt="Avatar of taiwofelix35"> taiwofelix35
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#taiwofelix35">Copy rank badge</a><br/>
+			CyberFelix
+		</td>
+		<td>Crypto Machine  </td>
+		<td><a href="https://twitter.com/Felixtaiwo12">Felixtaiwo12</a></td>
+		<td>Lagos Nigeria </td>
 		<td>48</td>
 	</tr>
 	<tr>
-		<td>442</td>
+		<td>448</td>
+		<td>
+			<a href="https://github.com/Official0mega">
+				<img src="https://avatars.githubusercontent.com/u/122806822?s=72&u=d8dd91c3cadba4302a04d41d53e23fe3cb75617c&v=4" width="24" alt="Avatar of Official0mega"> Official0mega
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Official0mega">Copy rank badge</a><br/>
+			Prof. James D. T.
+		</td>
+		<td>Codeversehub </td>
+		<td><a href="https://twitter.com/Official0mega">Official0mega</a></td>
+		<td>Lagos State, Nigeria</td>
+		<td>48</td>
+	</tr>
+	<tr>
+		<td>449</td>
+		<td>
+			<a href="https://github.com/DavidCyrilTech">
+				<img src="https://avatars.githubusercontent.com/u/207528589?s=72&u=8b4d329efe8f8986429903e6b4c8b785860f1167&v=4" width="24" alt="Avatar of DavidCyrilTech"> DavidCyrilTech
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#DavidCyrilTech">Copy rank badge</a><br/>
+			David Cyril
+		</td>
+		<td>@davidcyriltech </td>
+		<td>No Twitter Username</td>
+		<td>Abuja, Nigeria</td>
+		<td>47</td>
+	</tr>
+	<tr>
+		<td>450</td>
+		<td>
+			<a href="https://github.com/Vhytor">
+				<img src="https://avatars.githubusercontent.com/u/81149388?s=72&u=81f9d74ffe4220dbc5fb5abade05c524448f739a&v=4" width="24" alt="Avatar of Vhytor"> Vhytor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vhytor">Copy rank badge</a><br/>
+			Ikechukwu Victor Chukwunyerem
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/OG_Vendor">OG_Vendor</a></td>
+		<td> Lagos</td>
+		<td>47</td>
+	</tr>
+	<tr>
+		<td>451</td>
 		<td>
 			<a href="https://github.com/Mbaoma">
 				<img src="https://avatars.githubusercontent.com/u/49791498?s=72&u=0d2ba101aa0ad7b5c2232bdeb778ebbeaa02288f&v=4" width="24" alt="Avatar of Mbaoma"> Mbaoma
@@ -5853,20 +5970,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>47</td>
 	</tr>
 	<tr>
-		<td>443</td>
+		<td>452</td>
 		<td>
-			<a href="https://github.com/developerslearnit">
-				<img src="https://avatars.githubusercontent.com/u/19668944?s=72&u=716f672327e3586cf503a66b7bc8d55f2943b6bf&v=4" width="24" alt="Avatar of developerslearnit"> developerslearnit
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#developerslearnit">Copy rank badge</a><br/>
-			Adesina Mark Omoniyi
+			<a href="https://github.com/dinyangetoh">
+				<img src="https://avatars.githubusercontent.com/u/1701796?s=72&u=153e1dc664d276dfd10578f180d88a840e472706&v=4" width="24" alt="Avatar of dinyangetoh"> dinyangetoh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dinyangetoh">Copy rank badge</a><br/>
+			David Inyang-Etoh
 		</td>
-		<td>Simplex Business Solutions </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
+		<td>Uyo, Nigeria</td>
 		<td>47</td>
 	</tr>
 	<tr>
-		<td>444</td>
+		<td>453</td>
 		<td>
 			<a href="https://github.com/mathiasgodwin">
 				<img src="https://avatars.githubusercontent.com/u/51170962?s=72&u=199469593559e8b671ce9089c41160831138f16a&v=4" width="24" alt="Avatar of mathiasgodwin"> mathiasgodwin
@@ -5879,20 +5996,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>47</td>
 	</tr>
 	<tr>
-		<td>445</td>
+		<td>454</td>
 		<td>
-			<a href="https://github.com/Ephraim67">
-				<img src="https://avatars.githubusercontent.com/u/90705943?s=72&u=8300bb2c54a45580f1ed93da655b729caa53776b&v=4" width="24" alt="Avatar of Ephraim67"> Ephraim67
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ephraim67">Copy rank badge</a><br/>
-			Ephraim Christain Norbert
+			<a href="https://github.com/vunderkind">
+				<img src="https://avatars.githubusercontent.com/u/13500685?s=72&u=2b2f1c987f677a96faa858745d77c0a8e0c061f0&v=4" width="24" alt="Avatar of vunderkind"> vunderkind
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vunderkind">Copy rank badge</a><br/>
+			mogwai.
 		</td>
-		<td>Primforte Technologies Limited </td>
-		<td><a href="https://twitter.com/ephraim_norbert">ephraim_norbert</a></td>
-		<td>Nigeria</td>
-		<td>47</td>
+		<td>Entropic </td>
+		<td>No Twitter Username</td>
+		<td>Lagos city</td>
+		<td>46</td>
 	</tr>
 	<tr>
-		<td>446</td>
+		<td>455</td>
 		<td>
 			<a href="https://github.com/Eranmonnie">
 				<img src="https://avatars.githubusercontent.com/u/81470237?s=72&u=bc66825f246ef6ee97edf2170931fd4f3bf8bfa8&v=4" width="24" alt="Avatar of Eranmonnie"> Eranmonnie
@@ -5905,33 +6022,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>46</td>
 	</tr>
 	<tr>
-		<td>447</td>
+		<td>456</td>
 		<td>
-			<a href="https://github.com/BarkaBoss">
-				<img src="https://avatars.githubusercontent.com/u/3891898?s=72&u=a8d3aac4be9faf35457702b9bd9fd528996bfc39&v=4" width="24" alt="Avatar of BarkaBoss"> BarkaBoss
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BarkaBoss">Copy rank badge</a><br/>
-			Barka Fori
+			<a href="https://github.com/Tinny-Robot">
+				<img src="https://avatars.githubusercontent.com/u/87228776?s=72&u=f43fa5c0086aeaf06b1b93914f8831e25f4e4fdf&v=4" width="24" alt="Avatar of Tinny-Robot"> Tinny-Robot
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tinny-Robot">Copy rank badge</a><br/>
+			Handan, Nathaniel Treasure 
+		</td>
+		<td>@aibauchi  </td>
+		<td><a href="https://twitter.com/DeRealHandan">DeRealHandan</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>46</td>
+	</tr>
+	<tr>
+		<td>457</td>
+		<td>
+			<a href="https://github.com/KolaAdetola">
+				<img src="https://avatars.githubusercontent.com/u/167089100?s=72&u=e94fccaa7df07a2182af1ba6f3c1f7a64ddc54a1&v=4" width="24" alt="Avatar of KolaAdetola"> KolaAdetola
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#KolaAdetola">Copy rank badge</a><br/>
+			Kolawole Adetola
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>45</td>
+		<td>Abuja, Nigeria </td>
+		<td>46</td>
 	</tr>
 	<tr>
-		<td>448</td>
-		<td>
-			<a href="https://github.com/vunderkind">
-				<img src="https://avatars.githubusercontent.com/u/13500685?s=72&u=2b2f1c987f677a96faa858745d77c0a8e0c061f0&v=4" width="24" alt="Avatar of vunderkind"> vunderkind
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vunderkind">Copy rank badge</a><br/>
-			mogwai.
-		</td>
-		<td>Entropic </td>
-		<td>No Twitter Username</td>
-		<td>Lagos city</td>
-		<td>45</td>
-	</tr>
-	<tr>
-		<td>449</td>
+		<td>458</td>
 		<td>
 			<a href="https://github.com/Dorcastunmise">
 				<img src="https://avatars.githubusercontent.com/u/105108549?s=72&u=b175036b830af5b1473e7380518cc25943dd8352&v=4" width="24" alt="Avatar of Dorcastunmise"> Dorcastunmise
@@ -5944,134 +6061,17 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>45</td>
 	</tr>
 	<tr>
-		<td>450</td>
-		<td>
-			<a href="https://github.com/Oginn">
-				<img src="https://avatars.githubusercontent.com/u/60217970?s=72&u=367c93ff12724eb95d3ad4a7a915d5f6d087b41d&v=4" width="24" alt="Avatar of Oginn"> Oginn
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Oginn">Copy rank badge</a><br/>
-			Oginni Adeniyi Matthew
-		</td>
-		<td>Omatech </td>
-		<td><a href="https://twitter.com/OmattechAde">OmattechAde</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>45</td>
-	</tr>
-	<tr>
-		<td>451</td>
-		<td>
-			<a href="https://github.com/Progress2002">
-				<img src="https://avatars.githubusercontent.com/u/100991162?s=72&u=7cc8b4cf081fd315c2a560774a119fb90da06fb0&v=4" width="24" alt="Avatar of Progress2002"> Progress2002
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Progress2002">Copy rank badge</a><br/>
-			Progress
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Progress_2002">Progress_2002</a></td>
-		<td>Lagos Nigeria</td>
-		<td>45</td>
-	</tr>
-	<tr>
-		<td>452</td>
-		<td>
-			<a href="https://github.com/gospelin">
-				<img src="https://avatars.githubusercontent.com/u/30786005?s=72&u=1f96c4e3aacd35fb990609a987c5112ba9799405&v=4" width="24" alt="Avatar of gospelin"> gospelin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gospelin">Copy rank badge</a><br/>
-			GIGO
-		</td>
-		<td>Gigo Technologies  </td>
-		<td><a href="https://twitter.com/GospelIsaac1">GospelIsaac1</a></td>
-		<td>Aba, Abia State, Nigeria.</td>
-		<td>44</td>
-	</tr>
-	<tr>
-		<td>453</td>
-		<td>
-			<a href="https://github.com/dinyangetoh">
-				<img src="https://avatars.githubusercontent.com/u/1701796?s=72&u=153e1dc664d276dfd10578f180d88a840e472706&v=4" width="24" alt="Avatar of dinyangetoh"> dinyangetoh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dinyangetoh">Copy rank badge</a><br/>
-			David Inyang-Etoh
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Uyo, Nigeria</td>
-		<td>44</td>
-	</tr>
-	<tr>
-		<td>454</td>
-		<td>
-			<a href="https://github.com/Khelechy">
-				<img src="https://avatars.githubusercontent.com/u/31822485?s=72&u=415635db4b076479172c52dc85dea59482ebd44e&v=4" width="24" alt="Avatar of Khelechy"> Khelechy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Khelechy">Copy rank badge</a><br/>
-			Kelechi Onyekwere
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Khelechy1337">Khelechy1337</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>43</td>
-	</tr>
-	<tr>
-		<td>455</td>
-		<td>
-			<a href="https://github.com/CoderNamedHendrick">
-				<img src="https://avatars.githubusercontent.com/u/52936414?s=72&u=69c06ff46078e9a7a25808e1bd24bbff68147fb6&v=4" width="24" alt="Avatar of CoderNamedHendrick"> CoderNamedHendrick
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CoderNamedHendrick">Copy rank badge</a><br/>
-			Sebastine Odeh
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/H3ndrick_">H3ndrick_</a></td>
-		<td>Lagos, NG</td>
-		<td>43</td>
-	</tr>
-	<tr>
-		<td>456</td>
-		<td>
-			<a href="https://github.com/Vhytor">
-				<img src="https://avatars.githubusercontent.com/u/81149388?s=72&u=81f9d74ffe4220dbc5fb5abade05c524448f739a&v=4" width="24" alt="Avatar of Vhytor"> Vhytor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Vhytor">Copy rank badge</a><br/>
-			Ikechukwu Victor Chukwunyerem
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/OG_Vendor">OG_Vendor</a></td>
-		<td> Lagos</td>
-		<td>42</td>
-	</tr>
-	<tr>
-		<td>457</td>
-		<td>
-			<a href="https://github.com/ryanfavour4">
-				<img src="https://avatars.githubusercontent.com/u/87520763?s=72&u=b011347a55c3e54e851cb8b4d44805c16378a747&v=4" width="24" alt="Avatar of ryanfavour4"> ryanfavour4
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ryanfavour4">Copy rank badge</a><br/>
-			Favour ryan Chukwuka
-		</td>
-		<td>@techbeaver </td>
-		<td><a href="https://twitter.com/ryanfavour4">ryanfavour4</a></td>
-		<td>Nigeria 🇳🇬</td>
-		<td>42</td>
-	</tr>
-	<tr>
-		<td>458</td>
-		<td>
-			<a href="https://github.com/Oluchi5">
-				<img src="https://avatars.githubusercontent.com/u/98660742?s=72&u=4962f99b3355f40e516586b27d3221645a9dec36&v=4" width="24" alt="Avatar of Oluchi5"> Oluchi5
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Oluchi5">Copy rank badge</a><br/>
-			Mary Anene
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>42</td>
-	</tr>
-	<tr>
 		<td>459</td>
 		<td>
-			<a href="https://github.com/segunfrancis">
-				<img src="https://avatars.githubusercontent.com/u/19410276?s=72&u=d4558a0387c2fc666c4a1823db070a3fbb63bf39&v=4" width="24" alt="Avatar of segunfrancis"> segunfrancis
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#segunfrancis">Copy rank badge</a><br/>
-			Segun Francis
+			<a href="https://github.com/mubarakumn">
+				<img src="https://avatars.githubusercontent.com/u/113553040?s=72&u=f9545fe2ab894fc881ccdfc376b4762fb8479f1a&v=4" width="24" alt="Avatar of mubarakumn"> mubarakumn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mubarakumn">Copy rank badge</a><br/>
+			Mubarak Usman
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Port Harcourt, Nigeria</td>
-		<td>42</td>
+		<td><a href="https://twitter.com/mubarakumn">mubarakumn</a></td>
+		<td>Nigeria </td>
+		<td>44</td>
 	</tr>
 	<tr>
 		<td>460</td>
@@ -6084,88 +6084,218 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Digital Witch </td>
 		<td><a href="https://twitter.com/FaustinaNwokolo">FaustinaNwokolo</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>42</td>
+		<td>44</td>
 	</tr>
 	<tr>
 		<td>461</td>
 		<td>
-			<a href="https://github.com/taiwofelix35">
-				<img src="https://avatars.githubusercontent.com/u/74764413?s=72&u=8d6e5ed5f5bb2f7d9cc3d54d87152507bbcc5389&v=4" width="24" alt="Avatar of taiwofelix35"> taiwofelix35
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#taiwofelix35">Copy rank badge</a><br/>
-			CyberFelix
+			<a href="https://github.com/Progress2002">
+				<img src="https://avatars.githubusercontent.com/u/100991162?s=72&u=7cc8b4cf081fd315c2a560774a119fb90da06fb0&v=4" width="24" alt="Avatar of Progress2002"> Progress2002
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Progress2002">Copy rank badge</a><br/>
+			Progress
 		</td>
-		<td>Crypto Machine  </td>
-		<td><a href="https://twitter.com/Felixtaiwo12">Felixtaiwo12</a></td>
-		<td>Lagos Nigeria </td>
-		<td>40</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Progress_2002">Progress_2002</a></td>
+		<td>Lagos Nigeria</td>
+		<td>44</td>
 	</tr>
 	<tr>
 		<td>462</td>
 		<td>
-			<a href="https://github.com/Ndohjapan">
-				<img src="https://avatars.githubusercontent.com/u/40809813?s=72&u=6ad5ef60243fbdc57c1528ee75cff8b3e05ea568&v=4" width="24" alt="Avatar of Ndohjapan"> Ndohjapan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ndohjapan">Copy rank badge</a><br/>
-			Ndoh Joel
+			<a href="https://github.com/BarkaBoss">
+				<img src="https://avatars.githubusercontent.com/u/3891898?s=72&u=a8d3aac4be9faf35457702b9bd9fd528996bfc39&v=4" width="24" alt="Avatar of BarkaBoss"> BarkaBoss
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BarkaBoss">Copy rank badge</a><br/>
+			Barka Fori
 		</td>
-		<td>@fuspay </td>
-		<td><a href="https://twitter.com/ndohjoel">ndohjoel</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>40</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>43</td>
 	</tr>
 	<tr>
 		<td>463</td>
 		<td>
-			<a href="https://github.com/zinotrust">
-				<img src="https://avatars.githubusercontent.com/u/68476290?s=72&u=d8a3669f668fa69e72d2b6fee45a550bae74a692&v=4" width="24" alt="Avatar of zinotrust"> zinotrust
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#zinotrust">Copy rank badge</a><br/>
-			Ewomazino Akpareva
+			<a href="https://github.com/Joshuafolorunsho">
+				<img src="https://avatars.githubusercontent.com/u/55793353?s=72&u=4096307be039e049c05d0a75ed5ce756faa8fc8b&v=4" width="24" alt="Avatar of Joshuafolorunsho"> Joshuafolorunsho
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Joshuafolorunsho">Copy rank badge</a><br/>
+			Joshua Folorunsho
 		</td>
-		<td>Self Employed </td>
-		<td><a href="https://twitter.com/ZinoTrust">ZinoTrust</a></td>
-		<td>Abuja, Nigeria</td>
-		<td>38</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/joshfolorunsho">joshfolorunsho</a></td>
+		<td>Lagos</td>
+		<td>43</td>
 	</tr>
 	<tr>
 		<td>464</td>
 		<td>
-			<a href="https://github.com/mubarakumn">
-				<img src="https://avatars.githubusercontent.com/u/113553040?s=72&u=f9545fe2ab894fc881ccdfc376b4762fb8479f1a&v=4" width="24" alt="Avatar of mubarakumn"> mubarakumn
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mubarakumn">Copy rank badge</a><br/>
-			Mubarak Usman
+			<a href="https://github.com/johnkoye19">
+				<img src="https://avatars.githubusercontent.com/u/93558021?s=72&u=923f3057d6d54073efec145df66eeda25b0589eb&v=4" width="24" alt="Avatar of johnkoye19"> johnkoye19
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#johnkoye19">Copy rank badge</a><br/>
+			John Kenechukwu Okoye
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/mubarakumn">mubarakumn</a></td>
-		<td>Nigeria </td>
-		<td>38</td>
+		<td><a href="https://twitter.com/johnkoye_19">johnkoye_19</a></td>
+		<td>Nigeria</td>
+		<td>43</td>
 	</tr>
 	<tr>
 		<td>465</td>
 		<td>
-			<a href="https://github.com/libracoder">
-				<img src="https://avatars.githubusercontent.com/u/32944039?s=72&u=a3d73f1cf15c16143d51e22e979e849861f81326&v=4" width="24" alt="Avatar of libracoder"> libracoder
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#libracoder">Copy rank badge</a><br/>
-			Precious Okwu
+			<a href="https://github.com/Oginn">
+				<img src="https://avatars.githubusercontent.com/u/60217970?s=72&u=367c93ff12724eb95d3ad4a7a915d5f6d087b41d&v=4" width="24" alt="Avatar of Oginn"> Oginn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Oginn">Copy rank badge</a><br/>
+			Oginni Adeniyi Matthew
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>38</td>
+		<td>Omatech </td>
+		<td><a href="https://twitter.com/OmattechAde">OmattechAde</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>42</td>
 	</tr>
 	<tr>
 		<td>466</td>
 		<td>
-			<a href="https://github.com/Adeyinka-hub">
-				<img src="https://avatars.githubusercontent.com/u/55559465?s=72&u=ad94dd73f1969212cc7bfb4cf2ecc3697bc74d03&v=4" width="24" alt="Avatar of Adeyinka-hub"> Adeyinka-hub
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Adeyinka-hub">Copy rank badge</a><br/>
-			Adeyinka Michael Sotunde
+			<a href="https://github.com/9jaswag">
+				<img src="https://avatars.githubusercontent.com/u/8125356?s=72&u=493bd9f9dd5a2f541727e5e99c2231fb75bfb334&v=4" width="24" alt="Avatar of 9jaswag"> 9jaswag
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#9jaswag">Copy rank badge</a><br/>
+			Chuks Opia
 		</td>
-		<td>Lahascom </td>
+		<td>@localitos </td>
 		<td>No Twitter Username</td>
-		<td>LAGOS, NIGERIA.</td>
-		<td>37</td>
+		<td>Lagos, Nigeria</td>
+		<td>41</td>
 	</tr>
 	<tr>
 		<td>467</td>
+		<td>
+			<a href="https://github.com/preciousimo">
+				<img src="https://avatars.githubusercontent.com/u/47305153?s=72&u=6e1d93f7955cbfc1bc77aa29c7b1ef02ac5455a6&v=4" width="24" alt="Avatar of preciousimo"> preciousimo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#preciousimo">Copy rank badge</a><br/>
+			Precious Imoniakemu
+		</td>
+		<td>The Republic </td>
+		<td><a href="https://twitter.com/preciousimo2">preciousimo2</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>40</td>
+	</tr>
+	<tr>
+		<td>468</td>
+		<td>
+			<a href="https://github.com/maesterzak">
+				<img src="https://avatars.githubusercontent.com/u/65318935?s=72&u=311d47a196e590293d38d289199aa59e635dffc4&v=4" width="24" alt="Avatar of maesterzak"> maesterzak
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#maesterzak">Copy rank badge</a><br/>
+			Abubakar Zakari
+		</td>
+		<td>Devmaesters </td>
+		<td><a href="https://twitter.com/devmaesters">devmaesters</a></td>
+		<td>Nigeria</td>
+		<td>40</td>
+	</tr>
+	<tr>
+		<td>469</td>
+		<td>
+			<a href="https://github.com/Khelechy">
+				<img src="https://avatars.githubusercontent.com/u/31822485?s=72&u=415635db4b076479172c52dc85dea59482ebd44e&v=4" width="24" alt="Avatar of Khelechy"> Khelechy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Khelechy">Copy rank badge</a><br/>
+			Kelechi Onyekwere
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Khelechy1337">Khelechy1337</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>470</td>
+		<td>
+			<a href="https://github.com/AbdussamadYisau">
+				<img src="https://avatars.githubusercontent.com/u/45614149?s=72&u=a41027f7c662157e10e054f3951d5e3530e0c857&v=4" width="24" alt="Avatar of AbdussamadYisau"> AbdussamadYisau
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AbdussamadYisau">Copy rank badge</a><br/>
+			Abdussamad Yisau
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>471</td>
+		<td>
+			<a href="https://github.com/Fv-tima">
+				<img src="https://avatars.githubusercontent.com/u/100707292?s=72&u=8a3bc453a082c57faea8f3d0596a337265b62500&v=4" width="24" alt="Avatar of Fv-tima"> Fv-tima
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Fv-tima">Copy rank badge</a><br/>
+			Fatima Oluwalogbon
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Zvhra2">Zvhra2</a></td>
+		<td>Ilorin, Nigeria </td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>472</td>
+		<td>
+			<a href="https://github.com/Ephraim67">
+				<img src="https://avatars.githubusercontent.com/u/90705943?s=72&u=8300bb2c54a45580f1ed93da655b729caa53776b&v=4" width="24" alt="Avatar of Ephraim67"> Ephraim67
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ephraim67">Copy rank badge</a><br/>
+			Ephraim Christain Norbert
+		</td>
+		<td>Primforte Technologies Limited </td>
+		<td><a href="https://twitter.com/ephraim_norbert">ephraim_norbert</a></td>
+		<td>Nigeria</td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>473</td>
+		<td>
+			<a href="https://github.com/Sayrarh">
+				<img src="https://avatars.githubusercontent.com/u/95746919?s=72&u=7d961551f62c4ef021df1c1889e6a7dacd8a697e&v=4" width="24" alt="Avatar of Sayrarh"> Sayrarh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Sayrarh">Copy rank badge</a><br/>
+			Oluwatosin Serah
+		</td>
+		<td>Web3ladies </td>
+		<td><a href="https://twitter.com/SerahOluwatosin">SerahOluwatosin</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>39</td>
+	</tr>
+	<tr>
+		<td>474</td>
+		<td>
+			<a href="https://github.com/Nonso-Analytics">
+				<img src="https://avatars.githubusercontent.com/u/103311967?s=72&u=c0e44807c872cae7134fa4a37bd1eda108c39f45&v=4" width="24" alt="Avatar of Nonso-Analytics"> Nonso-Analytics
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nonso-Analytics">Copy rank badge</a><br/>
+			Chinonso Okonkwo
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Nonso_Analytics">Nonso_Analytics</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>38</td>
+	</tr>
+	<tr>
+		<td>475</td>
+		<td>
+			<a href="https://github.com/Otutu11">
+				<img src="https://avatars.githubusercontent.com/u/187104055?s=72&u=bae9b691c35736dde7304972f920d9a3170b7368&v=4" width="24" alt="Avatar of Otutu11"> Otutu11
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Otutu11">Copy rank badge</a><br/>
+			Otutu Anslem Onyebuchi
+		</td>
+		<td>Golden Viosam Nig. Ltd<br/></td>
+		<td>No Twitter Username</td>
+		<td>Portharcourt,Rivers State,  Nigeria</td>
+		<td>37</td>
+	</tr>
+	<tr>
+		<td>476</td>
+		<td>
+			<a href="https://github.com/AsaoluElijah">
+				<img src="https://avatars.githubusercontent.com/u/34748637?s=72&u=670f09df827b5c320952ecf2a9c2273f89f37723&v=4" width="24" alt="Avatar of AsaoluElijah"> AsaoluElijah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AsaoluElijah">Copy rank badge</a><br/>
+			Asaolu Elijah
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/asaolu_elijah">asaolu_elijah</a></td>
+		<td>Nigeria</td>
+		<td>37</td>
+	</tr>
+	<tr>
+		<td>477</td>
 		<td>
 			<a href="https://github.com/Solex202">
 				<img src="https://avatars.githubusercontent.com/u/94827649?s=72&u=d98f94ab3673442cf85d8696e5544fa5ee781783&v=4" width="24" alt="Avatar of Solex202"> Solex202
@@ -6178,72 +6308,85 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>468</td>
+		<td>478</td>
 		<td>
-			<a href="https://github.com/osadeleke">
-				<img src="https://avatars.githubusercontent.com/u/81057499?s=72&u=a6e2cc7c52337a5cdf2a1ed2fefd8a725480f492&v=4" width="24" alt="Avatar of osadeleke"> osadeleke
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#osadeleke">Copy rank badge</a><br/>
-			Olusegun .O. ADELEKE
+			<a href="https://github.com/abbarhissarh">
+				<img src="https://avatars.githubusercontent.com/u/67552744?s=72&u=6a566d7ffbc74512dc59291c05739e12d745060a&v=4" width="24" alt="Avatar of abbarhissarh"> abbarhissarh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abbarhissarh">Copy rank badge</a><br/>
+			SF
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/oxsegun">oxsegun</a></td>
+		<td>Lightnet </td>
+		<td><a href="https://twitter.com/CynogenCN2">CynogenCN2</a></td>
 		<td>Nigeria</td>
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>469</td>
+		<td>479</td>
 		<td>
-			<a href="https://github.com/myfemi2002">
-				<img src="https://avatars.githubusercontent.com/u/24195531?s=72&u=0966d3fafa72f54026a8b53ca02aa3e69c8725a2&v=4" width="24" alt="Avatar of myfemi2002"> myfemi2002
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#myfemi2002">Copy rank badge</a><br/>
-			Femi Falana
+			<a href="https://github.com/abduleneye">
+				<img src="https://avatars.githubusercontent.com/u/77331525?s=72&u=112b797e8e57559f909525a37c565df8884caf2e&v=4" width="24" alt="Avatar of abduleneye"> abduleneye
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abduleneye">Copy rank badge</a><br/>
+			Abdulhameed Abdulhakeem eneye 
 		</td>
-		<td>Newinfo Global Solutions Ltd<br/></td>
-		<td><a href="https://twitter.com/myfemi2003">myfemi2003</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>Freelancer </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria, FCTA Abuja</td>
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>470</td>
+		<td>480</td>
 		<td>
-			<a href="https://github.com/Official0mega">
-				<img src="https://avatars.githubusercontent.com/u/122806822?s=72&u=d8dd91c3cadba4302a04d41d53e23fe3cb75617c&v=4" width="24" alt="Avatar of Official0mega"> Official0mega
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Official0mega">Copy rank badge</a><br/>
-			Prof. James D. T.
+			<a href="https://github.com/codeships">
+				<img src="https://avatars.githubusercontent.com/u/56732809?s=72&u=88865044b1b7b10238acdf938a01a960dba4c07f&v=4" width="24" alt="Avatar of codeships"> codeships
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codeships">Copy rank badge</a><br/>
+			Abdulmalik Muhammad
 		</td>
-		<td>Codeversehub </td>
-		<td><a href="https://twitter.com/Official0mega">Official0mega</a></td>
-		<td>Lagos State, Nigeria</td>
+		<td>Nairaverse </td>
+		<td><a href="https://twitter.com/amalikobansa">amalikobansa</a></td>
+		<td>Nigeria</td>
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>471</td>
+		<td>481</td>
 		<td>
-			<a href="https://github.com/Blessing-Akanimoh-James">
-				<img src="https://avatars.githubusercontent.com/u/92146628?s=72&u=9a3ae3131a65739976e846b863a1e449af73dcd6&v=4" width="24" alt="Avatar of Blessing-Akanimoh-James"> Blessing-Akanimoh-James
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Blessing-Akanimoh-James">Copy rank badge</a><br/>
-			Blessing Akanimoh James 
+			<a href="https://github.com/isaacadariku">
+				<img src="https://avatars.githubusercontent.com/u/46024202?s=72&u=adb9e97c1cae7d0c86d07e7260136d5771fffb0e&v=4" width="24" alt="Avatar of isaacadariku"> isaacadariku
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#isaacadariku">Copy rank badge</a><br/>
+			Isaac Adariku
 		</td>
-		<td>Anonymous </td>
-		<td><a href="https://twitter.com/theblessingj">theblessingj</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>@reflectionapp </td>
+		<td><a href="https://twitter.com/AdarikuIsaac">AdarikuIsaac</a></td>
+		<td>Kaduna, Nigeria</td>
 		<td>36</td>
 	</tr>
 	<tr>
-		<td>472</td>
+		<td>482</td>
 		<td>
-			<a href="https://github.com/gentcod">
-				<img src="https://avatars.githubusercontent.com/u/55517265?s=72&u=cfc988a48f6d36a9ee56b13fc4a63a69e987944e&v=4" width="24" alt="Avatar of gentcod"> gentcod
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gentcod">Copy rank badge</a><br/>
-			Oyefule Oluwatayo
+			<a href="https://github.com/olusoladev">
+				<img src="https://avatars.githubusercontent.com/u/34406937?s=72&u=032ef4c54bc7643bdcd623cf0b13baf2c9ab15b2&v=4" width="24" alt="Avatar of olusoladev"> olusoladev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olusoladev">Copy rank badge</a><br/>
+			Oluwasola
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/gentcod">gentcod</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>Codeitmi </td>
+		<td>No Twitter Username</td>
+		<td>Lagos Nigeria</td>
 		<td>35</td>
 	</tr>
 	<tr>
-		<td>473</td>
+		<td>483</td>
+		<td>
+			<a href="https://github.com/manniru">
+				<img src="https://avatars.githubusercontent.com/u/1082476?s=72&u=872846161da208a52d83ab6d3ec698dedce8f769&v=4" width="24" alt="Avatar of manniru"> manniru
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#manniru">Copy rank badge</a><br/>
+			MUHAMMAD MANNIR AHMAD
+		</td>
+		<td>Brilliant Esystems Limited </td>
+		<td><a href="https://twitter.com/manniruahmad">manniruahmad</a></td>
+		<td>Nigeria</td>
+		<td>35</td>
+	</tr>
+	<tr>
+		<td>484</td>
 		<td>
 			<a href="https://github.com/koachcode">
 				<img src="https://avatars.githubusercontent.com/u/58771507?s=72&u=4598e2a558442ceb52edf7124145bd59cc8b4206&v=4" width="24" alt="Avatar of koachcode"> koachcode
@@ -6256,85 +6399,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>35</td>
 	</tr>
 	<tr>
-		<td>474</td>
+		<td>485</td>
 		<td>
-			<a href="https://github.com/olumidayy">
-				<img src="https://avatars.githubusercontent.com/u/45070360?s=72&u=2eb41078496cc8235d2f9c5c84639b8b0733e671&v=4" width="24" alt="Avatar of olumidayy"> olumidayy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olumidayy">Copy rank badge</a><br/>
-			Olumide Nwosu
+			<a href="https://github.com/ayinladesikiru">
+				<img src="https://avatars.githubusercontent.com/u/95162723?s=72&u=9f73e4df755f1e8957d37dde6904aeed168a147a&v=4" width="24" alt="Avatar of ayinladesikiru"> ayinladesikiru
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayinladesikiru">Copy rank badge</a><br/>
+			Sikiru Ayinlade
 		</td>
-		<td>@risevest  </td>
-		<td><a href="https://twitter.com/olumidenwosu">olumidenwosu</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>35</td>
-	</tr>
-	<tr>
-		<td>475</td>
-		<td>
-			<a href="https://github.com/UfereSamuel">
-				<img src="https://avatars.githubusercontent.com/u/29275874?s=72&u=aef12ca7d384e47875e43ca8deb4c07f9fda826e&v=4" width="24" alt="Avatar of UfereSamuel"> UfereSamuel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#UfereSamuel">Copy rank badge</a><br/>
-			Ufere Samuel
-		</td>
-		<td>Nhub Nigeria </td>
+		<td>Semicolon.africa </td>
 		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>35</td>
-	</tr>
-	<tr>
-		<td>476</td>
-		<td>
-			<a href="https://github.com/elishaukpong">
-				<img src="https://avatars.githubusercontent.com/u/31503827?s=72&u=4df38231c27f88543e230e8cd02d32b05bdf9f46&v=4" width="24" alt="Avatar of elishaukpong"> elishaukpong
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#elishaukpong">Copy rank badge</a><br/>
-			Elisha Ukpong
-		</td>
-		<td>@erudite-africa  </td>
-		<td><a href="https://twitter.com/drumzminister">drumzminister</a></td>
-		<td>Akwa Ibom,Nigeria</td>
+		<td>lagos, Nigeria</td>
 		<td>34</td>
 	</tr>
 	<tr>
-		<td>477</td>
+		<td>486</td>
 		<td>
-			<a href="https://github.com/weezykon">
-				<img src="https://avatars.githubusercontent.com/u/586490?s=72&u=e1693e9d0d4f2c05d59a6fd5c66ca8550987196f&v=4" width="24" alt="Avatar of weezykon"> weezykon
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#weezykon">Copy rank badge</a><br/>
-			Akinlolu Akinbode
+			<a href="https://github.com/Blessing-Akanimoh-James">
+				<img src="https://avatars.githubusercontent.com/u/92146628?s=72&u=9a3ae3131a65739976e846b863a1e449af73dcd6&v=4" width="24" alt="Avatar of Blessing-Akanimoh-James"> Blessing-Akanimoh-James
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Blessing-Akanimoh-James">Copy rank badge</a><br/>
+			Blessing Akanimoh James 
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/weezykon">weezykon</a></td>
+		<td>Anonymous </td>
+		<td><a href="https://twitter.com/theblessingj">theblessingj</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>34</td>
 	</tr>
 	<tr>
-		<td>478</td>
+		<td>487</td>
 		<td>
-			<a href="https://github.com/Emmanuel-umeh">
-				<img src="https://avatars.githubusercontent.com/u/40989414?s=72&u=77210ad28da016bd0628b948e40cc5c3acdd2107&v=4" width="24" alt="Avatar of Emmanuel-umeh"> Emmanuel-umeh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Emmanuel-umeh">Copy rank badge</a><br/>
-			Emmanuel Umeh
+			<a href="https://github.com/Adeyinka-hub">
+				<img src="https://avatars.githubusercontent.com/u/55559465?s=72&u=ef78aa8b2dbf009df89ca2f03cf85aa61ddbd2a7&v=4" width="24" alt="Avatar of Adeyinka-hub"> Adeyinka-hub
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Adeyinka-hub">Copy rank badge</a><br/>
+			Adeyinka Michael Sotunde
 		</td>
-		<td>No Company</td>
+		<td>Lahascom </td>
 		<td>No Twitter Username</td>
-		<td>Abuja</td>
-		<td>34</td>
+		<td>LAGOS, NIGERIA.</td>
+		<td>33</td>
 	</tr>
 	<tr>
-		<td>479</td>
-		<td>
-			<a href="https://github.com/OlamideLanre">
-				<img src="https://avatars.githubusercontent.com/u/137692371?s=72&v=4" width="24" alt="Avatar of OlamideLanre"> OlamideLanre
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OlamideLanre">Copy rank badge</a><br/>
-			OL
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/techwithol">techwithol</a></td>
-		<td>Nigeria</td>
-		<td>34</td>
-	</tr>
-	<tr>
-		<td>480</td>
+		<td>488</td>
 		<td>
 			<a href="https://github.com/amirsanni">
 				<img src="https://avatars.githubusercontent.com/u/6107185?s=72&u=b580d1bff0d6f45a6aef9422ac43edd4d7fb6372&v=4" width="24" alt="Avatar of amirsanni"> amirsanni
@@ -6347,134 +6451,30 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>33</td>
 	</tr>
 	<tr>
-		<td>481</td>
-		<td>
-			<a href="https://github.com/kehindeBankole">
-				<img src="https://avatars.githubusercontent.com/u/33335391?s=72&u=e13047afa0d6abee2471d2c5e2427d21a2f7f2cd&v=4" width="24" alt="Avatar of kehindeBankole"> kehindeBankole
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kehindeBankole">Copy rank badge</a><br/>
-			kehinde
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>lagos</td>
-		<td>33</td>
-	</tr>
-	<tr>
-		<td>482</td>
-		<td>
-			<a href="https://github.com/AdetokunAdenike">
-				<img src="https://avatars.githubusercontent.com/u/118016071?s=72&u=35a255da00a66f7176ab9953e6553a7542b51f66&v=4" width="24" alt="Avatar of AdetokunAdenike"> AdetokunAdenike
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AdetokunAdenike">Copy rank badge</a><br/>
-			Adetokun Halimat
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/cloudly_lara">cloudly_lara</a></td>
-		<td>Nigeria</td>
-		<td>33</td>
-	</tr>
-	<tr>
-		<td>483</td>
-		<td>
-			<a href="https://github.com/oladips772">
-				<img src="https://avatars.githubusercontent.com/u/78825477?s=72&u=6cc558f3fb89a863f5daf8627d530314734327fc&v=4" width="24" alt="Avatar of oladips772"> oladips772
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#oladips772">Copy rank badge</a><br/>
-			Oladipupo Akorede
-		</td>
-		<td>Ordermart </td>
-		<td>No Twitter Username</td>
-		<td>Lagos / Abuja</td>
-		<td>33</td>
-	</tr>
-	<tr>
-		<td>484</td>
-		<td>
-			<a href="https://github.com/RichardCypher4">
-				<img src="https://avatars.githubusercontent.com/u/156147477?s=72&u=300d83628af970ed8843f8727626439a68d65d68&v=4" width="24" alt="Avatar of RichardCypher4"> RichardCypher4
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RichardCypher4">Copy rank badge</a><br/>
-			Oladayo Richard Cypher
-		</td>
-		<td>Niit </td>
-		<td>No Twitter Username</td>
-		<td>Lagos,Nigeria</td>
-		<td>33</td>
-	</tr>
-	<tr>
-		<td>485</td>
-		<td>
-			<a href="https://github.com/codeships">
-				<img src="https://avatars.githubusercontent.com/u/56732809?s=72&u=88865044b1b7b10238acdf938a01a960dba4c07f&v=4" width="24" alt="Avatar of codeships"> codeships
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codeships">Copy rank badge</a><br/>
-			Abdulmalik Muhammad
-		</td>
-		<td>Nairaverse </td>
-		<td><a href="https://twitter.com/amalikobansa">amalikobansa</a></td>
-		<td>Nigeria</td>
-		<td>32</td>
-	</tr>
-	<tr>
-		<td>486</td>
-		<td>
-			<a href="https://github.com/geraldokereke">
-				<img src="https://avatars.githubusercontent.com/u/93835183?s=72&u=1f1104a65aefcd387732947ce6dcdb80deb53422&v=4" width="24" alt="Avatar of geraldokereke"> geraldokereke
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#geraldokereke">Copy rank badge</a><br/>
-			Gerald Okereke
-		</td>
-		<td>@heuvera </td>
-		<td><a href="https://twitter.com/geraldmokereke">geraldmokereke</a></td>
-		<td>Nigeria</td>
-		<td>32</td>
-	</tr>
-	<tr>
-		<td>487</td>
-		<td>
-			<a href="https://github.com/johnsonoye">
-				<img src="https://avatars.githubusercontent.com/u/176745588?s=72&u=5e43dc71dfe7db533976947fc8551e434cd77142&v=4" width="24" alt="Avatar of johnsonoye"> johnsonoye
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#johnsonoye">Copy rank badge</a><br/>
-			Johnson Biola Oyetunji
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/JohnsonOyetunj2">JohnsonOyetunj2</a></td>
-		<td>Lagos</td>
-		<td>32</td>
-	</tr>
-	<tr>
-		<td>488</td>
-		<td>
-			<a href="https://github.com/Ifeanyiuche98">
-				<img src="https://avatars.githubusercontent.com/u/120289777?s=72&u=385ff814fde9b71e92d9377e89a0904173734459&v=4" width="24" alt="Avatar of Ifeanyiuche98"> Ifeanyiuche98
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ifeanyiuche98">Copy rank badge</a><br/>
-			Ifeanyi Raymond Uche
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Ifeanyi22324210">Ifeanyi22324210</a></td>
-		<td>Nigeria </td>
-		<td>32</td>
-	</tr>
-	<tr>
 		<td>489</td>
 		<td>
-			<a href="https://github.com/Brymes">
-				<img src="https://avatars.githubusercontent.com/u/31880602?s=72&u=241ee87244ca39a10258e5eb2d85c183d15b70a6&v=4" width="24" alt="Avatar of Brymes"> Brymes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Brymes">Copy rank badge</a><br/>
-			Timothy Odebunmi
+			<a href="https://github.com/myfemi2002">
+				<img src="https://avatars.githubusercontent.com/u/24195531?s=72&u=0966d3fafa72f54026a8b53ca02aa3e69c8725a2&v=4" width="24" alt="Avatar of myfemi2002"> myfemi2002
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#myfemi2002">Copy rank badge</a><br/>
+			Femi Falana
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/OdebunmiTimothy">OdebunmiTimothy</a></td>
+		<td>Newinfo Global Solutions Ltd<br/></td>
+		<td><a href="https://twitter.com/myfemi2003">myfemi2003</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>31</td>
+		<td>33</td>
 	</tr>
 	<tr>
 		<td>490</td>
 		<td>
-			<a href="https://github.com/maesterzak">
-				<img src="https://avatars.githubusercontent.com/u/65318935?s=72&u=311d47a196e590293d38d289199aa59e635dffc4&v=4" width="24" alt="Avatar of maesterzak"> maesterzak
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#maesterzak">Copy rank badge</a><br/>
-			Abubakar Zakari
+			<a href="https://github.com/kayprogrammer">
+				<img src="https://avatars.githubusercontent.com/u/70513168?s=72&u=972742587eac06fe4e2321860ab0b2d07f785a2a&v=4" width="24" alt="Avatar of kayprogrammer"> kayprogrammer
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kayprogrammer">Copy rank badge</a><br/>
+			Kenechi Ifeanyi
 		</td>
-		<td>Devmaesters </td>
-		<td><a href="https://twitter.com/devmaesters">devmaesters</a></td>
-		<td>Nigeria</td>
-		<td>31</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/KenechiIfeanyi">KenechiIfeanyi</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>33</td>
 	</tr>
 	<tr>
 		<td>491</td>
@@ -6487,23 +6487,49 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>$home </td>
 		<td><a href="https://twitter.com/niyiojeyinka">niyiojeyinka</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>31</td>
+		<td>33</td>
 	</tr>
 	<tr>
 		<td>492</td>
 		<td>
-			<a href="https://github.com/teezzan">
-				<img src="https://avatars.githubusercontent.com/u/25867172?s=72&u=a0f6b671e19c4a0d306225866822ac62022a7c60&v=4" width="24" alt="Avatar of teezzan"> teezzan
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#teezzan">Copy rank badge</a><br/>
-			Yusuf Taiwo Hassan
+			<a href="https://github.com/ibrobk2">
+				<img src="https://avatars.githubusercontent.com/u/40590183?s=72&u=cca24020f506069d93b9822ca94ba7caa3aeac46&v=4" width="24" alt="Avatar of ibrobk2"> ibrobk2
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ibrobk2">Copy rank badge</a><br/>
+			Ibrahim Bakori
+		</td>
+		<td>Proxy Software Systems </td>
+		<td><a href="https://twitter.com/ibrobk">ibrobk</a></td>
+		<td>Bakori, Katsina - Nigeria</td>
+		<td>33</td>
+	</tr>
+	<tr>
+		<td>493</td>
+		<td>
+			<a href="https://github.com/johnsonoye">
+				<img src="https://avatars.githubusercontent.com/u/176745588?s=72&u=5e43dc71dfe7db533976947fc8551e434cd77142&v=4" width="24" alt="Avatar of johnsonoye"> johnsonoye
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#johnsonoye">Copy rank badge</a><br/>
+			Johnson Biola Oyetunji
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Taiwo_HY">Taiwo_HY</a></td>
+		<td><a href="https://twitter.com/JohnsonOyetunj2">JohnsonOyetunj2</a></td>
+		<td>Lagos</td>
+		<td>32</td>
+	</tr>
+	<tr>
+		<td>494</td>
+		<td>
+			<a href="https://github.com/AdetokunAdenike">
+				<img src="https://avatars.githubusercontent.com/u/118016071?s=72&u=35a255da00a66f7176ab9953e6553a7542b51f66&v=4" width="24" alt="Avatar of AdetokunAdenike"> AdetokunAdenike
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AdetokunAdenike">Copy rank badge</a><br/>
+			Adetokun Halimat
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/cloudly_lara">cloudly_lara</a></td>
 		<td>Nigeria</td>
 		<td>31</td>
 	</tr>
 	<tr>
-		<td>493</td>
+		<td>495</td>
 		<td>
 			<a href="https://github.com/goodnesskay">
 				<img src="https://avatars.githubusercontent.com/u/16525886?s=72&u=2a9bd3f80579977bea1466a1b0d7b4d3a7fc0c4a&v=4" width="24" alt="Avatar of goodnesskay"> goodnesskay
@@ -6516,85 +6542,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>30</td>
 	</tr>
 	<tr>
-		<td>494</td>
-		<td>
-			<a href="https://github.com/IbrahimAdey">
-				<img src="https://avatars.githubusercontent.com/u/208304978?s=72&u=4eb1a27af84c65ed3c430f25856d2371929fbad7&v=4" width="24" alt="Avatar of IbrahimAdey"> IbrahimAdey
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IbrahimAdey">Copy rank badge</a><br/>
-			Ibrahim Adeyemi
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>30</td>
-	</tr>
-	<tr>
-		<td>495</td>
-		<td>
-			<a href="https://github.com/AsaoluElijah">
-				<img src="https://avatars.githubusercontent.com/u/34748637?s=72&u=670f09df827b5c320952ecf2a9c2273f89f37723&v=4" width="24" alt="Avatar of AsaoluElijah"> AsaoluElijah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AsaoluElijah">Copy rank badge</a><br/>
-			Asaolu Elijah
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/asaolu_elijah">asaolu_elijah</a></td>
-		<td>Nigeria</td>
-		<td>30</td>
-	</tr>
-	<tr>
 		<td>496</td>
 		<td>
-			<a href="https://github.com/UmarAuna">
-				<img src="https://avatars.githubusercontent.com/u/10131915?s=72&u=dbc9cbf8930917880f337333ff75bf19b6556e4d&v=4" width="24" alt="Avatar of UmarAuna"> UmarAuna
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#UmarAuna">Copy rank badge</a><br/>
-			Umar Saidu Auna
+			<a href="https://github.com/jomojay">
+				<img src="https://avatars.githubusercontent.com/u/101427502?s=72&u=60add768fb14a54ed4f8f240a3ea916ec119eb20&v=4" width="24" alt="Avatar of jomojay"> jomojay
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#jomojay">Copy rank badge</a><br/>
+			Jamiu Shomoye
 		</td>
-		<td>Gdg Minna </td>
-		<td><a href="https://twitter.com/umarauna">umarauna</a></td>
-		<td>Minna, Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/jassmenn16">jassmenn16</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>30</td>
 	</tr>
 	<tr>
 		<td>497</td>
 		<td>
-			<a href="https://github.com/Bolu1">
-				<img src="https://avatars.githubusercontent.com/u/68053657?s=72&v=4" width="24" alt="Avatar of Bolu1"> Bolu1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bolu1">Copy rank badge</a><br/>
-			Bolu Adetifa
+			<a href="https://github.com/Saheedatt">
+				<img src="https://avatars.githubusercontent.com/u/104633466?s=72&u=b88cebf8586db7687d5cb875244891137d7135c9&v=4" width="24" alt="Avatar of Saheedatt"> Saheedatt
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Saheedatt">Copy rank badge</a><br/>
+			Afolabi Saheedat
 		</td>
-		<td>Nomba </td>
-		<td>No Twitter Username</td>
-		<td>Kwara, Nigeria</td>
-		<td>29</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/idontseemyselff">idontseemyselff</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>30</td>
 	</tr>
 	<tr>
 		<td>498</td>
 		<td>
-			<a href="https://github.com/BrightDaniel">
-				<img src="https://avatars.githubusercontent.com/u/107191784?s=72&u=849bdde5f5c137feec9c28f71624404aab9a2266&v=4" width="24" alt="Avatar of BrightDaniel"> BrightDaniel
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BrightDaniel">Copy rank badge</a><br/>
-			BRIGHT (Bwave)
+			<a href="https://github.com/Emmanuel-umeh">
+				<img src="https://avatars.githubusercontent.com/u/40989414?s=72&u=77210ad28da016bd0628b948e40cc5c3acdd2107&v=4" width="24" alt="Avatar of Emmanuel-umeh"> Emmanuel-umeh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Emmanuel-umeh">Copy rank badge</a><br/>
+			Emmanuel Umeh
 		</td>
-		<td>Alx Software Engineering <br/></td>
-		<td><a href="https://twitter.com/Ict1Bwave">Ict1Bwave</a></td>
-		<td>Port Harcourt, Nigeria</td>
-		<td>28</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Abuja</td>
+		<td>30</td>
 	</tr>
 	<tr>
 		<td>499</td>
-		<td>
-			<a href="https://github.com/Pariola-droid">
-				<img src="https://avatars.githubusercontent.com/u/58291503?s=72&u=5204beb84a1c0c7faf71e29e99c0215b27d672f1&v=4" width="24" alt="Avatar of Pariola-droid"> Pariola-droid
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pariola-droid">Copy rank badge</a><br/>
-			Omopariola Philip
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ipariola">ipariola</a></td>
-		<td>Africa, Nigeria!</td>
-		<td>28</td>
-	</tr>
-	<tr>
-		<td>500</td>
 		<td>
 			<a href="https://github.com/chukwunonsoprosper">
 				<img src="https://avatars.githubusercontent.com/u/114858924?s=72&u=8184575d5f8ecf3ded4e2b31d6976a2bbf490fe6&v=4" width="24" alt="Avatar of chukwunonsoprosper"> chukwunonsoprosper
@@ -6604,36 +6591,101 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>@blocchq </td>
 		<td><a href="https://twitter.com/prospercode">prospercode</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>28</td>
+		<td>29</td>
+	</tr>
+	<tr>
+		<td>500</td>
+		<td>
+			<a href="https://github.com/UmarAuna">
+				<img src="https://avatars.githubusercontent.com/u/10131915?s=72&u=dbc9cbf8930917880f337333ff75bf19b6556e4d&v=4" width="24" alt="Avatar of UmarAuna"> UmarAuna
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#UmarAuna">Copy rank badge</a><br/>
+			Umar Saidu Auna
+		</td>
+		<td>Gdg Minna </td>
+		<td><a href="https://twitter.com/umarauna">umarauna</a></td>
+		<td>Minna, Nigeria</td>
+		<td>29</td>
 	</tr>
 	<tr>
 		<td>501</td>
 		<td>
-			<a href="https://github.com/Kingsconsult">
-				<img src="https://avatars.githubusercontent.com/u/46958081?s=72&u=a882c07feb1cd23cb451f40c1450e65c7fdf16e5&v=4" width="24" alt="Avatar of Kingsconsult"> Kingsconsult
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Kingsconsult">Copy rank badge</a><br/>
-			Kingsley Okpara
+			<a href="https://github.com/osadeleke">
+				<img src="https://avatars.githubusercontent.com/u/81057499?s=72&u=a6e2cc7c52337a5cdf2a1ed2fefd8a725480f492&v=4" width="24" alt="Avatar of osadeleke"> osadeleke
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#osadeleke">Copy rank badge</a><br/>
+			Olusegun .O. ADELEKE
 		</td>
-		<td>Bluechip Technologies </td>
-		<td><a href="https://twitter.com/KingsOkpara">KingsOkpara</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/oxsegun">oxsegun</a></td>
+		<td>Nigeria</td>
 		<td>28</td>
 	</tr>
 	<tr>
 		<td>502</td>
 		<td>
-			<a href="https://github.com/OkekeChristian24">
-				<img src="https://avatars.githubusercontent.com/u/69945919?s=72&u=b5c7e961ed747b1a93d8e2c0b18712e8a09d72b2&v=4" width="24" alt="Avatar of OkekeChristian24"> OkekeChristian24
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OkekeChristian24">Copy rank badge</a><br/>
-			Okeke Christian Chimezie
+			<a href="https://github.com/oladips772">
+				<img src="https://avatars.githubusercontent.com/u/78825477?s=72&u=6cc558f3fb89a863f5daf8627d530314734327fc&v=4" width="24" alt="Avatar of oladips772"> oladips772
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#oladips772">Copy rank badge</a><br/>
+			Oladipupo Akorede
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/OkekeChristian_">OkekeChristian_</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>27</td>
+		<td>Ordermart </td>
+		<td>No Twitter Username</td>
+		<td>Lagos / Abuja</td>
+		<td>28</td>
 	</tr>
 	<tr>
 		<td>503</td>
+		<td>
+			<a href="https://github.com/Iwayemi-Kehinde">
+				<img src="https://avatars.githubusercontent.com/u/146611338?s=72&v=4" width="24" alt="Avatar of Iwayemi-Kehinde"> Iwayemi-Kehinde
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Iwayemi-Kehinde">Copy rank badge</a><br/>
+			Kehinde Iwayemi 
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/K61145Iwayemi">K61145Iwayemi</a></td>
+		<td>Lagos</td>
+		<td>28</td>
+	</tr>
+	<tr>
+		<td>504</td>
+		<td>
+			<a href="https://github.com/teezzan">
+				<img src="https://avatars.githubusercontent.com/u/25867172?s=72&u=a0f6b671e19c4a0d306225866822ac62022a7c60&v=4" width="24" alt="Avatar of teezzan"> teezzan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#teezzan">Copy rank badge</a><br/>
+			Yusuf Taiwo Hassan
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Taiwo_HY">Taiwo_HY</a></td>
+		<td>Nigeria</td>
+		<td>28</td>
+	</tr>
+	<tr>
+		<td>505</td>
+		<td>
+			<a href="https://github.com/Abdulqudus001">
+				<img src="https://avatars.githubusercontent.com/u/36643967?s=72&u=bb047c0d77aa36e1c6c7b658eeb397f5564b890f&v=4" width="24" alt="Avatar of Abdulqudus001"> Abdulqudus001
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Abdulqudus001">Copy rank badge</a><br/>
+			Abdulqudus Abubakre
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ibn_abubakre">ibn_abubakre</a></td>
+		<td>Nigeria</td>
+		<td>28</td>
+	</tr>
+	<tr>
+		<td>506</td>
+		<td>
+			<a href="https://github.com/Youngestdev">
+				<img src="https://avatars.githubusercontent.com/u/31009679?s=72&u=9bb64ab616e010e0052acba0f49e5c9b85be4d2b&v=4" width="24" alt="Avatar of Youngestdev"> Youngestdev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Youngestdev">Copy rank badge</a><br/>
+			Abdulazeez Abdulazeez Adeshina
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria.</td>
+		<td>27</td>
+	</tr>
+	<tr>
+		<td>507</td>
 		<td>
 			<a href="https://github.com/nafisalawalidris">
 				<img src="https://avatars.githubusercontent.com/u/111433655?s=72&u=e3f1ee5b4972a02238b440ad6cd4f27b3259d7ef&v=4" width="24" alt="Avatar of nafisalawalidris"> nafisalawalidris
@@ -6646,20 +6698,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>504</td>
+		<td>508</td>
 		<td>
-			<a href="https://github.com/coderonfleek">
-				<img src="https://avatars.githubusercontent.com/u/23564221?s=72&u=91513e0ca9563bf604495c9cdf988aa40f9fe044&v=4" width="24" alt="Avatar of coderonfleek"> coderonfleek
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#coderonfleek">Copy rank badge</a><br/>
-			Fikayo Adepoju
+			<a href="https://github.com/NUCCASJNR">
+				<img src="https://avatars.githubusercontent.com/u/113596908?s=72&v=4" width="24" alt="Avatar of NUCCASJNR"> NUCCASJNR
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NUCCASJNR">Copy rank badge</a><br/>
+			Al-Areef
 		</td>
-		<td>Fikitout Ict Solutions Ltd<br/></td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Nigeria</td>
+		<td>Lagos</td>
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>505</td>
+		<td>509</td>
 		<td>
 			<a href="https://github.com/Ikhiloya">
 				<img src="https://avatars.githubusercontent.com/u/28486520?s=72&u=dcc67342cc3dbea1cc6e8a83eb63cc86b3e4dbee&v=4" width="24" alt="Avatar of Ikhiloya"> Ikhiloya
@@ -6672,33 +6724,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>506</td>
+		<td>510</td>
 		<td>
-			<a href="https://github.com/codemyhobby100">
-				<img src="https://avatars.githubusercontent.com/u/65310505?s=72&u=74b2d3925fa92f99db473a707614ab59cfc4ebc7&v=4" width="24" alt="Avatar of codemyhobby100"> codemyhobby100
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codemyhobby100">Copy rank badge</a><br/>
-			Code My Hobby
+			<a href="https://github.com/sambonuruddeen">
+				<img src="https://avatars.githubusercontent.com/u/21373702?s=72&u=1c7f5543596a47dcd54aea83a4ffbc837add50f5&v=4" width="24" alt="Avatar of sambonuruddeen"> sambonuruddeen
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sambonuruddeen">Copy rank badge</a><br/>
+			Nuruddeen Sambo
 		</td>
-		<td>Codemyhobby </td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
+		<td>@horizon-it-services  </td>
+		<td><a href="https://twitter.com/USNuruddeen">USNuruddeen</a></td>
+		<td>Nigeria</td>
+		<td>27</td>
+	</tr>
+	<tr>
+		<td>511</td>
+		<td>
+			<a href="https://github.com/opensaucerer">
+				<img src="https://avatars.githubusercontent.com/u/59074379?s=72&u=7d4607c15c64957f65d5ef854cb15c93bcf18055&v=4" width="24" alt="Avatar of opensaucerer"> opensaucerer
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#opensaucerer">Copy rank badge</a><br/>
+			Perfection Loveday
+		</td>
+		<td>@opensauceryafrica </td>
+		<td><a href="https://twitter.com/opensaucerer">opensaucerer</a></td>
+		<td>Nigeria</td>
 		<td>26</td>
 	</tr>
 	<tr>
-		<td>507</td>
-		<td>
-			<a href="https://github.com/dumebi">
-				<img src="https://avatars.githubusercontent.com/u/13149432?s=72&u=450c371cfd1f7aa728fa3f940606eb26da797cab&v=4" width="24" alt="Avatar of dumebi"> dumebi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dumebi">Copy rank badge</a><br/>
-			Jude Dike
-		</td>
-		<td>Getequity </td>
-		<td>No Twitter Username</td>
-		<td>Lagos</td>
-		<td>26</td>
-	</tr>
-	<tr>
-		<td>508</td>
+		<td>512</td>
 		<td>
 			<a href="https://github.com/DeveloperAspire">
 				<img src="https://avatars.githubusercontent.com/u/57295537?s=72&u=acc8c2edc9857c29430d9dc2f5253a6992db0c42&v=4" width="24" alt="Avatar of DeveloperAspire"> DeveloperAspire
@@ -6711,20 +6763,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>26</td>
 	</tr>
 	<tr>
-		<td>509</td>
+		<td>513</td>
 		<td>
-			<a href="https://github.com/unclejames2610">
-				<img src="https://avatars.githubusercontent.com/u/67928263?s=72&u=bd7df0f62e16235b1617d7bfaa7dedf2dafda7ba&v=4" width="24" alt="Avatar of unclejames2610"> unclejames2610
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#unclejames2610">Copy rank badge</a><br/>
-			Udeala Chukwuebuka
+			<a href="https://github.com/Gide0on">
+				<img src="https://avatars.githubusercontent.com/u/101395299?s=72&u=b3b189812581a921d2248ff34013d487a432e916&v=4" width="24" alt="Avatar of Gide0on"> Gide0on
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Gide0on">Copy rank badge</a><br/>
+			Gideon Ateji 
 		</td>
-		<td>Inspired Technologies </td>
-		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/G_ideon_">G_ideon_</a></td>
+		<td>Lagos, Nigeria </td>
 		<td>26</td>
 	</tr>
 	<tr>
-		<td>510</td>
+		<td>514</td>
 		<td>
 			<a href="https://github.com/Ruth-ikegah">
 				<img src="https://avatars.githubusercontent.com/u/62059002?s=72&u=25b88d9afd9ff70da36f25b597d2f43aa7a2ead5&v=4" width="24" alt="Avatar of Ruth-ikegah"> Ruth-ikegah
@@ -6737,59 +6789,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>25</td>
 	</tr>
 	<tr>
-		<td>511</td>
-		<td>
-			<a href="https://github.com/OnyebekehCode">
-				<img src="https://avatars.githubusercontent.com/u/172449354?s=72&u=744e3fd8fcbfc94d39b40f066f77c290b01e9250&v=4" width="24" alt="Avatar of OnyebekehCode"> OnyebekehCode
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OnyebekehCode">Copy rank badge</a><br/>
-			Samuel Onyebekeh
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/samuelonyebekeh">samuelonyebekeh</a></td>
-		<td>Enugu Nigeria</td>
-		<td>25</td>
-	</tr>
-	<tr>
-		<td>512</td>
-		<td>
-			<a href="https://github.com/preciousimo">
-				<img src="https://avatars.githubusercontent.com/u/47305153?s=72&u=d065ae6a07be09354fe4f0a72dc981fff9fec4ea&v=4" width="24" alt="Avatar of preciousimo"> preciousimo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#preciousimo">Copy rank badge</a><br/>
-			Precious Imoniakemu
-		</td>
-		<td>The Republic </td>
-		<td><a href="https://twitter.com/preciousimo2">preciousimo2</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>25</td>
-	</tr>
-	<tr>
-		<td>513</td>
-		<td>
-			<a href="https://github.com/johnkoye19">
-				<img src="https://avatars.githubusercontent.com/u/93558021?s=72&u=923f3057d6d54073efec145df66eeda25b0589eb&v=4" width="24" alt="Avatar of johnkoye19"> johnkoye19
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#johnkoye19">Copy rank badge</a><br/>
-			John Kenechukwu Okoye
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/johnkoye_19">johnkoye_19</a></td>
-		<td>Nigeria</td>
-		<td>25</td>
-	</tr>
-	<tr>
-		<td>514</td>
-		<td>
-			<a href="https://github.com/Zion44719">
-				<img src="https://avatars.githubusercontent.com/u/89185513?s=72&u=f1eb16a3117280a332b49deb4f52c47643f78a38&v=4" width="24" alt="Avatar of Zion44719"> Zion44719
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Zion44719">Copy rank badge</a><br/>
-			Oluwafemi Zion Joshua
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Ado-Ekiti, Ekiti State, Nigeria, West Africa.</td>
-		<td>25</td>
-	</tr>
-	<tr>
 		<td>515</td>
+		<td>
+			<a href="https://github.com/TechLord05">
+				<img src="https://avatars.githubusercontent.com/u/132861160?s=72&u=32077ba35f996adf38503b525ca9c5edbf60795c&v=4" width="24" alt="Avatar of TechLord05"> TechLord05
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TechLord05">Copy rank badge</a><br/>
+			Adebayo Ifeoluwa
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/_Techlord">_Techlord</a></td>
+		<td>Nigeria </td>
+		<td>25</td>
+	</tr>
+	<tr>
+		<td>516</td>
 		<td>
 			<a href="https://github.com/adeleyeayodeji">
 				<img src="https://avatars.githubusercontent.com/u/42518062?s=72&u=85686c5ed68551ec2049afa130fb13dcf164dcb3&v=4" width="24" alt="Avatar of adeleyeayodeji"> adeleyeayodeji
@@ -6798,19 +6811,6 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		</td>
 		<td>Biggidroid Website Development <br/></td>
 		<td><a href="https://twitter.com/adeleyeayodeji_">adeleyeayodeji_</a></td>
-		<td>Nigeria</td>
-		<td>25</td>
-	</tr>
-	<tr>
-		<td>516</td>
-		<td>
-			<a href="https://github.com/Abdulqudus001">
-				<img src="https://avatars.githubusercontent.com/u/36643967?s=72&u=bb047c0d77aa36e1c6c7b658eeb397f5564b890f&v=4" width="24" alt="Avatar of Abdulqudus001"> Abdulqudus001
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Abdulqudus001">Copy rank badge</a><br/>
-			Abdulqudus Abubakre
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ibn_abubakre">ibn_abubakre</a></td>
 		<td>Nigeria</td>
 		<td>25</td>
 	</tr>
@@ -6830,57 +6830,18 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>518</td>
 		<td>
-			<a href="https://github.com/jojoamanie">
-				<img src="https://avatars.githubusercontent.com/u/241281450?s=72&u=127feac36f45c104dc1b383d2cb7eee1d08fc3a8&v=4" width="24" alt="Avatar of jojoamanie"> jojoamanie
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#jojoamanie">Copy rank badge</a><br/>
-			JoJo Amanie
+			<a href="https://github.com/BrightDaniel">
+				<img src="https://avatars.githubusercontent.com/u/107191784?s=72&u=849bdde5f5c137feec9c28f71624404aab9a2266&v=4" width="24" alt="Avatar of BrightDaniel"> BrightDaniel
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BrightDaniel">Copy rank badge</a><br/>
+			BRIGHT (Bwave)
 		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Benin Edo State Nigeria</td>
+		<td>Alx Software Engineering <br/></td>
+		<td><a href="https://twitter.com/Ict1Bwave">Ict1Bwave</a></td>
+		<td>Port Harcourt, Nigeria</td>
 		<td>24</td>
 	</tr>
 	<tr>
 		<td>519</td>
-		<td>
-			<a href="https://github.com/davepartner">
-				<img src="https://avatars.githubusercontent.com/u/1010556?s=72&u=618b90dd0a78e2a315d5dce26b2d47fd682e6eb3&v=4" width="24" alt="Avatar of davepartner"> davepartner
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#davepartner">Copy rank badge</a><br/>
-			Dave
-		</td>
-		<td>Braintemple </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>520</td>
-		<td>
-			<a href="https://github.com/Boluwatife2904">
-				<img src="https://avatars.githubusercontent.com/u/49585353?s=72&u=97fa8713647e9b5aaeb87a99f05776e21d3304f9&v=4" width="24" alt="Avatar of Boluwatife2904"> Boluwatife2904
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Boluwatife2904">Copy rank badge</a><br/>
-			Victor Sanusi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/developerBolu">developerBolu</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>521</td>
-		<td>
-			<a href="https://github.com/JossyCodexx">
-				<img src="https://avatars.githubusercontent.com/u/129752647?s=72&u=9ba8537475eb2c2e687f044d422780d4a97665a8&v=4" width="24" alt="Avatar of JossyCodexx"> JossyCodexx
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JossyCodexx">Copy rank badge</a><br/>
-			TECH BOY
-		</td>
-		<td>Tech Boy The Programmer<br/></td>
-		<td><a href="https://twitter.com/melpodyprince">melpodyprince</a></td>
-		<td>LAGOS NIGERIAN</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>522</td>
 		<td>
 			<a href="https://github.com/cmnkobo">
 				<img src="https://avatars.githubusercontent.com/u/38749574?s=72&u=977b164bd5f8646d3f3a25bf72f88cc8760b6c54&v=4" width="24" alt="Avatar of cmnkobo"> cmnkobo
@@ -6893,46 +6854,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>24</td>
 	</tr>
 	<tr>
-		<td>523</td>
+		<td>520</td>
 		<td>
-			<a href="https://github.com/Iwayemi-Kehinde">
-				<img src="https://avatars.githubusercontent.com/u/146611338?s=72&v=4" width="24" alt="Avatar of Iwayemi-Kehinde"> Iwayemi-Kehinde
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Iwayemi-Kehinde">Copy rank badge</a><br/>
-			Kehinde Iwayemi 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/K61145Iwayemi">K61145Iwayemi</a></td>
-		<td>Lagos</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>524</td>
-		<td>
-			<a href="https://github.com/NUCCASJNR">
-				<img src="https://avatars.githubusercontent.com/u/113596908?s=72&v=4" width="24" alt="Avatar of NUCCASJNR"> NUCCASJNR
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NUCCASJNR">Copy rank badge</a><br/>
-			Al-Areef
+			<a href="https://github.com/mildsam">
+				<img src="https://avatars.githubusercontent.com/u/110861638?s=72&u=6c53ea1c17d03d13e73265dfd4f33f50062e11f2&v=4" width="24" alt="Avatar of mildsam"> mildsam
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mildsam">Copy rank badge</a><br/>
+			Samuel Idakwo
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Lagos</td>
+		<td>Nigeria</td>
 		<td>24</td>
 	</tr>
 	<tr>
-		<td>525</td>
+		<td>521</td>
 		<td>
-			<a href="https://github.com/Bankole2000">
-				<img src="https://avatars.githubusercontent.com/u/23138415?s=72&u=64702f0814c817f3971f4b0d9208c8616d93c450&v=4" width="24" alt="Avatar of Bankole2000"> Bankole2000
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bankole2000">Copy rank badge</a><br/>
-			Bankole
+			<a href="https://github.com/Bolu1">
+				<img src="https://avatars.githubusercontent.com/u/68053657?s=72&v=4" width="24" alt="Avatar of Bolu1"> Bolu1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bolu1">Copy rank badge</a><br/>
+			Bolu Adetifa
 		</td>
-		<td>Nodens Inc </td>
-		<td><a href="https://twitter.com/CodingInNeon">CodingInNeon</a></td>
-		<td>Lokogoma, Abuja</td>
+		<td>Nomba </td>
+		<td>No Twitter Username</td>
+		<td>Kwara, Nigeria</td>
 		<td>24</td>
 	</tr>
 	<tr>
-		<td>526</td>
+		<td>522</td>
+		<td>
+			<a href="https://github.com/vicodevv">
+				<img src="https://avatars.githubusercontent.com/u/55485439?s=72&u=3b5a3775791b1a194ea59f257f113a96a62eb44b&v=4" width="24" alt="Avatar of vicodevv"> vicodevv
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#vicodevv">Copy rank badge</a><br/>
+			Omoniyi Victor
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>24</td>
+	</tr>
+	<tr>
+		<td>523</td>
 		<td>
 			<a href="https://github.com/victorokoroji">
 				<img src="https://avatars.githubusercontent.com/u/63473584?s=72&u=87d8e5b1e84687a5f73f4517d65ef96351a439c9&v=4" width="24" alt="Avatar of victorokoroji"> victorokoroji
@@ -6945,85 +6906,98 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>24</td>
 	</tr>
 	<tr>
-		<td>527</td>
+		<td>524</td>
 		<td>
-			<a href="https://github.com/cgzirim">
-				<img src="https://avatars.githubusercontent.com/u/88312276?s=72&u=7448a9fffbc9083fb9427cdb0db060907c631392&v=4" width="24" alt="Avatar of cgzirim"> cgzirim
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cgzirim">Copy rank badge</a><br/>
-			Chigozirim Igweamaka
+			<a href="https://github.com/dftaiwo">
+				<img src="https://avatars.githubusercontent.com/u/41193?s=72&u=37527593f016fbdbe9592af3210bfb527b8e920f&v=4" width="24" alt="Avatar of dftaiwo"> dftaiwo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dftaiwo">Copy rank badge</a><br/>
+			Femi TAIWO
+		</td>
+		<td>Inits Limited </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>23</td>
+	</tr>
+	<tr>
+		<td>525</td>
+		<td>
+			<a href="https://github.com/AugustinaOkonkwo">
+				<img src="https://avatars.githubusercontent.com/u/103545493?s=72&u=0f84c3f34cb90ae9c5d30304cf610cf439701b47&v=4" width="24" alt="Avatar of AugustinaOkonkwo"> AugustinaOkonkwo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AugustinaOkonkwo">Copy rank badge</a><br/>
+			Tina Okonkwo
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/cgzirim">cgzirim</a></td>
-		<td>Abuja, Nigeria</td>
+		<td><a href="https://twitter.com/rita_tyna">rita_tyna</a></td>
+		<td>Nigeria</td>
 		<td>23</td>
+	</tr>
+	<tr>
+		<td>526</td>
+		<td>
+			<a href="https://github.com/idorenyinudoh">
+				<img src="https://avatars.githubusercontent.com/u/44336070?s=72&u=12b5571c981e06ef1976c38c57649a87090628aa&v=4" width="24" alt="Avatar of idorenyinudoh"> idorenyinudoh
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#idorenyinudoh">Copy rank badge</a><br/>
+			Idorenyin Udoh
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/broods_">broods_</a></td>
+		<td>Nigeria</td>
+		<td>23</td>
+	</tr>
+	<tr>
+		<td>527</td>
+		<td>
+			<a href="https://github.com/devfunsho">
+				<img src="https://avatars.githubusercontent.com/u/11805571?s=72&u=269d5921c5478afbc95431f0c7836efe68880192&v=4" width="24" alt="Avatar of devfunsho"> devfunsho
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#devfunsho">Copy rank badge</a><br/>
+			Okubanjo Oluwafunsho
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/devfunsho">devfunsho</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>22</td>
 	</tr>
 	<tr>
 		<td>528</td>
 		<td>
-			<a href="https://github.com/cyberomin">
-				<img src="https://avatars.githubusercontent.com/u/1224829?s=72&u=7eab45199b2260773503295dac20c80ff4febf4b&v=4" width="24" alt="Avatar of cyberomin"> cyberomin
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#cyberomin">Copy rank badge</a><br/>
-			Celestine Omin
+			<a href="https://github.com/Nightburnn">
+				<img src="https://avatars.githubusercontent.com/u/62528557?s=72&u=de57ce53dd3452ed0d4d21d51ab8e4df3ed80a1d&v=4" width="24" alt="Avatar of Nightburnn"> Nightburnn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nightburnn">Copy rank badge</a><br/>
+			Nightburn
 		</td>
-		<td>Klump </td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>23</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Nightburnn">Nightburnn</a></td>
+		<td>Lagos</td>
+		<td>22</td>
 	</tr>
 	<tr>
 		<td>529</td>
 		<td>
-			<a href="https://github.com/Dikachi-official">
-				<img src="https://avatars.githubusercontent.com/u/86185353?s=72&u=2b0cec5e6ce3f45a1478aa197c25cb4bf8b5b0e6&v=4" width="24" alt="Avatar of Dikachi-official"> Dikachi-official
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Dikachi-official">Copy rank badge</a><br/>
-			Dikachi
+			<a href="https://github.com/geraldokereke">
+				<img src="https://avatars.githubusercontent.com/u/93835183?s=72&u=1f1104a65aefcd387732947ce6dcdb80deb53422&v=4" width="24" alt="Avatar of geraldokereke"> geraldokereke
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#geraldokereke">Copy rank badge</a><br/>
+			Gerald Okereke
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Deeka_official1">Deeka_official1</a></td>
-		<td>Lagos,Nigeria</td>
-		<td>23</td>
-	</tr>
-	<tr>
-		<td>530</td>
-		<td>
-			<a href="https://github.com/tpauldike">
-				<img src="https://avatars.githubusercontent.com/u/104773754?s=72&u=7bdd4ecbc6320da35efd97daba37383a94e466f8&v=4" width="24" alt="Avatar of tpauldike"> tpauldike
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tpauldike">Copy rank badge</a><br/>
-			Topman Paul-Dike
-		</td>
-		<td>Tma Worldwide </td>
-		<td><a href="https://twitter.com/tpauldike">tpauldike</a></td>
-		<td>Port Harcourt, Nigeria</td>
-		<td>22</td>
-	</tr>
-	<tr>
-		<td>531</td>
-		<td>
-			<a href="https://github.com/Nzube-ctrl">
-				<img src="https://avatars.githubusercontent.com/u/61067145?s=72&u=47cbc364429914218668018c3908055caefd7fb3&v=4" width="24" alt="Avatar of Nzube-ctrl"> Nzube-ctrl
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nzube-ctrl">Copy rank badge</a><br/>
-			Nzube Uwakwe
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td>@heuvera </td>
+		<td><a href="https://twitter.com/geraldmokereke">geraldmokereke</a></td>
 		<td>Nigeria</td>
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>532</td>
+		<td>530</td>
 		<td>
-			<a href="https://github.com/9jaswag">
-				<img src="https://avatars.githubusercontent.com/u/8125356?s=72&u=493bd9f9dd5a2f541727e5e99c2231fb75bfb334&v=4" width="24" alt="Avatar of 9jaswag"> 9jaswag
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#9jaswag">Copy rank badge</a><br/>
-			Chuks Opia
+			<a href="https://github.com/garoweb262">
+				<img src="https://avatars.githubusercontent.com/u/60018836?s=72&v=4" width="24" alt="Avatar of garoweb262"> garoweb262
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#garoweb262">Copy rank badge</a><br/>
+			Garzali Ahmad Garo
 		</td>
-		<td>@localitos </td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/garosarkie">garosarkie</a></td>
+		<td>Abuja</td>
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>533</td>
+		<td>531</td>
 		<td>
 			<a href="https://github.com/Kunoacc">
 				<img src="https://avatars.githubusercontent.com/u/16244990?s=72&u=e8655aedc46a6b76a1c066d2b5e740d846dd7d5a&v=4" width="24" alt="Avatar of Kunoacc"> Kunoacc
@@ -7036,33 +7010,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>22</td>
 	</tr>
 	<tr>
-		<td>534</td>
+		<td>532</td>
 		<td>
-			<a href="https://github.com/NARUDESIGNS">
-				<img src="https://avatars.githubusercontent.com/u/49737323?s=72&u=bb7fa50c626cda2bf55213f342617c3e0a49a6ae&v=4" width="24" alt="Avatar of NARUDESIGNS"> NARUDESIGNS
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NARUDESIGNS">Copy rank badge</a><br/>
-			Paul Ibeabuchi C.
+			<a href="https://github.com/Boluwatife2904">
+				<img src="https://avatars.githubusercontent.com/u/49585353?s=72&u=97fa8713647e9b5aaeb87a99f05776e21d3304f9&v=4" width="24" alt="Avatar of Boluwatife2904"> Boluwatife2904
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Boluwatife2904">Copy rank badge</a><br/>
+			Victor Sanusi
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/narudesigns">narudesigns</a></td>
+		<td><a href="https://twitter.com/developerBolu">developerBolu</a></td>
 		<td>Lagos, Nigeria</td>
-		<td>22</td>
-	</tr>
-	<tr>
-		<td>535</td>
-		<td>
-			<a href="https://github.com/bellodavid">
-				<img src="https://avatars.githubusercontent.com/u/71158893?s=72&u=ca1bcfaca5ddaca4028f507fd8085127ffc480cf&v=4" width="24" alt="Avatar of bellodavid"> bellodavid
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bellodavid">Copy rank badge</a><br/>
-			David Bello
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Brainydel">Brainydel</a></td>
-		<td>Nigeria</td>
 		<td>21</td>
 	</tr>
 	<tr>
-		<td>536</td>
+		<td>533</td>
 		<td>
 			<a href="https://github.com/juniorohanyere">
 				<img src="https://avatars.githubusercontent.com/u/106378800?s=72&u=96e3e994ce2e727ddbf39f3995f17e72768729d8&v=4" width="24" alt="Avatar of juniorohanyere"> juniorohanyere
@@ -7075,59 +7036,85 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>21</td>
 	</tr>
 	<tr>
+		<td>534</td>
+		<td>
+			<a href="https://github.com/IbrahimAdey">
+				<img src="https://avatars.githubusercontent.com/u/208304978?s=72&u=4eb1a27af84c65ed3c430f25856d2371929fbad7&v=4" width="24" alt="Avatar of IbrahimAdey"> IbrahimAdey
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IbrahimAdey">Copy rank badge</a><br/>
+			Ibrahim Adeyemi
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>21</td>
+	</tr>
+	<tr>
+		<td>535</td>
+		<td>
+			<a href="https://github.com/Pariola-droid">
+				<img src="https://avatars.githubusercontent.com/u/58291503?s=72&u=5204beb84a1c0c7faf71e29e99c0215b27d672f1&v=4" width="24" alt="Avatar of Pariola-droid"> Pariola-droid
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pariola-droid">Copy rank badge</a><br/>
+			Omopariola Philip
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ipariola">ipariola</a></td>
+		<td>Africa, Nigeria!</td>
+		<td>21</td>
+	</tr>
+	<tr>
+		<td>536</td>
+		<td>
+			<a href="https://github.com/dumebi">
+				<img src="https://avatars.githubusercontent.com/u/13149432?s=72&u=450c371cfd1f7aa728fa3f940606eb26da797cab&v=4" width="24" alt="Avatar of dumebi"> dumebi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dumebi">Copy rank badge</a><br/>
+			Jude Dike
+		</td>
+		<td>Getequity </td>
+		<td>No Twitter Username</td>
+		<td>Lagos</td>
+		<td>21</td>
+	</tr>
+	<tr>
 		<td>537</td>
 		<td>
-			<a href="https://github.com/Achilihudaniel07">
-				<img src="https://avatars.githubusercontent.com/u/107114779?s=72&u=6ed4f13406269314b0a67d9c30214280ca09aa4c&v=4" width="24" alt="Avatar of Achilihudaniel07"> Achilihudaniel07
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Achilihudaniel07">Copy rank badge</a><br/>
-			Daniel U. Achilihu 
+			<a href="https://github.com/olahfemi">
+				<img src="https://avatars.githubusercontent.com/u/11141249?s=72&u=9a7dbb175c0c2187732e83d676660be4e33aef15&v=4" width="24" alt="Avatar of olahfemi"> olahfemi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olahfemi">Copy rank badge</a><br/>
+			Femi Olah 
 		</td>
-		<td>Dan-tutor Elearning Hub </td>
-		<td><a href="https://twitter.com/dan__uchee">dan__uchee</a></td>
-		<td>Abuja</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/OlahFemi">OlahFemi</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>21</td>
 	</tr>
 	<tr>
 		<td>538</td>
 		<td>
-			<a href="https://github.com/manniru">
-				<img src="https://avatars.githubusercontent.com/u/1082476?s=72&u=872846161da208a52d83ab6d3ec698dedce8f769&v=4" width="24" alt="Avatar of manniru"> manniru
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#manniru">Copy rank badge</a><br/>
-			MUHAMMAD MANNIR AHMAD
+			<a href="https://github.com/CyberGeni">
+				<img src="https://avatars.githubusercontent.com/u/70205370?s=72&u=b2700441465d48cdffd59ff3e6355748a1ae64a8&v=4" width="24" alt="Avatar of CyberGeni"> CyberGeni
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CyberGeni">Copy rank badge</a><br/>
+			Treasure Ajefu
 		</td>
-		<td>Brilliant Esystems Limited </td>
-		<td><a href="https://twitter.com/manniruahmad">manniruahmad</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/cybergenie_">cybergenie_</a></td>
 		<td>Nigeria</td>
 		<td>21</td>
 	</tr>
 	<tr>
 		<td>539</td>
 		<td>
-			<a href="https://github.com/dftaiwo">
-				<img src="https://avatars.githubusercontent.com/u/41193?s=72&u=37527593f016fbdbe9592af3210bfb527b8e920f&v=4" width="24" alt="Avatar of dftaiwo"> dftaiwo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dftaiwo">Copy rank badge</a><br/>
-			Femi TAIWO
+			<a href="https://github.com/Zion44719">
+				<img src="https://avatars.githubusercontent.com/u/89185513?s=72&u=f1eb16a3117280a332b49deb4f52c47643f78a38&v=4" width="24" alt="Avatar of Zion44719"> Zion44719
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Zion44719">Copy rank badge</a><br/>
+			Oluwafemi Zion Joshua
 		</td>
-		<td>Inits Limited </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
+		<td>Ado-Ekiti, Ekiti State, Nigeria, West Africa.</td>
 		<td>21</td>
 	</tr>
 	<tr>
 		<td>540</td>
-		<td>
-			<a href="https://github.com/codesmiles">
-				<img src="https://avatars.githubusercontent.com/u/52099372?s=72&v=4" width="24" alt="Avatar of codesmiles"> codesmiles
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codesmiles">Copy rank badge</a><br/>
-			Michael Nwogu
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/codesmiles_">codesmiles_</a></td>
-		<td>Lagos Nigeria</td>
-		<td>21</td>
-	</tr>
-	<tr>
-		<td>541</td>
 		<td>
 			<a href="https://github.com/akadirishogo">
 				<img src="https://avatars.githubusercontent.com/u/111003890?s=72&v=4" width="24" alt="Avatar of akadirishogo"> akadirishogo
@@ -7140,111 +7127,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>21</td>
 	</tr>
 	<tr>
+		<td>541</td>
+		<td>
+			<a href="https://github.com/Achilihudaniel07">
+				<img src="https://avatars.githubusercontent.com/u/107114779?s=72&u=6ed4f13406269314b0a67d9c30214280ca09aa4c&v=4" width="24" alt="Avatar of Achilihudaniel07"> Achilihudaniel07
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Achilihudaniel07">Copy rank badge</a><br/>
+			Daniel U. Achilihu 
+		</td>
+		<td>Dan-tutor Elearning Hub </td>
+		<td><a href="https://twitter.com/dan__uchee">dan__uchee</a></td>
+		<td>Abuja</td>
+		<td>20</td>
+	</tr>
+	<tr>
 		<td>542</td>
 		<td>
-			<a href="https://github.com/JoBenEtuk">
-				<img src="https://avatars.githubusercontent.com/u/66846455?s=72&u=fce298ba066dd3e79ad8d37b2607da868d49b55a&v=4" width="24" alt="Avatar of JoBenEtuk"> JoBenEtuk
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JoBenEtuk">Copy rank badge</a><br/>
-			Etuk Josiah Benjamin
+			<a href="https://github.com/abazudosen">
+				<img src="https://avatars.githubusercontent.com/u/17603738?s=72&u=2655096ba03e74cf454701c4a43a488a7da3a13b&v=4" width="24" alt="Avatar of abazudosen"> abazudosen
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abazudosen">Copy rank badge</a><br/>
+			Abaz Udosen
 		</td>
-		<td>@studiolumio  </td>
-		<td><a href="https://twitter.com/JoBenEtuk">JoBenEtuk</a></td>
-		<td>Lagos</td>
-		<td>21</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/abazudosen">abazudosen</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>20</td>
 	</tr>
 	<tr>
 		<td>543</td>
-		<td>
-			<a href="https://github.com/ebunoluwazaynab">
-				<img src="https://avatars.githubusercontent.com/u/64692340?s=72&u=cc569720726207400a1d6afde644f11e9d35a972&v=4" width="24" alt="Avatar of ebunoluwazaynab"> ebunoluwazaynab
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ebunoluwazaynab">Copy rank badge</a><br/>
-			Zaynab Awofeso 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/zeniiha">zeniiha</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>21</td>
-	</tr>
-	<tr>
-		<td>544</td>
-		<td>
-			<a href="https://github.com/garoweb262">
-				<img src="https://avatars.githubusercontent.com/u/60018836?s=72&v=4" width="24" alt="Avatar of garoweb262"> garoweb262
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#garoweb262">Copy rank badge</a><br/>
-			Garzali Ahmad Garo
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/garosarkie">garosarkie</a></td>
-		<td>Abuja</td>
-		<td>21</td>
-	</tr>
-	<tr>
-		<td>545</td>
-		<td>
-			<a href="https://github.com/sambonuruddeen">
-				<img src="https://avatars.githubusercontent.com/u/21373702?s=72&u=1c7f5543596a47dcd54aea83a4ffbc837add50f5&v=4" width="24" alt="Avatar of sambonuruddeen"> sambonuruddeen
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sambonuruddeen">Copy rank badge</a><br/>
-			Nuruddeen Sambo
-		</td>
-		<td>@horizon-it-services  </td>
-		<td><a href="https://twitter.com/USNuruddeen">USNuruddeen</a></td>
-		<td>Nigeria</td>
-		<td>21</td>
-	</tr>
-	<tr>
-		<td>546</td>
-		<td>
-			<a href="https://github.com/mysticwillz">
-				<img src="https://avatars.githubusercontent.com/u/111116636?s=72&u=ec167d942d6ea1bb7c122b735e98390745d75be0&v=4" width="24" alt="Avatar of mysticwillz"> mysticwillz
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mysticwillz">Copy rank badge</a><br/>
-			WILLIAMS EZE
-		</td>
-		<td>Rolla Finance </td>
-		<td><a href="https://twitter.com/mysticwillz">mysticwillz</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>20</td>
-	</tr>
-	<tr>
-		<td>547</td>
-		<td>
-			<a href="https://github.com/femi0911">
-				<img src="https://avatars.githubusercontent.com/u/56467070?s=72&u=a384d0e80e00eaaa3750059b2e45fc9ecb8e4963&v=4" width="24" alt="Avatar of femi0911"> femi0911
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#femi0911">Copy rank badge</a><br/>
-			Femi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/femioladeji5">femioladeji5</a></td>
-		<td>Lagos-Nigeria</td>
-		<td>20</td>
-	</tr>
-	<tr>
-		<td>548</td>
-		<td>
-			<a href="https://github.com/opensaucerer">
-				<img src="https://avatars.githubusercontent.com/u/59074379?s=72&u=7d4607c15c64957f65d5ef854cb15c93bcf18055&v=4" width="24" alt="Avatar of opensaucerer"> opensaucerer
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#opensaucerer">Copy rank badge</a><br/>
-			Perfection Loveday
-		</td>
-		<td>@opensauceryafrica </td>
-		<td><a href="https://twitter.com/opensaucerer">opensaucerer</a></td>
-		<td>Nigeria</td>
-		<td>20</td>
-	</tr>
-	<tr>
-		<td>549</td>
-		<td>
-			<a href="https://github.com/AugustinaOkonkwo">
-				<img src="https://avatars.githubusercontent.com/u/103545493?s=72&u=0f84c3f34cb90ae9c5d30304cf610cf439701b47&v=4" width="24" alt="Avatar of AugustinaOkonkwo"> AugustinaOkonkwo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AugustinaOkonkwo">Copy rank badge</a><br/>
-			Tina Okonkwo
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/rita_tyna">rita_tyna</a></td>
-		<td>Nigeria</td>
-		<td>20</td>
-	</tr>
-	<tr>
-		<td>550</td>
 		<td>
 			<a href="https://github.com/PatrickEinstein">
 				<img src="https://avatars.githubusercontent.com/u/33973799?s=72&u=fd5ccd0084b08194213cb3ee4d92ad65e64b59e5&v=4" width="24" alt="Avatar of PatrickEinstein"> PatrickEinstein
@@ -7257,20 +7166,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>551</td>
+		<td>544</td>
 		<td>
-			<a href="https://github.com/idorenyinudoh">
-				<img src="https://avatars.githubusercontent.com/u/44336070?s=72&u=12b5571c981e06ef1976c38c57649a87090628aa&v=4" width="24" alt="Avatar of idorenyinudoh"> idorenyinudoh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#idorenyinudoh">Copy rank badge</a><br/>
-			Idorenyin Udoh
+			<a href="https://github.com/ebunoluwazaynab">
+				<img src="https://avatars.githubusercontent.com/u/64692340?s=72&u=cc569720726207400a1d6afde644f11e9d35a972&v=4" width="24" alt="Avatar of ebunoluwazaynab"> ebunoluwazaynab
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ebunoluwazaynab">Copy rank badge</a><br/>
+			Zaynab Awofeso 
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/broods_">broods_</a></td>
-		<td>Nigeria</td>
+		<td><a href="https://twitter.com/zeniiha">zeniiha</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>552</td>
+		<td>545</td>
+		<td>
+			<a href="https://github.com/Yorsyboy">
+				<img src="https://avatars.githubusercontent.com/u/52131748?s=72&u=5c95fcfac27100f8f4f56f651377d808ec499d18&v=4" width="24" alt="Avatar of Yorsyboy"> Yorsyboy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yorsyboy">Copy rank badge</a><br/>
+			Toyosi Taiwo
+		</td>
+		<td>@microverseinc </td>
+		<td><a href="https://twitter.com/Tboytaiwo">Tboytaiwo</a></td>
+		<td>Lagos , Nigeria</td>
+		<td>20</td>
+	</tr>
+	<tr>
+		<td>546</td>
 		<td>
 			<a href="https://github.com/Tamunokorite">
 				<img src="https://avatars.githubusercontent.com/u/42853266?s=72&u=863a4d30af1c8cd8d71d9d06ee6ba0b240c161bc&v=4" width="24" alt="Avatar of Tamunokorite"> Tamunokorite
@@ -7283,7 +7205,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>20</td>
 	</tr>
 	<tr>
-		<td>553</td>
+		<td>547</td>
+		<td>
+			<a href="https://github.com/bellodavid">
+				<img src="https://avatars.githubusercontent.com/u/71158893?s=72&u=ca1bcfaca5ddaca4028f507fd8085127ffc480cf&v=4" width="24" alt="Avatar of bellodavid"> bellodavid
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bellodavid">Copy rank badge</a><br/>
+			David Bello
+		</td>
+		<td>Dbmansion Labs </td>
+		<td><a href="https://twitter.com/Brainydel">Brainydel</a></td>
+		<td>Nigeria</td>
+		<td>19</td>
+	</tr>
+	<tr>
+		<td>548</td>
+		<td>
+			<a href="https://github.com/AgeseVictor">
+				<img src="https://avatars.githubusercontent.com/u/101999701?s=72&u=af9c080d6b42fb4ee379890cea953fd5a72c3860&v=4" width="24" alt="Avatar of AgeseVictor"> AgeseVictor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AgeseVictor">Copy rank badge</a><br/>
+			VICTOR AGESE
+		</td>
+		<td>@ginoid  </td>
+		<td><a href="https://twitter.com/AgeseVictor">AgeseVictor</a></td>
+		<td>Port Harcourt, Nigeria.</td>
+		<td>19</td>
+	</tr>
+	<tr>
+		<td>549</td>
+		<td>
+			<a href="https://github.com/dalsn">
+				<img src="https://avatars.githubusercontent.com/u/7725521?s=72&u=a47007d5e7f6e306a777cdb31fb98665f2ae0b5b&v=4" width="24" alt="Avatar of dalsn"> dalsn
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dalsn">Copy rank badge</a><br/>
+			Dalhatu Njidda
+		</td>
+		<td>@the-lesson-builder-  </td>
+		<td>No Twitter Username</td>
+		<td>Kaduna, Nigeria</td>
+		<td>19</td>
+	</tr>
+	<tr>
+		<td>550</td>
 		<td>
 			<a href="https://github.com/Tuplea">
 				<img src="https://avatars.githubusercontent.com/u/63587748?s=72&u=4a4ca825aa5cea620d50a82cea3a679f39255f8c&v=4" width="24" alt="Avatar of Tuplea"> Tuplea
@@ -7296,38 +7257,12 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>554</td>
+		<td>551</td>
 		<td>
-			<a href="https://github.com/olahfemi">
-				<img src="https://avatars.githubusercontent.com/u/11141249?s=72&u=9a7dbb175c0c2187732e83d676660be4e33aef15&v=4" width="24" alt="Avatar of olahfemi"> olahfemi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olahfemi">Copy rank badge</a><br/>
-			Femi Olah 
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/OlahFemi">OlahFemi</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>19</td>
-	</tr>
-	<tr>
-		<td>555</td>
-		<td>
-			<a href="https://github.com/Jordanirabor">
-				<img src="https://avatars.githubusercontent.com/u/30505245?s=72&u=35786d9950f2cd4a88ec41fc666690450946f5c6&v=4" width="24" alt="Avatar of Jordanirabor"> Jordanirabor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Jordanirabor">Copy rank badge</a><br/>
-			Jordan Irabor
-		</td>
-		<td>Drunkgiantbird </td>
-		<td><a href="https://twitter.com/drunkgiantbird">drunkgiantbird</a></td>
-		<td>Lagos city</td>
-		<td>19</td>
-	</tr>
-	<tr>
-		<td>556</td>
-		<td>
-			<a href="https://github.com/blackgeeknerd">
-				<img src="https://avatars.githubusercontent.com/u/24442765?s=72&u=bd491925763e9f7771a6b9a200d78adfeb638ba1&v=4" width="24" alt="Avatar of blackgeeknerd"> blackgeeknerd
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#blackgeeknerd">Copy rank badge</a><br/>
-			Majekobaje Oluwaseyi
+			<a href="https://github.com/Nzube-ctrl">
+				<img src="https://avatars.githubusercontent.com/u/61067145?s=72&u=47cbc364429914218668018c3908055caefd7fb3&v=4" width="24" alt="Avatar of Nzube-ctrl"> Nzube-ctrl
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nzube-ctrl">Copy rank badge</a><br/>
+			Nzube Uwakwe
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -7335,33 +7270,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>557</td>
+		<td>552</td>
 		<td>
-			<a href="https://github.com/EliezerSunny">
-				<img src="https://avatars.githubusercontent.com/u/55916360?s=72&u=7a3e51c3477d5e860496e1d2cb9756c3431d79e6&v=4" width="24" alt="Avatar of EliezerSunny"> EliezerSunny
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#EliezerSunny">Copy rank badge</a><br/>
-			Süññy
+			<a href="https://github.com/CodePoetPro">
+				<img src="https://avatars.githubusercontent.com/u/7191214?s=72&u=11608632f2ea0b7aefd9e2483996d65e5f4f796e&v=4" width="24" alt="Avatar of CodePoetPro"> CodePoetPro
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodePoetPro">Copy rank badge</a><br/>
+			Oluwafemi Omoniyi 
 		</td>
-		<td>Dev. Sunny </td>
-		<td><a href="https://twitter.com/eliezersunny">eliezersunny</a></td>
-		<td>Nigeria</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>558</td>
-		<td>
-			<a href="https://github.com/Yorsyboy">
-				<img src="https://avatars.githubusercontent.com/u/52131748?s=72&u=5c95fcfac27100f8f4f56f651377d808ec499d18&v=4" width="24" alt="Avatar of Yorsyboy"> Yorsyboy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Yorsyboy">Copy rank badge</a><br/>
-			Toyosi Taiwo
-		</td>
-		<td>@microverseinc </td>
-		<td><a href="https://twitter.com/Tboytaiwo">Tboytaiwo</a></td>
-		<td>Lagos , Nigeria</td>
-		<td>19</td>
-	</tr>
-	<tr>
-		<td>559</td>
+		<td>553</td>
 		<td>
 			<a href="https://github.com/SkyC0der">
 				<img src="https://avatars.githubusercontent.com/u/44367769?s=72&u=ffd2847a41a1e8eef6292adcdd27f8a2b30292e3&v=4" width="24" alt="Avatar of SkyC0der"> SkyC0der
@@ -7374,20 +7296,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>19</td>
 	</tr>
 	<tr>
-		<td>560</td>
+		<td>554</td>
 		<td>
-			<a href="https://github.com/wise4rmgod">
-				<img src="https://avatars.githubusercontent.com/u/22228278?s=72&u=50effc33ca645c19a3314eb51017a108530ab474&v=4" width="24" alt="Avatar of wise4rmgod"> wise4rmgod
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#wise4rmgod">Copy rank badge</a><br/>
-			Nwokocha Wisdom Maduabuchi
+			<a href="https://github.com/femi0911">
+				<img src="https://avatars.githubusercontent.com/u/56467070?s=72&u=a384d0e80e00eaaa3750059b2e45fc9ecb8e4963&v=4" width="24" alt="Avatar of femi0911"> femi0911
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#femi0911">Copy rank badge</a><br/>
+			Femi
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Joklinztech">Joklinztech</a></td>
-		<td>Nigeria</td>
+		<td><a href="https://twitter.com/femioladeji5">femioladeji5</a></td>
+		<td>Lagos-Nigeria</td>
 		<td>18</td>
 	</tr>
 	<tr>
-		<td>561</td>
+		<td>555</td>
 		<td>
 			<a href="https://github.com/ElijahLawal-7">
 				<img src="https://avatars.githubusercontent.com/u/104834472?s=72&u=67b4c0b9aec8f475a7ef296734ec009c5dcb8026&v=4" width="24" alt="Avatar of ElijahLawal-7"> ElijahLawal-7
@@ -7400,72 +7322,98 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>18</td>
 	</tr>
 	<tr>
+		<td>556</td>
+		<td>
+			<a href="https://github.com/codesmiles">
+				<img src="https://avatars.githubusercontent.com/u/52099372?s=72&v=4" width="24" alt="Avatar of codesmiles"> codesmiles
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codesmiles">Copy rank badge</a><br/>
+			Michael Nwogu
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/codesmiles_">codesmiles_</a></td>
+		<td>Lagos Nigeria</td>
+		<td>18</td>
+	</tr>
+	<tr>
+		<td>557</td>
+		<td>
+			<a href="https://github.com/kingzamzon">
+				<img src="https://avatars.githubusercontent.com/u/25294975?s=72&u=5b7e1436af85be3d56055f23b27d248426ef77f1&v=4" width="24" alt="Avatar of kingzamzon"> kingzamzon
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kingzamzon">Copy rank badge</a><br/>
+			Samson Adesanoye
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/kingzamzon">kingzamzon</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>18</td>
+	</tr>
+	<tr>
+		<td>558</td>
+		<td>
+			<a href="https://github.com/codeReaper0">
+				<img src="https://avatars.githubusercontent.com/u/42048129?s=72&u=46561579422c3b86d24c86d7de413168023bf7c0&v=4" width="24" alt="Avatar of codeReaper0"> codeReaper0
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codeReaper0">Copy rank badge</a><br/>
+			Tella Boluwatife
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/codeReaper01">codeReaper01</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>18</td>
+	</tr>
+	<tr>
+		<td>559</td>
+		<td>
+			<a href="https://github.com/EliezerSunny">
+				<img src="https://avatars.githubusercontent.com/u/55916360?s=72&u=7a3e51c3477d5e860496e1d2cb9756c3431d79e6&v=4" width="24" alt="Avatar of EliezerSunny"> EliezerSunny
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#EliezerSunny">Copy rank badge</a><br/>
+			Süññy
+		</td>
+		<td>Dev. Sunny </td>
+		<td><a href="https://twitter.com/eliezersunny">eliezersunny</a></td>
+		<td>Nigeria</td>
+		<td>18</td>
+	</tr>
+	<tr>
+		<td>560</td>
+		<td>
+			<a href="https://github.com/unclejames2610">
+				<img src="https://avatars.githubusercontent.com/u/67928263?s=72&u=bd7df0f62e16235b1617d7bfaa7dedf2dafda7ba&v=4" width="24" alt="Avatar of unclejames2610"> unclejames2610
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#unclejames2610">Copy rank badge</a><br/>
+			Udeala Chukwuebuka
+		</td>
+		<td>Inspired Technologies </td>
+		<td>No Twitter Username</td>
+		<td>Abuja, Nigeria</td>
+		<td>18</td>
+	</tr>
+	<tr>
+		<td>561</td>
+		<td>
+			<a href="https://github.com/Ndohjapan">
+				<img src="https://avatars.githubusercontent.com/u/40809813?s=72&u=6ad5ef60243fbdc57c1528ee75cff8b3e05ea568&v=4" width="24" alt="Avatar of Ndohjapan"> Ndohjapan
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ndohjapan">Copy rank badge</a><br/>
+			Ndoh Joel
+		</td>
+		<td>@fuspay </td>
+		<td><a href="https://twitter.com/ndohjoel">ndohjoel</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>18</td>
+	</tr>
+	<tr>
 		<td>562</td>
 		<td>
-			<a href="https://github.com/isaacadariku">
-				<img src="https://avatars.githubusercontent.com/u/46024202?s=72&u=adb9e97c1cae7d0c86d07e7260136d5771fffb0e&v=4" width="24" alt="Avatar of isaacadariku"> isaacadariku
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#isaacadariku">Copy rank badge</a><br/>
-			Isaac Adariku
+			<a href="https://github.com/NARUDESIGNS">
+				<img src="https://avatars.githubusercontent.com/u/49737323?s=72&u=bb7fa50c626cda2bf55213f342617c3e0a49a6ae&v=4" width="24" alt="Avatar of NARUDESIGNS"> NARUDESIGNS
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#NARUDESIGNS">Copy rank badge</a><br/>
+			Paul Ibeabuchi C.
 		</td>
-		<td>@reflectionapp </td>
-		<td><a href="https://twitter.com/AdarikuIsaac">AdarikuIsaac</a></td>
-		<td>Kaduna, Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/narudesigns">narudesigns</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>18</td>
 	</tr>
 	<tr>
 		<td>563</td>
-		<td>
-			<a href="https://github.com/splashray">
-				<img src="https://avatars.githubusercontent.com/u/81050461?s=72&u=5a48931a3ec00aff69724043244a1726d3b1885f&v=4" width="24" alt="Avatar of splashray"> splashray
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#splashray">Copy rank badge</a><br/>
-			JOHN ALAFIATAYO
-		</td>
-		<td>Codmify </td>
-		<td><a href="https://twitter.com/splashray_tayo">splashray_tayo</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>17</td>
-	</tr>
-	<tr>
-		<td>564</td>
-		<td>
-			<a href="https://github.com/Cypher-O">
-				<img src="https://avatars.githubusercontent.com/u/47766490?s=72&u=9fb2311faed120b7bb2c79525632b3e50d4605cb&v=4" width="24" alt="Avatar of Cypher-O"> Cypher-O
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Cypher-O">Copy rank badge</a><br/>
-			Olumide Awodeji
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/cyphercodes_">cyphercodes_</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>17</td>
-	</tr>
-	<tr>
-		<td>565</td>
-		<td>
-			<a href="https://github.com/akannimhi">
-				<img src="https://avatars.githubusercontent.com/u/207805248?s=72&u=88bf066eea66d601d72bc79c6ec09ef4b4e80e0f&v=4" width="24" alt="Avatar of akannimhi"> akannimhi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#akannimhi">Copy rank badge</a><br/>
-			Adewuyi Joshua Adelani
-		</td>
-		<td>Eonix Digital Technology </td>
-		<td>No Twitter Username</td>
-		<td>nigeria</td>
-		<td>17</td>
-	</tr>
-	<tr>
-		<td>566</td>
-		<td>
-			<a href="https://github.com/Ashekboy">
-				<img src="https://avatars.githubusercontent.com/u/23641200?s=72&u=4bf8b91385e4b9617ab337bdc5600a47ecd12167&v=4" width="24" alt="Avatar of Ashekboy"> Ashekboy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ashekboy">Copy rank badge</a><br/>
-			No Name
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria, Lagos</td>
-		<td>17</td>
-	</tr>
-	<tr>
-		<td>567</td>
 		<td>
 			<a href="https://github.com/Brainydaps">
 				<img src="https://avatars.githubusercontent.com/u/41041115?s=72&u=16995708e9a5369774bbf29d5c6eecf4467a32eb&v=4" width="24" alt="Avatar of Brainydaps"> Brainydaps
@@ -7475,23 +7423,62 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Brainydaps Technology Limited </td>
 		<td><a href="https://twitter.com/Brainydaps">Brainydaps</a></td>
 		<td>Nigeria</td>
+		<td>17</td>
+	</tr>
+	<tr>
+		<td>564</td>
+		<td>
+			<a href="https://github.com/JoBenEtuk">
+				<img src="https://avatars.githubusercontent.com/u/66846455?s=72&u=fce298ba066dd3e79ad8d37b2607da868d49b55a&v=4" width="24" alt="Avatar of JoBenEtuk"> JoBenEtuk
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JoBenEtuk">Copy rank badge</a><br/>
+			Etuk Josiah Benjamin
+		</td>
+		<td>@studiolumio  </td>
+		<td><a href="https://twitter.com/JoBenEtuk">JoBenEtuk</a></td>
+		<td>Lagos</td>
+		<td>17</td>
+	</tr>
+	<tr>
+		<td>565</td>
+		<td>
+			<a href="https://github.com/ehizman">
+				<img src="https://avatars.githubusercontent.com/u/23247186?s=72&u=4eeb66cb41d480026ba97c31e750d4d895273c23&v=4" width="24" alt="Avatar of ehizman"> ehizman
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ehizman">Copy rank badge</a><br/>
+			Ehis Edemakhiota
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/ehizman__">ehizman__</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>17</td>
+	</tr>
+	<tr>
+		<td>566</td>
+		<td>
+			<a href="https://github.com/alexandradaro">
+				<img src="https://avatars.githubusercontent.com/u/88746417?s=72&v=4" width="24" alt="Avatar of alexandradaro"> alexandradaro
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#alexandradaro">Copy rank badge</a><br/>
+			Alexandra Ighodaro
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Alexa_Ighodaro">Alexa_Ighodaro</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>17</td>
+	</tr>
+	<tr>
+		<td>567</td>
+		<td>
+			<a href="https://github.com/codemyhobby100">
+				<img src="https://avatars.githubusercontent.com/u/65310505?s=72&u=74b2d3925fa92f99db473a707614ab59cfc4ebc7&v=4" width="24" alt="Avatar of codemyhobby100"> codemyhobby100
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codemyhobby100">Copy rank badge</a><br/>
+			Code My Hobby
+		</td>
+		<td>Codemyhobby </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
 		<td>16</td>
 	</tr>
 	<tr>
 		<td>568</td>
-		<td>
-			<a href="https://github.com/blesinhub">
-				<img src="https://avatars.githubusercontent.com/u/227793909?s=72&u=92e69827daf5e6e38882e5b5a60113408faa15b2&v=4" width="24" alt="Avatar of blesinhub"> blesinhub
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#blesinhub">Copy rank badge</a><br/>
-			Ibe Blessing .C.
-		</td>
-		<td>Https://whatsapp.com </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>16</td>
-	</tr>
-	<tr>
-		<td>569</td>
 		<td>
 			<a href="https://github.com/Bond0010">
 				<img src="https://avatars.githubusercontent.com/u/89485647?s=72&u=d6064e680790e2d9378cb107a882e19f0782a28e&v=4" width="24" alt="Avatar of Bond0010"> Bond0010
@@ -7504,33 +7491,59 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>570</td>
+		<td>569</td>
 		<td>
-			<a href="https://github.com/onoriodelang">
-				<img src="https://avatars.githubusercontent.com/u/80706686?s=72&u=c3cd057457c34bda0569e25e3f6b7b61fd309ee6&v=4" width="24" alt="Avatar of onoriodelang"> onoriodelang
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#onoriodelang">Copy rank badge</a><br/>
-			Jike Onoriode
+			<a href="https://github.com/o-ifeanyi">
+				<img src="https://avatars.githubusercontent.com/u/60583263?s=72&u=ac58a831e824bb117d5d4e25274ade8102777332&v=4" width="24" alt="Avatar of o-ifeanyi"> o-ifeanyi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#o-ifeanyi">Copy rank badge</a><br/>
+			Ifeanyi
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos,Nigeria </td>
+		<td><a href="https://twitter.com/onuoha_ifeanyi">onuoha_ifeanyi</a></td>
+		<td>Abuja, Nigeria</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>570</td>
+		<td>
+			<a href="https://github.com/faozziyyah">
+				<img src="https://avatars.githubusercontent.com/u/65113702?s=72&u=95e1590f467ee1566ce842bbb86e688e71364139&v=4" width="24" alt="Avatar of faozziyyah"> faozziyyah
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#faozziyyah">Copy rank badge</a><br/>
+			Faoziyyah Daud
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/your_technurse">your_technurse</a></td>
+		<td>Sagamu, Nigeria</td>
 		<td>16</td>
 	</tr>
 	<tr>
 		<td>571</td>
 		<td>
-			<a href="https://github.com/Turaki01">
-				<img src="https://avatars.githubusercontent.com/u/24662067?s=72&u=116bb69ca819b13c038e1cf3cdf79253021a5b91&v=4" width="24" alt="Avatar of Turaki01"> Turaki01
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Turaki01">Copy rank badge</a><br/>
-			Turaki Ezekiel Zakari
+			<a href="https://github.com/freshposh-code">
+				<img src="https://avatars.githubusercontent.com/u/118695864?s=72&u=c7dd4225645f459c67e6f1db3b7defa658054793&v=4" width="24" alt="Avatar of freshposh-code"> freshposh-code
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#freshposh-code">Copy rank badge</a><br/>
+			Farouk Olawuyi
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria.</td>
+		<td><a href="https://twitter.com/farouk_ayo">farouk_ayo</a></td>
+		<td>Lagos\Nigeria</td>
 		<td>16</td>
 	</tr>
 	<tr>
 		<td>572</td>
+		<td>
+			<a href="https://github.com/EmmanuelOmale">
+				<img src="https://avatars.githubusercontent.com/u/109354110?s=72&u=4791f6d95bc5260172211c37c650d0fd03f5e79c&v=4" width="24" alt="Avatar of EmmanuelOmale"> EmmanuelOmale
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#EmmanuelOmale">Copy rank badge</a><br/>
+			Emmanuel Omale
+		</td>
+		<td>Sterling Bank </td>
+		<td><a href="https://twitter.com/A1Omale">A1Omale</a></td>
+		<td>Lagos, Nigeria.</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>573</td>
 		<td>
 			<a href="https://github.com/Aldanoah">
 				<img src="https://avatars.githubusercontent.com/u/84312447?s=72&u=42f15d535c9d8c9d10413cc113574249375c816b&v=4" width="24" alt="Avatar of Aldanoah"> Aldanoah
@@ -7543,7 +7556,59 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>573</td>
+		<td>574</td>
+		<td>
+			<a href="https://github.com/weezykon">
+				<img src="https://avatars.githubusercontent.com/u/586490?s=72&u=e1693e9d0d4f2c05d59a6fd5c66ca8550987196f&v=4" width="24" alt="Avatar of weezykon"> weezykon
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#weezykon">Copy rank badge</a><br/>
+			Akinlolu Akinbode
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/weezykon">weezykon</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>575</td>
+		<td>
+			<a href="https://github.com/onoriodelang">
+				<img src="https://avatars.githubusercontent.com/u/80706686?s=72&u=c3cd057457c34bda0569e25e3f6b7b61fd309ee6&v=4" width="24" alt="Avatar of onoriodelang"> onoriodelang
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#onoriodelang">Copy rank badge</a><br/>
+			Jike Onoriode
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos,Nigeria </td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>576</td>
+		<td>
+			<a href="https://github.com/Turaki01">
+				<img src="https://avatars.githubusercontent.com/u/24662067?s=72&u=116bb69ca819b13c038e1cf3cdf79253021a5b91&v=4" width="24" alt="Avatar of Turaki01"> Turaki01
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Turaki01">Copy rank badge</a><br/>
+			Turaki Ezekiel Zakari
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria.</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>577</td>
+		<td>
+			<a href="https://github.com/mosco98">
+				<img src="https://avatars.githubusercontent.com/u/44283935?s=72&u=465c163212fa76946379bd4156dad19ae38c1a42&v=4" width="24" alt="Avatar of mosco98"> mosco98
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mosco98">Copy rank badge</a><br/>
+			Moses Enyinnaya
+		</td>
+		<td>Maker Studios </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>578</td>
 		<td>
 			<a href="https://github.com/CletsyMedia">
 				<img src="https://avatars.githubusercontent.com/u/109830247?s=72&u=e57c7fcfe19af3b62b6b99f3a26f56d6cd8dc4f6&v=4" width="24" alt="Avatar of CletsyMedia"> CletsyMedia
@@ -7556,46 +7621,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>574</td>
+		<td>579</td>
 		<td>
-			<a href="https://github.com/dev-charles15531">
-				<img src="https://avatars.githubusercontent.com/u/68998548?s=72&u=d5c4dda22c8ec119475d42a254692d4fccca3a52&v=4" width="24" alt="Avatar of dev-charles15531"> dev-charles15531
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dev-charles15531">Copy rank badge</a><br/>
-			Charles Paul
+			<a href="https://github.com/Ashekboy">
+				<img src="https://avatars.githubusercontent.com/u/23641200?s=72&u=4bf8b91385e4b9617ab337bdc5600a47ecd12167&v=4" width="24" alt="Avatar of Ashekboy"> Ashekboy
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ashekboy">Copy rank badge</a><br/>
+			No Name
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/Charles__Paul">Charles__Paul</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria, Lagos</td>
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>575</td>
-		<td>
-			<a href="https://github.com/slick-codes">
-				<img src="https://avatars.githubusercontent.com/u/49281230?s=72&u=4c7e2c6a9ac85997042a70d2deba90a2ea59e036&v=4" width="24" alt="Avatar of slick-codes"> slick-codes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#slick-codes">Copy rank badge</a><br/>
-			Paul Ezekiel-Hart
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/slick_codes">slick_codes</a></td>
-		<td>Nigeria</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>576</td>
-		<td>
-			<a href="https://github.com/olusoladev">
-				<img src="https://avatars.githubusercontent.com/u/34406937?s=72&u=032ef4c54bc7643bdcd623cf0b13baf2c9ab15b2&v=4" width="24" alt="Avatar of olusoladev"> olusoladev
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#olusoladev">Copy rank badge</a><br/>
-			Oluwasola
-		</td>
-		<td>Codeitmi </td>
-		<td>No Twitter Username</td>
-		<td>Lagos Nigeria</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>577</td>
+		<td>580</td>
 		<td>
 			<a href="https://github.com/Ibaslogic">
 				<img src="https://avatars.githubusercontent.com/u/47952102?s=72&u=28ec82a93379a784d67f4dfa333a24c465edbf10&v=4" width="24" alt="Avatar of Ibaslogic"> Ibaslogic
@@ -7608,33 +7647,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>15</td>
 	</tr>
 	<tr>
-		<td>578</td>
+		<td>581</td>
 		<td>
-			<a href="https://github.com/chiomavera">
-				<img src="https://avatars.githubusercontent.com/u/70926567?s=72&u=9db3957aba37aa90e69d7d4e32b21968772f83a0&v=4" width="24" alt="Avatar of chiomavera"> chiomavera
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chiomavera">Copy rank badge</a><br/>
-			Vera Chioma Nkanmuo
+			<a href="https://github.com/Tari0xSec">
+				<img src="https://avatars.githubusercontent.com/u/57457054?s=72&u=edd851f2ea6e02b920ce22ba36940374ed366c05&v=4" width="24" alt="Avatar of Tari0xSec"> Tari0xSec
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Tari0xSec">Copy rank badge</a><br/>
+			Godbless Ikadoi
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/nkanmuo_vera">nkanmuo_vera</a></td>
+		<td><a href="https://twitter.com/tariCodes">tariCodes</a></td>
+		<td>Nigeria </td>
+		<td>15</td>
+	</tr>
+	<tr>
+		<td>582</td>
+		<td>
+			<a href="https://github.com/wise4rmgod">
+				<img src="https://avatars.githubusercontent.com/u/22228278?s=72&u=50effc33ca645c19a3314eb51017a108530ab474&v=4" width="24" alt="Avatar of wise4rmgod"> wise4rmgod
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#wise4rmgod">Copy rank badge</a><br/>
+			Nwokocha Wisdom Maduabuchi
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Joklinztech">Joklinztech</a></td>
 		<td>Nigeria</td>
 		<td>15</td>
 	</tr>
 	<tr>
-		<td>579</td>
-		<td>
-			<a href="https://github.com/Nightburnn">
-				<img src="https://avatars.githubusercontent.com/u/62528557?s=72&u=de57ce53dd3452ed0d4d21d51ab8e4df3ed80a1d&v=4" width="24" alt="Avatar of Nightburnn"> Nightburnn
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nightburnn">Copy rank badge</a><br/>
-			Nightburn
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Nightburnn">Nightburnn</a></td>
-		<td>Lagos</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>580</td>
+		<td>583</td>
 		<td>
 			<a href="https://github.com/nasirudeenraheem">
 				<img src="https://avatars.githubusercontent.com/u/35523815?s=72&u=d9622c9bff6bcba711d9c1b66e374be0da3b9087&v=4" width="24" alt="Avatar of nasirudeenraheem"> nasirudeenraheem
@@ -7647,33 +7686,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>15</td>
 	</tr>
 	<tr>
-		<td>581</td>
-		<td>
-			<a href="https://github.com/FAITHOKOSUN">
-				<img src="https://avatars.githubusercontent.com/u/55455255?s=72&u=fb6391bcea7142ebd4f1d59468190f6a5e02669b&v=4" width="24" alt="Avatar of FAITHOKOSUN"> FAITHOKOSUN
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#FAITHOKOSUN">Copy rank badge</a><br/>
-			Faith Okosun
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos,Nigeria.</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>582</td>
-		<td>
-			<a href="https://github.com/Ethic41">
-				<img src="https://avatars.githubusercontent.com/u/10962355?s=72&u=d29625617b5756ac9105dc79919c0a9a739876c9&v=4" width="24" alt="Avatar of Ethic41"> Ethic41
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ethic41">Copy rank badge</a><br/>
-			Dahir Muhammad Dahir
-		</td>
-		<td>Deterrence Technologies </td>
-		<td><a href="https://twitter.com/dahir_ng">dahir_ng</a></td>
-		<td>Nigeria</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>583</td>
+		<td>584</td>
 		<td>
 			<a href="https://github.com/Sxamoecode">
 				<img src="https://avatars.githubusercontent.com/u/104918943?s=72&u=366a24068286fbd3377ec4deeb8ed611e411ca9a&v=4" width="24" alt="Avatar of Sxamoecode"> Sxamoecode
@@ -7686,7 +7699,72 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>15</td>
 	</tr>
 	<tr>
-		<td>584</td>
+		<td>585</td>
+		<td>
+			<a href="https://github.com/mysticwillz">
+				<img src="https://avatars.githubusercontent.com/u/111116636?s=72&u=ec167d942d6ea1bb7c122b735e98390745d75be0&v=4" width="24" alt="Avatar of mysticwillz"> mysticwillz
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mysticwillz">Copy rank badge</a><br/>
+			WILLIAMS EZE
+		</td>
+		<td>Rolla Finance </td>
+		<td><a href="https://twitter.com/mysticwillz">mysticwillz</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>14</td>
+	</tr>
+	<tr>
+		<td>586</td>
+		<td>
+			<a href="https://github.com/Jordanirabor">
+				<img src="https://avatars.githubusercontent.com/u/30505245?s=72&u=35786d9950f2cd4a88ec41fc666690450946f5c6&v=4" width="24" alt="Avatar of Jordanirabor"> Jordanirabor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Jordanirabor">Copy rank badge</a><br/>
+			Jordan Irabor
+		</td>
+		<td>Drunkgiantbird </td>
+		<td><a href="https://twitter.com/drunkgiantbird">drunkgiantbird</a></td>
+		<td>Lagos city</td>
+		<td>14</td>
+	</tr>
+	<tr>
+		<td>587</td>
+		<td>
+			<a href="https://github.com/tomiwae664">
+				<img src="https://avatars.githubusercontent.com/u/280907346?s=72&u=e15da37f6253cfcc2ec0f8a67629c1932744b8c5&v=4" width="24" alt="Avatar of tomiwae664"> tomiwae664
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tomiwae664">Copy rank badge</a><br/>
+			Emmanuel Ayomiposi
+		</td>
+		<td>Apex Web Agency </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria Akure</td>
+		<td>14</td>
+	</tr>
+	<tr>
+		<td>588</td>
+		<td>
+			<a href="https://github.com/splashray">
+				<img src="https://avatars.githubusercontent.com/u/81050461?s=72&u=5a48931a3ec00aff69724043244a1726d3b1885f&v=4" width="24" alt="Avatar of splashray"> splashray
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#splashray">Copy rank badge</a><br/>
+			JOHN ALAFIATAYO
+		</td>
+		<td>Codmify </td>
+		<td><a href="https://twitter.com/splashray_tayo">splashray_tayo</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>14</td>
+	</tr>
+	<tr>
+		<td>589</td>
+		<td>
+			<a href="https://github.com/findtoni">
+				<img src="https://avatars.githubusercontent.com/u/35571969?s=72&u=a0a1c24c1586773f8b3d895de3dc19bb78f40297&v=4" width="24" alt="Avatar of findtoni"> findtoni
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#findtoni">Copy rank badge</a><br/>
+			Toni
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, NG</td>
+		<td>14</td>
+	</tr>
+	<tr>
+		<td>590</td>
 		<td>
 			<a href="https://github.com/C-Spydo">
 				<img src="https://avatars.githubusercontent.com/u/11490857?s=72&u=56fb31b72893c73da82931181a48bd9e92a43b09&v=4" width="24" alt="Avatar of C-Spydo"> C-Spydo
@@ -7696,62 +7774,10 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/c_spydo">c_spydo</a></td>
 		<td>Nigeria</td>
-		<td>15</td>
-	</tr>
-	<tr>
-		<td>585</td>
-		<td>
-			<a href="https://github.com/o-ifeanyi">
-				<img src="https://avatars.githubusercontent.com/u/60583263?s=72&u=ac58a831e824bb117d5d4e25274ade8102777332&v=4" width="24" alt="Avatar of o-ifeanyi"> o-ifeanyi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#o-ifeanyi">Copy rank badge</a><br/>
-			Ifeanyi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/onuoha_ifeanyi">onuoha_ifeanyi</a></td>
-		<td>Abuja, Nigeria</td>
 		<td>14</td>
 	</tr>
 	<tr>
-		<td>586</td>
-		<td>
-			<a href="https://github.com/TariCodes">
-				<img src="https://avatars.githubusercontent.com/u/57457054?s=72&u=edd851f2ea6e02b920ce22ba36940374ed366c05&v=4" width="24" alt="Avatar of TariCodes"> TariCodes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TariCodes">Copy rank badge</a><br/>
-			Godbless Ikadoi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/tariCodes">tariCodes</a></td>
-		<td>Nigeria </td>
-		<td>14</td>
-	</tr>
-	<tr>
-		<td>587</td>
-		<td>
-			<a href="https://github.com/Thermiee">
-				<img src="https://avatars.githubusercontent.com/u/38058954?s=72&u=12ce964f8385e4ebb08c83ba9ca03fbe2f8c7b8e&v=4" width="24" alt="Avatar of Thermiee"> Thermiee
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Thermiee">Copy rank badge</a><br/>
-			Emmanuel Jolugbo
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>14</td>
-	</tr>
-	<tr>
-		<td>588</td>
-		<td>
-			<a href="https://github.com/ChuckD30">
-				<img src="https://avatars.githubusercontent.com/u/21316051?s=72&u=a6967dc7e78003b11355f18660633d3e782407a5&v=4" width="24" alt="Avatar of ChuckD30"> ChuckD30
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ChuckD30">Copy rank badge</a><br/>
-			David Chuka
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/CNwadiogbu">CNwadiogbu</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>14</td>
-	</tr>
-	<tr>
-		<td>589</td>
+		<td>591</td>
 		<td>
 			<a href="https://github.com/JimohSegun">
 				<img src="https://avatars.githubusercontent.com/u/78108565?s=72&u=9c4794d8b8816649c50c7ba4d65d340fa641c265&v=4" width="24" alt="Avatar of JimohSegun"> JimohSegun
@@ -7764,46 +7790,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>14</td>
 	</tr>
 	<tr>
-		<td>590</td>
+		<td>592</td>
 		<td>
-			<a href="https://github.com/Iamtsquare07">
-				<img src="https://avatars.githubusercontent.com/u/68505976?s=72&u=bbb9db0e87ebeffdf5ef3f86b486897f9ba01a12&v=4" width="24" alt="Avatar of Iamtsquare07"> Iamtsquare07
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Iamtsquare07">Copy rank badge</a><br/>
-			Victor Tyavbee
+			<a href="https://github.com/dejmartins">
+				<img src="https://avatars.githubusercontent.com/u/85448311?s=72&v=4" width="24" alt="Avatar of dejmartins"> dejmartins
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dejmartins">Copy rank badge</a><br/>
+			Jonathan Martins
 		</td>
-		<td>Life With Crypto </td>
-		<td><a href="https://twitter.com/Iamtsquare07">Iamtsquare07</a></td>
-		<td>Nigeria</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>14</td>
+	</tr>
+	<tr>
+		<td>593</td>
+		<td>
+			<a href="https://github.com/JossyCodexx">
+				<img src="https://avatars.githubusercontent.com/u/129752647?s=72&u=9ba8537475eb2c2e687f044d422780d4a97665a8&v=4" width="24" alt="Avatar of JossyCodexx"> JossyCodexx
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JossyCodexx">Copy rank badge</a><br/>
+			TECH BOY
+		</td>
+		<td>Tech Boy The Programmer<br/></td>
+		<td><a href="https://twitter.com/melpodyprince">melpodyprince</a></td>
+		<td>LAGOS NIGERIAN</td>
 		<td>13</td>
 	</tr>
 	<tr>
-		<td>591</td>
+		<td>594</td>
 		<td>
-			<a href="https://github.com/Blard-omu">
-				<img src="https://avatars.githubusercontent.com/u/102221908?s=72&u=381fed1e39d692663f1a1bf8febd524959ef06d7&v=4" width="24" alt="Avatar of Blard-omu"> Blard-omu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Blard-omu">Copy rank badge</a><br/>
-			BLARD
+			<a href="https://github.com/gold-olar">
+				<img src="https://avatars.githubusercontent.com/u/43508719?s=72&u=6139a7cb509bddc8c95de7a0c95f058b9b2f32f4&v=4" width="24" alt="Avatar of gold-olar"> gold-olar
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#gold-olar">Copy rank badge</a><br/>
+			Samuel Olamide
 		</td>
-		<td>Techstudioconsults </td>
-		<td><a href="https://twitter.com/Omu1peter">Omu1peter</a></td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/gold_olar">gold_olar</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>13</td>
 	</tr>
 	<tr>
-		<td>592</td>
-		<td>
-			<a href="https://github.com/obbap1">
-				<img src="https://avatars.githubusercontent.com/u/26006996?s=72&u=e382179e09448a4f2cbeb50722c764c619e83abd&v=4" width="24" alt="Avatar of obbap1"> obbap1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#obbap1">Copy rank badge</a><br/>
-			Obba Paschal
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/paschalobba">paschalobba</a></td>
-		<td>Nigeria</td>
-		<td>13</td>
-	</tr>
-	<tr>
-		<td>593</td>
+		<td>595</td>
 		<td>
 			<a href="https://github.com/Benedict-lgtm">
 				<img src="https://avatars.githubusercontent.com/u/270504415?s=72&u=6c6f02f3ac5eaf72370dd5902b17c35a33df6635&v=4" width="24" alt="Avatar of Benedict-lgtm"> Benedict-lgtm
@@ -7816,33 +7842,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>13</td>
 	</tr>
 	<tr>
-		<td>594</td>
+		<td>596</td>
 		<td>
-			<a href="https://github.com/codewithbayo">
-				<img src="https://avatars.githubusercontent.com/u/117164110?s=72&u=37f330032046d05b7e3b216dc28d00a4523d9348&v=4" width="24" alt="Avatar of codewithbayo"> codewithbayo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codewithbayo">Copy rank badge</a><br/>
-			Suliton Olalere
+			<a href="https://github.com/TedLivist">
+				<img src="https://avatars.githubusercontent.com/u/36542986?s=72&u=b582395bc7f4d1a33d2af190d759854c4f3fbf39&v=4" width="24" alt="Avatar of TedLivist"> TedLivist
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TedLivist">Copy rank badge</a><br/>
+			Teddy-Livingstone Ememandu
 		</td>
-		<td>Korapay </td>
-		<td><a href="https://twitter.com/SulitonOlalere">SulitonOlalere</a></td>
-		<td>Nigeria</td>
+		<td>Full Stack Developer </td>
+		<td><a href="https://twitter.com/iamxted">iamxted</a></td>
+		<td>Abuja, Nigeria</td>
 		<td>13</td>
 	</tr>
 	<tr>
-		<td>595</td>
+		<td>597</td>
 		<td>
-			<a href="https://github.com/faozziyyah">
-				<img src="https://avatars.githubusercontent.com/u/65113702?s=72&u=95e1590f467ee1566ce842bbb86e688e71364139&v=4" width="24" alt="Avatar of faozziyyah"> faozziyyah
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#faozziyyah">Copy rank badge</a><br/>
-			Faoziyyah Daud
+			<a href="https://github.com/slick-codes">
+				<img src="https://avatars.githubusercontent.com/u/49281230?s=72&u=4c7e2c6a9ac85997042a70d2deba90a2ea59e036&v=4" width="24" alt="Avatar of slick-codes"> slick-codes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#slick-codes">Copy rank badge</a><br/>
+			Paul Ezekiel-Hart
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/your_technurse">your_technurse</a></td>
-		<td>Sagamu, Nigeria</td>
+		<td><a href="https://twitter.com/slick_codes">slick_codes</a></td>
+		<td>Nigeria</td>
 		<td>12</td>
 	</tr>
 	<tr>
-		<td>596</td>
+		<td>598</td>
+		<td>
+			<a href="https://github.com/ChuksFestus">
+				<img src="https://avatars.githubusercontent.com/u/13522877?s=72&u=d1c47b214fdce7ebb49e8768c765fcfbc4ff6ebf&v=4" width="24" alt="Avatar of ChuksFestus"> ChuksFestus
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ChuksFestus">Copy rank badge</a><br/>
+			Chuks Festus
+		</td>
+		<td>Syllabary </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>12</td>
+	</tr>
+	<tr>
+		<td>599</td>
 		<td>
 			<a href="https://github.com/philAlgorithms">
 				<img src="https://avatars.githubusercontent.com/u/96373881?s=72&v=4" width="24" alt="Avatar of philAlgorithms"> philAlgorithms
@@ -7855,20 +7894,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>12</td>
 	</tr>
 	<tr>
-		<td>597</td>
-		<td>
-			<a href="https://github.com/highb33kay">
-				<img src="https://avatars.githubusercontent.com/u/89009222?s=72&u=e1efd86e341b88ca3d7ffdb303235c570ecf6c0c&v=4" width="24" alt="Avatar of highb33kay"> highb33kay
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#highb33kay">Copy rank badge</a><br/>
-			Ibukun Alesinloye
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/highb33kay">highb33kay</a></td>
-		<td>Nigeria</td>
-		<td>12</td>
-	</tr>
-	<tr>
-		<td>598</td>
+		<td>600</td>
 		<td>
 			<a href="https://github.com/maazjnr">
 				<img src="https://avatars.githubusercontent.com/u/91166282?s=72&u=89805bfed92d55214e5a69e13af3acb90c836d2c&v=4" width="24" alt="Avatar of maazjnr"> maazjnr
@@ -7878,32 +7904,6 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/maazscript">maazscript</a></td>
 		<td>Abuja, Nigeria</td>
-		<td>12</td>
-	</tr>
-	<tr>
-		<td>599</td>
-		<td>
-			<a href="https://github.com/AbdussamadYisau">
-				<img src="https://avatars.githubusercontent.com/u/45614149?s=72&u=a41027f7c662157e10e054f3951d5e3530e0c857&v=4" width="24" alt="Avatar of AbdussamadYisau"> AbdussamadYisau
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AbdussamadYisau">Copy rank badge</a><br/>
-			Abdussamad Yisau
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
-		<td>12</td>
-	</tr>
-	<tr>
-		<td>600</td>
-		<td>
-			<a href="https://github.com/newtonjob">
-				<img src="https://avatars.githubusercontent.com/u/39219424?s=72&u=2fed3d7cb86c7d3425724022be154518d0398ba3&v=4" width="24" alt="Avatar of newtonjob"> newtonjob
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#newtonjob">Copy rank badge</a><br/>
-			Newton Job
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/_newtonjob">_newtonjob</a></td>
-		<td>Lagos, Nigeria</td>
 		<td>12</td>
 	</tr>
 	<tr>
@@ -7922,18 +7922,44 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>602</td>
 		<td>
-			<a href="https://github.com/tomiwae664">
-				<img src="https://avatars.githubusercontent.com/u/280907346?s=72&u=e15da37f6253cfcc2ec0f8a67629c1932744b8c5&v=4" width="24" alt="Avatar of tomiwae664"> tomiwae664
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tomiwae664">Copy rank badge</a><br/>
-			Emmanuel Ayomiposi
+			<a href="https://github.com/obbap1">
+				<img src="https://avatars.githubusercontent.com/u/26006996?s=72&u=e382179e09448a4f2cbeb50722c764c619e83abd&v=4" width="24" alt="Avatar of obbap1"> obbap1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#obbap1">Copy rank badge</a><br/>
+			Obba Paschal
 		</td>
-		<td>Apex Web Agency </td>
-		<td>No Twitter Username</td>
-		<td>Nigeria Akure</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/paschalobba">paschalobba</a></td>
+		<td>Nigeria</td>
 		<td>12</td>
 	</tr>
 	<tr>
 		<td>603</td>
+		<td>
+			<a href="https://github.com/OnyebekehCode">
+				<img src="https://avatars.githubusercontent.com/u/172449354?s=72&u=744e3fd8fcbfc94d39b40f066f77c290b01e9250&v=4" width="24" alt="Avatar of OnyebekehCode"> OnyebekehCode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OnyebekehCode">Copy rank badge</a><br/>
+			Samuel Onyebekeh
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/samuelonyebekeh">samuelonyebekeh</a></td>
+		<td>Enugu Nigeria</td>
+		<td>11</td>
+	</tr>
+	<tr>
+		<td>604</td>
+		<td>
+			<a href="https://github.com/VictorAlagwu">
+				<img src="https://avatars.githubusercontent.com/u/15857679?s=72&u=f72f933772076e9adf45c386a9dcadecc8e8eb1b&v=4" width="24" alt="Avatar of VictorAlagwu"> VictorAlagwu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#VictorAlagwu">Copy rank badge</a><br/>
+			Victor Alagwu
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>11</td>
+	</tr>
+	<tr>
+		<td>605</td>
 		<td>
 			<a href="https://github.com/emmanuel-455">
 				<img src="https://avatars.githubusercontent.com/u/120824375?s=72&u=daa6dbc18c989d7371e8e03528a3eacaf22d11c7&v=4" width="24" alt="Avatar of emmanuel-455"> emmanuel-455
@@ -7946,72 +7972,72 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>604</td>
-		<td>
-			<a href="https://github.com/EmmanuelOmale">
-				<img src="https://avatars.githubusercontent.com/u/109354110?s=72&u=4791f6d95bc5260172211c37c650d0fd03f5e79c&v=4" width="24" alt="Avatar of EmmanuelOmale"> EmmanuelOmale
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#EmmanuelOmale">Copy rank badge</a><br/>
-			Emmanuel Omale
-		</td>
-		<td>Sterling Bank </td>
-		<td><a href="https://twitter.com/A1Omale">A1Omale</a></td>
-		<td>Lagos, Nigeria.</td>
-		<td>11</td>
-	</tr>
-	<tr>
-		<td>605</td>
-		<td>
-			<a href="https://github.com/kingzamzon">
-				<img src="https://avatars.githubusercontent.com/u/25294975?s=72&u=5b7e1436af85be3d56055f23b27d248426ef77f1&v=4" width="24" alt="Avatar of kingzamzon"> kingzamzon
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kingzamzon">Copy rank badge</a><br/>
-			Samson Adesanoye
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/kingzamzon">kingzamzon</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>11</td>
-	</tr>
-	<tr>
 		<td>606</td>
 		<td>
-			<a href="https://github.com/joshuaah101">
-				<img src="https://avatars.githubusercontent.com/u/35799159?s=72&u=fda7994c095fae97e8bd928f4e8922ad63e0bab5&v=4" width="24" alt="Avatar of joshuaah101"> joshuaah101
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#joshuaah101">Copy rank badge</a><br/>
-			Joshua Oluwajare Faloye
+			<a href="https://github.com/Blard-omu">
+				<img src="https://avatars.githubusercontent.com/u/102221908?s=72&u=381fed1e39d692663f1a1bf8febd524959ef06d7&v=4" width="24" alt="Avatar of Blard-omu"> Blard-omu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Blard-omu">Copy rank badge</a><br/>
+			BLARD
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/joshuaah101">joshuaah101</a></td>
-		<td>Ogun State, Nigeria</td>
+		<td>Techstudioconsults </td>
+		<td><a href="https://twitter.com/Omu1peter">Omu1peter</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>11</td>
 	</tr>
 	<tr>
 		<td>607</td>
 		<td>
-			<a href="https://github.com/Pepitokitty">
-				<img src="https://avatars.githubusercontent.com/u/81051307?s=72&u=3e4640ebe71ba27dfb1099793d50e7d0d171cc74&v=4" width="24" alt="Avatar of Pepitokitty"> Pepitokitty
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pepitokitty">Copy rank badge</a><br/>
-			NOVICE BLOCK
+			<a href="https://github.com/Josephenoch">
+				<img src="https://avatars.githubusercontent.com/u/60913747?s=72&u=f9c05b0acbda2691ecf034e903883aa5bffc0563&v=4" width="24" alt="Avatar of Josephenoch"> Josephenoch
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Josephenoch">Copy rank badge</a><br/>
+			Joseph Enoch
 		</td>
-		<td>Noviceblock </td>
-		<td><a href="https://twitter.com/asherspencerr">asherspencerr</a></td>
-		<td>Nigeria</td>
+		<td>The Republic </td>
+		<td><a href="https://twitter.com/techbrojoe">techbrojoe</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>11</td>
 	</tr>
 	<tr>
 		<td>608</td>
 		<td>
-			<a href="https://github.com/findtoni">
-				<img src="https://avatars.githubusercontent.com/u/35571969?s=72&u=a0a1c24c1586773f8b3d895de3dc19bb78f40297&v=4" width="24" alt="Avatar of findtoni"> findtoni
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#findtoni">Copy rank badge</a><br/>
-			Toni
+			<a href="https://github.com/newtonjob">
+				<img src="https://avatars.githubusercontent.com/u/39219424?s=72&u=2fed3d7cb86c7d3425724022be154518d0398ba3&v=4" width="24" alt="Avatar of newtonjob"> newtonjob
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#newtonjob">Copy rank badge</a><br/>
+			Newton Job
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, NG</td>
+		<td><a href="https://twitter.com/_newtonjob">_newtonjob</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>11</td>
 	</tr>
 	<tr>
 		<td>609</td>
+		<td>
+			<a href="https://github.com/Cypher-O">
+				<img src="https://avatars.githubusercontent.com/u/47766490?s=72&u=9fb2311faed120b7bb2c79525632b3e50d4605cb&v=4" width="24" alt="Avatar of Cypher-O"> Cypher-O
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Cypher-O">Copy rank badge</a><br/>
+			Olumide Awodeji
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/cyphercodes_">cyphercodes_</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>11</td>
+	</tr>
+	<tr>
+		<td>610</td>
+		<td>
+			<a href="https://github.com/iamnoblechris">
+				<img src="https://avatars.githubusercontent.com/u/82189319?s=72&u=ed67bbe9d604e52f081f5fd37a42446e1ed50bb1&v=4" width="24" alt="Avatar of iamnoblechris"> iamnoblechris
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iamnoblechris">Copy rank badge</a><br/>
+			Ezeagu Christopher Chukwuebuka
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/chrisxchuks">chrisxchuks</a></td>
+		<td>Nigeria</td>
+		<td>11</td>
+	</tr>
+	<tr>
+		<td>611</td>
 		<td>
 			<a href="https://github.com/DammyShittu">
 				<img src="https://avatars.githubusercontent.com/u/54848363?s=72&u=148c126ef05ba123ce44c7e7a3033950fca0c404&v=4" width="24" alt="Avatar of DammyShittu"> DammyShittu
@@ -8024,7 +8050,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>610</td>
+		<td>612</td>
+		<td>
+			<a href="https://github.com/dev-charles15531">
+				<img src="https://avatars.githubusercontent.com/u/68998548?s=72&u=d5c4dda22c8ec119475d42a254692d4fccca3a52&v=4" width="24" alt="Avatar of dev-charles15531"> dev-charles15531
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dev-charles15531">Copy rank badge</a><br/>
+			Charles Paul
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/Charles__Paul">Charles__Paul</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>11</td>
+	</tr>
+	<tr>
+		<td>613</td>
 		<td>
 			<a href="https://github.com/PromzzyKoncepts">
 				<img src="https://avatars.githubusercontent.com/u/69632681?s=72&u=7276f3014af7c2a6d596fb247aca8fcdffba2c15&v=4" width="24" alt="Avatar of PromzzyKoncepts"> PromzzyKoncepts
@@ -8037,7 +8076,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>11</td>
 	</tr>
 	<tr>
-		<td>611</td>
+		<td>614</td>
+		<td>
+			<a href="https://github.com/adenekan41">
+				<img src="https://avatars.githubusercontent.com/u/25548490?s=72&u=2af0ecb33eff6de32e189a6c848840f2bd26733c&v=4" width="24" alt="Avatar of adenekan41"> adenekan41
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adenekan41">Copy rank badge</a><br/>
+			Adenekan Wonderful
+		</td>
+		<td>Codewonders </td>
+		<td><a href="https://twitter.com/code_wonders">code_wonders</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>10</td>
+	</tr>
+	<tr>
+		<td>615</td>
 		<td>
 			<a href="https://github.com/techbaddey">
 				<img src="https://avatars.githubusercontent.com/u/74302397?s=72&u=9c039b56ca2cc1e9932bcc611d79279a59925889&v=4" width="24" alt="Avatar of techbaddey"> techbaddey
@@ -8050,7 +8102,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>612</td>
+		<td>616</td>
 		<td>
 			<a href="https://github.com/anoniscoding">
 				<img src="https://avatars.githubusercontent.com/u/26570947?s=72&u=ac4758eb56fb414ccd3e5cfe33236406e496fce8&v=4" width="24" alt="Avatar of anoniscoding"> anoniscoding
@@ -8063,20 +8115,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>613</td>
+		<td>617</td>
 		<td>
-			<a href="https://github.com/opius2017">
-				<img src="https://avatars.githubusercontent.com/u/25031122?s=72&u=ae3d71bc86749556599875a15f089fa6363ecb41&v=4" width="24" alt="Avatar of opius2017"> opius2017
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#opius2017">Copy rank badge</a><br/>
-			Owolabi Pius
+			<a href="https://github.com/OkekeChristian24">
+				<img src="https://avatars.githubusercontent.com/u/69945919?s=72&u=b5c7e961ed747b1a93d8e2c0b18712e8a09d72b2&v=4" width="24" alt="Avatar of OkekeChristian24"> OkekeChristian24
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OkekeChristian24">Copy rank badge</a><br/>
+			Okeke Christian Chimezie
 		</td>
-		<td>Cybernetics Solutions </td>
-		<td><a href="https://twitter.com/piusowolabi">piusowolabi</a></td>
-		<td>Abuja Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/OkekeChristian_">OkekeChristian_</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>614</td>
+		<td>618</td>
 		<td>
 			<a href="https://github.com/IdyUkpong">
 				<img src="https://avatars.githubusercontent.com/u/116917866?s=72&u=de6b5000c382625d987bd075ab16079c5bd8a6c4&v=4" width="24" alt="Avatar of IdyUkpong"> IdyUkpong
@@ -8089,20 +8141,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>615</td>
+		<td>619</td>
 		<td>
-			<a href="https://github.com/ayinladesikiru">
-				<img src="https://avatars.githubusercontent.com/u/95162723?s=72&u=9f73e4df755f1e8957d37dde6904aeed168a147a&v=4" width="24" alt="Avatar of ayinladesikiru"> ayinladesikiru
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ayinladesikiru">Copy rank badge</a><br/>
-			Sikiru Ayinlade
+			<a href="https://github.com/Thermiee">
+				<img src="https://avatars.githubusercontent.com/u/38058954?s=72&u=12ce964f8385e4ebb08c83ba9ca03fbe2f8c7b8e&v=4" width="24" alt="Avatar of Thermiee"> Thermiee
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Thermiee">Copy rank badge</a><br/>
+			Emmanuel Jolugbo
 		</td>
-		<td>Semicolon.africa </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>lagos, Nigeria</td>
+		<td>Lagos, Nigeria</td>
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>616</td>
+		<td>620</td>
 		<td>
 			<a href="https://github.com/ChukwuemekaAham">
 				<img src="https://avatars.githubusercontent.com/u/50273118?s=72&u=7d8e82ad65b6bf49774a453a55192a52f18ce79c&v=4" width="24" alt="Avatar of ChukwuemekaAham"> ChukwuemekaAham
@@ -8115,7 +8167,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>617</td>
+		<td>621</td>
+		<td>
+			<a href="https://github.com/OlamideLanre">
+				<img src="https://avatars.githubusercontent.com/u/137692371?s=72&v=4" width="24" alt="Avatar of OlamideLanre"> OlamideLanre
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OlamideLanre">Copy rank badge</a><br/>
+			OL
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/techwithol">techwithol</a></td>
+		<td>Nigeria</td>
+		<td>10</td>
+	</tr>
+	<tr>
+		<td>622</td>
 		<td>
 			<a href="https://github.com/kennethoyahebholo">
 				<img src="https://avatars.githubusercontent.com/u/83974288?s=72&u=0cbff0bd5cc74ab7a6489b4828763f1770cf08c1&v=4" width="24" alt="Avatar of kennethoyahebholo"> kennethoyahebholo
@@ -8128,20 +8193,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>618</td>
-		<td>
-			<a href="https://github.com/Rapostle">
-				<img src="https://avatars.githubusercontent.com/u/67759284?s=72&u=1a87605991ded81c1431561a8558ccb4ef7cacfb&v=4" width="24" alt="Avatar of Rapostle"> Rapostle
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Rapostle">Copy rank badge</a><br/>
-			Samuel Idengeli
-		</td>
-		<td>1000 Pdf  </td>
-		<td><a href="https://twitter.com/Rapostle_sam">Rapostle_sam</a></td>
-		<td>Nigeria </td>
-		<td>10</td>
-	</tr>
-	<tr>
-		<td>619</td>
+		<td>623</td>
 		<td>
 			<a href="https://github.com/adelakuntobi">
 				<img src="https://avatars.githubusercontent.com/u/42492876?s=72&u=2a4221b4842fa7f30b06bf62e4a93578639503b3&v=4" width="24" alt="Avatar of adelakuntobi"> adelakuntobi
@@ -8154,20 +8206,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>620</td>
-		<td>
-			<a href="https://github.com/adenekan41">
-				<img src="https://avatars.githubusercontent.com/u/25548490?s=72&u=2af0ecb33eff6de32e189a6c848840f2bd26733c&v=4" width="24" alt="Avatar of adenekan41"> adenekan41
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adenekan41">Copy rank badge</a><br/>
-			Adenekan Wonderful
-		</td>
-		<td>Codewonders </td>
-		<td><a href="https://twitter.com/code_wonders">code_wonders</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>621</td>
+		<td>624</td>
 		<td>
 			<a href="https://github.com/Ephraim69">
 				<img src="https://avatars.githubusercontent.com/u/106774289?s=72&u=a621347ed76bb7d6c00ac0a93c770ec13654c132&v=4" width="24" alt="Avatar of Ephraim69"> Ephraim69
@@ -8180,98 +8219,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>9</td>
 	</tr>
 	<tr>
-		<td>622</td>
-		<td>
-			<a href="https://github.com/ekiira">
-				<img src="https://avatars.githubusercontent.com/u/57687166?s=72&u=fd39376c9e06365620d4ac30c3b1e18f3d8efce2&v=4" width="24" alt="Avatar of ekiira"> ekiira
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ekiira">Copy rank badge</a><br/>
-			Oluwatomisin Jimoh
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>623</td>
-		<td>
-			<a href="https://github.com/CodePoetPro">
-				<img src="https://avatars.githubusercontent.com/u/7191214?s=72&u=11608632f2ea0b7aefd9e2483996d65e5f4f796e&v=4" width="24" alt="Avatar of CodePoetPro"> CodePoetPro
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CodePoetPro">Copy rank badge</a><br/>
-			Oluwafemi Omoniyi 
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>624</td>
-		<td>
-			<a href="https://github.com/Itz-thevine">
-				<img src="https://avatars.githubusercontent.com/u/60890161?s=72&u=f10a3fbc836236ff490f23b0412046d189b68671&v=4" width="24" alt="Avatar of Itz-thevine"> Itz-thevine
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Itz-thevine">Copy rank badge</a><br/>
-			Ikechukwu Divine
-		</td>
-		<td>Timbu </td>
-		<td><a href="https://twitter.com/ik_thevine">ik_thevine</a></td>
-		<td>Nigeria</td>
-		<td>9</td>
-	</tr>
-	<tr>
 		<td>625</td>
-		<td>
-			<a href="https://github.com/ONtio-js">
-				<img src="https://avatars.githubusercontent.com/u/103934885?s=72&u=8f39b0bb80162f1ec7f44803cf1aa7b9d9a113ff&v=4" width="24" alt="Avatar of ONtio-js"> ONtio-js
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ONtio-js">Copy rank badge</a><br/>
-			Nkwuda Theophilus Onyebuchi
-		</td>
-		<td>@web-mekanic  </td>
-		<td><a href="https://twitter.com/tiocode_">tiocode_</a></td>
-		<td>Owerri, Nigeria </td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>626</td>
-		<td>
-			<a href="https://github.com/ehizman">
-				<img src="https://avatars.githubusercontent.com/u/23247186?s=72&u=4eeb66cb41d480026ba97c31e750d4d895273c23&v=4" width="24" alt="Avatar of ehizman"> ehizman
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ehizman">Copy rank badge</a><br/>
-			Ehis Edemakhiota
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/ehizman__">ehizman__</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>9</td>
-	</tr>
-	<tr>
-		<td>627</td>
-		<td>
-			<a href="https://github.com/IbroTao">
-				<img src="https://avatars.githubusercontent.com/u/137963603?s=72&u=09f1f198f4b515858088e238d7172a6fc10f1eb8&v=4" width="24" alt="Avatar of IbroTao"> IbroTao
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IbroTao">Copy rank badge</a><br/>
-			Ibrahim Taofeek
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>628</td>
-		<td>
-			<a href="https://github.com/jomojay">
-				<img src="https://avatars.githubusercontent.com/u/101427502?s=72&u=60add768fb14a54ed4f8f240a3ea916ec119eb20&v=4" width="24" alt="Avatar of jomojay"> jomojay
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#jomojay">Copy rank badge</a><br/>
-			Jamiu Shomoye
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/jassmenn16">jassmenn16</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>629</td>
 		<td>
 			<a href="https://github.com/mcgamma04">
 				<img src="https://avatars.githubusercontent.com/u/6063235?s=72&u=e57cac5a6a99828f8fa7549e109ed2a44e1b082d&v=4" width="24" alt="Avatar of mcgamma04"> mcgamma04
@@ -8281,23 +8229,62 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/mcgamma04">mcgamma04</a></td>
 		<td>Nigeria</td>
-		<td>8</td>
+		<td>9</td>
 	</tr>
 	<tr>
-		<td>630</td>
+		<td>626</td>
 		<td>
-			<a href="https://github.com/CyberGeni">
-				<img src="https://avatars.githubusercontent.com/u/70205370?s=72&u=b2700441465d48cdffd59ff3e6355748a1ae64a8&v=4" width="24" alt="Avatar of CyberGeni"> CyberGeni
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#CyberGeni">Copy rank badge</a><br/>
-			Treasure Ajefu
+			<a href="https://github.com/alli-Codes">
+				<img src="https://avatars.githubusercontent.com/u/89625091?s=72&u=3fe9c0fd3c70a04bb375869ac892f08e9d65bb95&v=4" width="24" alt="Avatar of alli-Codes"> alli-Codes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#alli-Codes">Copy rank badge</a><br/>
+			Evans Allison
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/cybergenie_">cybergenie_</a></td>
+		<td><a href="https://twitter.com/alli_codes">alli_codes</a></td>
+		<td>Bonny Island, Rivers State, Nigeria</td>
+		<td>9</td>
+	</tr>
+	<tr>
+		<td>627</td>
+		<td>
+			<a href="https://github.com/RichardCypher4">
+				<img src="https://avatars.githubusercontent.com/u/156147477?s=72&u=300d83628af970ed8843f8727626439a68d65d68&v=4" width="24" alt="Avatar of RichardCypher4"> RichardCypher4
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RichardCypher4">Copy rank badge</a><br/>
+			Oladayo Richard Cypher
+		</td>
+		<td>Niit </td>
+		<td>No Twitter Username</td>
+		<td>Lagos,Nigeria</td>
+		<td>9</td>
+	</tr>
+	<tr>
+		<td>628</td>
+		<td>
+			<a href="https://github.com/sayopaul">
+				<img src="https://avatars.githubusercontent.com/u/21235901?s=72&u=9694fe6d4bb6042e8037d37e628c5351e164f981&v=4" width="24" alt="Avatar of sayopaul"> sayopaul
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sayopaul">Copy rank badge</a><br/>
+			Sayo Paul
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
 		<td>Nigeria</td>
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>631</td>
+		<td>629</td>
+		<td>
+			<a href="https://github.com/securetorobert">
+				<img src="https://avatars.githubusercontent.com/u/25460885?s=72&u=dc5849ecc64a2cf0e32d496e40477bfe399d5cad&v=4" width="24" alt="Avatar of securetorobert"> securetorobert
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#securetorobert">Copy rank badge</a><br/>
+			Robert John
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>8</td>
+	</tr>
+	<tr>
+		<td>630</td>
 		<td>
 			<a href="https://github.com/Frontend-io">
 				<img src="https://avatars.githubusercontent.com/u/32682002?s=72&v=4" width="24" alt="Avatar of Frontend-io"> Frontend-io
@@ -8310,46 +8297,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>632</td>
+		<td>631</td>
 		<td>
-			<a href="https://github.com/codeReaper0">
-				<img src="https://avatars.githubusercontent.com/u/42048129?s=72&u=46561579422c3b86d24c86d7de413168023bf7c0&v=4" width="24" alt="Avatar of codeReaper0"> codeReaper0
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codeReaper0">Copy rank badge</a><br/>
-			Tella Boluwatife
+			<a href="https://github.com/RuthGodwin">
+				<img src="https://avatars.githubusercontent.com/u/140805132?s=72&v=4" width="24" alt="Avatar of RuthGodwin"> RuthGodwin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#RuthGodwin">Copy rank badge</a><br/>
+			Ruth F. Godwin-Okoh
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/codeReaper01">codeReaper01</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>633</td>
-		<td>
-			<a href="https://github.com/iamnoblechris">
-				<img src="https://avatars.githubusercontent.com/u/82189319?s=72&u=ed67bbe9d604e52f081f5fd37a42446e1ed50bb1&v=4" width="24" alt="Avatar of iamnoblechris"> iamnoblechris
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#iamnoblechris">Copy rank badge</a><br/>
-			Ezeagu Christopher Chukwuebuka
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/chrisxchuks">chrisxchuks</a></td>
+		<td>No Twitter Username</td>
 		<td>Nigeria</td>
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>634</td>
+		<td>632</td>
 		<td>
-			<a href="https://github.com/mazeeblanke">
-				<img src="https://avatars.githubusercontent.com/u/26021934?s=72&u=392c8126cb35a62c0d9d59c0bca4eefce641b808&v=4" width="24" alt="Avatar of mazeeblanke"> mazeeblanke
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mazeeblanke">Copy rank badge</a><br/>
-			Ewomazino Ukah
+			<a href="https://github.com/Umarmuhd">
+				<img src="https://avatars.githubusercontent.com/u/25280783?s=72&u=d1fbe9866b6f04cb9841d83469cab58f07b47f3a&v=4" width="24" alt="Avatar of Umarmuhd"> Umarmuhd
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Umarmuhd">Copy rank badge</a><br/>
+			Umar Muhammad Zakari
 		</td>
-		<td>@area17 @andela @crometrics </td>
-		<td><a href="https://twitter.com/maziwillbe">maziwillbe</a></td>
-		<td>Lagos</td>
+		<td>Squiry </td>
+		<td><a href="https://twitter.com/mhstr_unique">mhstr_unique</a></td>
+		<td>Abuja, Nigeria</td>
 		<td>8</td>
 	</tr>
 	<tr>
-		<td>635</td>
+		<td>633</td>
 		<td>
 			<a href="https://github.com/Ifeoluwa00">
 				<img src="https://avatars.githubusercontent.com/u/81241135?s=72&u=1676eaaa2871b8b62a6e837680ccfd0a7221ca0c&v=4" width="24" alt="Avatar of Ifeoluwa00"> Ifeoluwa00
@@ -8362,20 +8336,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>636</td>
-		<td>
-			<a href="https://github.com/i-am-chibuzo">
-				<img src="https://avatars.githubusercontent.com/u/8968140?s=72&u=ef9720b5a51ec155c29d8a679d010972927fd8f5&v=4" width="24" alt="Avatar of i-am-chibuzo"> i-am-chibuzo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#i-am-chibuzo">Copy rank badge</a><br/>
-			Ekejiuba Chibuzo
-		</td>
-		<td>Semicolon Africa </td>
-		<td>No Twitter Username</td>
-		<td>Lagos Nigeria</td>
-		<td>7</td>
-	</tr>
-	<tr>
-		<td>637</td>
+		<td>634</td>
 		<td>
 			<a href="https://github.com/TDgraph">
 				<img src="https://avatars.githubusercontent.com/u/104625854?s=72&u=5722f5ed23eabf42e7966984f82602a316c5f16c&v=4" width="24" alt="Avatar of TDgraph"> TDgraph
@@ -8388,7 +8349,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>638</td>
+		<td>635</td>
 		<td>
 			<a href="https://github.com/usmansbk">
 				<img src="https://avatars.githubusercontent.com/u/10219539?s=72&u=619191627a9f10588ce2091fe6f9a6ccbe7d3c11&v=4" width="24" alt="Avatar of usmansbk"> usmansbk
@@ -8401,85 +8362,72 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>639</td>
+		<td>636</td>
 		<td>
-			<a href="https://github.com/theselaw">
-				<img src="https://avatars.githubusercontent.com/u/77594582?s=72&u=5ae85503ebef531a553f1242b971f0589ce16154&v=4" width="24" alt="Avatar of theselaw"> theselaw
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#theselaw">Copy rank badge</a><br/>
-			 Moses Iseoluwa Omosaye
+			<a href="https://github.com/Pepitokitty">
+				<img src="https://avatars.githubusercontent.com/u/81051307?s=72&u=3e4640ebe71ba27dfb1099793d50e7d0d171cc74&v=4" width="24" alt="Avatar of Pepitokitty"> Pepitokitty
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Pepitokitty">Copy rank badge</a><br/>
+			NOVICE BLOCK
 		</td>
-		<td>Bridge </td>
-		<td><a href="https://twitter.com/The_selaw">The_selaw</a></td>
+		<td>Noviceblock </td>
+		<td><a href="https://twitter.com/asherspencerr">asherspencerr</a></td>
 		<td>Nigeria</td>
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>640</td>
+		<td>637</td>
 		<td>
-			<a href="https://github.com/codejunk1e">
-				<img src="https://avatars.githubusercontent.com/u/20438065?s=72&u=d87af7b12071c43a8e6548533464c81bf32ffab1&v=4" width="24" alt="Avatar of codejunk1e"> codejunk1e
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codejunk1e">Copy rank badge</a><br/>
-			Igboanyika Nnaemeka Robin
+			<a href="https://github.com/Linda-Ikechukwu">
+				<img src="https://avatars.githubusercontent.com/u/32891838?s=72&u=dca36bb70e8f09a1cac564d3e062bd75be1a672e&v=4" width="24" alt="Avatar of Linda-Ikechukwu"> Linda-Ikechukwu
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Linda-Ikechukwu">Copy rank badge</a><br/>
+			Linda Ikechukwu
 		</td>
-		<td>No Company</td>
+		<td>@smallstep  </td>
 		<td>No Twitter Username</td>
-		<td>Asaba, Nigeria</td>
+		<td>Lagos, Nigeria</td>
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>641</td>
+		<td>638</td>
 		<td>
-			<a href="https://github.com/engrabdul">
-				<img src="https://avatars.githubusercontent.com/u/22972484?s=72&u=43db474af34e905a72707a2870968c06d447341f&v=4" width="24" alt="Avatar of engrabdul"> engrabdul
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#engrabdul">Copy rank badge</a><br/>
-			Afeez Babatunde
+			<a href="https://github.com/mazeeblanke">
+				<img src="https://avatars.githubusercontent.com/u/26021934?s=72&u=392c8126cb35a62c0d9d59c0bca4eefce641b808&v=4" width="24" alt="Avatar of mazeeblanke"> mazeeblanke
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#mazeeblanke">Copy rank badge</a><br/>
+			Ewomazino Ukah
 		</td>
-		<td>Hiqtek Integrated Services </td>
-		<td><a href="https://twitter.com/dwebguru">dwebguru</a></td>
+		<td>@area17 @andela @crometrics </td>
+		<td><a href="https://twitter.com/maziwillbe">maziwillbe</a></td>
 		<td>Lagos</td>
 		<td>7</td>
 	</tr>
 	<tr>
-		<td>642</td>
+		<td>639</td>
 		<td>
-			<a href="https://github.com/OpesanyaAdebayo">
-				<img src="https://avatars.githubusercontent.com/u/18659878?s=72&u=b4c944af70da3765f59e9e46a3f18280d1eca99a&v=4" width="24" alt="Avatar of OpesanyaAdebayo"> OpesanyaAdebayo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OpesanyaAdebayo">Copy rank badge</a><br/>
-			mazibayo
+			<a href="https://github.com/blesinhub">
+				<img src="https://avatars.githubusercontent.com/u/227793909?s=72&u=92e69827daf5e6e38882e5b5a60113408faa15b2&v=4" width="24" alt="Avatar of blesinhub"> blesinhub
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#blesinhub">Copy rank badge</a><br/>
+			Ibe Blessing .C.
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/mazibayo">mazibayo</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>Https://whatsapp.com </td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>643</td>
+		<td>640</td>
 		<td>
-			<a href="https://github.com/MichaelObi">
-				<img src="https://avatars.githubusercontent.com/u/2924203?s=72&u=284f95daba41ed5fce6b8eea11181e0cb43c6962&v=4" width="24" alt="Avatar of MichaelObi"> MichaelObi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#MichaelObi">Copy rank badge</a><br/>
-			Michael Obi
+			<a href="https://github.com/IbroTao">
+				<img src="https://avatars.githubusercontent.com/u/137963603?s=72&u=09f1f198f4b515858088e238d7172a6fc10f1eb8&v=4" width="24" alt="Avatar of IbroTao"> IbroTao
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IbroTao">Copy rank badge</a><br/>
+			Ibrahim Taofeek
 		</td>
-		<td>@paystackhq </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Abuja, Nigeria</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>644</td>
-		<td>
-			<a href="https://github.com/AgeseVictor">
-				<img src="https://avatars.githubusercontent.com/u/101999701?s=72&u=af9c080d6b42fb4ee379890cea953fd5a72c3860&v=4" width="24" alt="Avatar of AgeseVictor"> AgeseVictor
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#AgeseVictor">Copy rank badge</a><br/>
-			VICTOR AGESE
-		</td>
-		<td>@ginoid  </td>
-		<td><a href="https://twitter.com/AgeseVictor">AgeseVictor</a></td>
-		<td>Port Harcourt, Nigeria.</td>
-		<td>6</td>
-	</tr>
-	<tr>
-		<td>645</td>
+		<td>641</td>
 		<td>
 			<a href="https://github.com/Munyia">
 				<img src="https://avatars.githubusercontent.com/u/153727997?s=72&u=30dbf35bf62b040725306b7ccd2da47a010223fd&v=4" width="24" alt="Avatar of Munyia"> Munyia
@@ -8492,20 +8440,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>646</td>
-		<td>
-			<a href="https://github.com/femisystems">
-				<img src="https://avatars.githubusercontent.com/u/23451281?s=72&u=09e8ee755d2b7478151c431dd04036073dff09dc&v=4" width="24" alt="Avatar of femisystems"> femisystems
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#femisystems">Copy rank badge</a><br/>
-			Abolaji Femi
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria.</td>
-		<td>6</td>
-	</tr>
-	<tr>
-		<td>647</td>
+		<td>642</td>
 		<td>
 			<a href="https://github.com/Mariaberyl">
 				<img src="https://avatars.githubusercontent.com/u/113381913?s=72&u=0623c4b0f99d8f44c0279742416193a7da1141be&v=4" width="24" alt="Avatar of Mariaberyl"> Mariaberyl
@@ -8518,7 +8453,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>648</td>
+		<td>643</td>
 		<td>
 			<a href="https://github.com/ojengwa">
 				<img src="https://avatars.githubusercontent.com/u/3935007?s=72&v=4" width="24" alt="Avatar of ojengwa"> ojengwa
@@ -8531,7 +8466,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>649</td>
+		<td>644</td>
+		<td>
+			<a href="https://github.com/Iamtsquare07">
+				<img src="https://avatars.githubusercontent.com/u/68505976?s=72&u=bbb9db0e87ebeffdf5ef3f86b486897f9ba01a12&v=4" width="24" alt="Avatar of Iamtsquare07"> Iamtsquare07
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Iamtsquare07">Copy rank badge</a><br/>
+			Victor Tyavbee
+		</td>
+		<td>Life With Crypto </td>
+		<td><a href="https://twitter.com/Iamtsquare07">Iamtsquare07</a></td>
+		<td>Nigeria</td>
+		<td>6</td>
+	</tr>
+	<tr>
+		<td>645</td>
 		<td>
 			<a href="https://github.com/betiniakarandut">
 				<img src="https://avatars.githubusercontent.com/u/99335881?s=72&u=e1ba116886d3c47b968d2eacc600d276b3f1f605&v=4" width="24" alt="Avatar of betiniakarandut"> betiniakarandut
@@ -8544,20 +8492,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>650</td>
+		<td>646</td>
 		<td>
-			<a href="https://github.com/Ay4codes">
-				<img src="https://avatars.githubusercontent.com/u/101745279?s=72&u=4b72fb3c217bc0f2ccdba05088d5ff5d2f06f308&v=4" width="24" alt="Avatar of Ay4codes"> Ay4codes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ay4codes">Copy rank badge</a><br/>
-			Ishola Ayomide
+			<a href="https://github.com/JasperEssien2">
+				<img src="https://avatars.githubusercontent.com/u/24453401?s=72&v=4" width="24" alt="Avatar of JasperEssien2"> JasperEssien2
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#JasperEssien2">Copy rank badge</a><br/>
+			JasperEssien
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/ay4codes">ay4codes</a></td>
-		<td>Lagos, Nigeria</td>
+		<td><a href="https://twitter.com/EssienJasper">EssienJasper</a></td>
+		<td>Port Harcourt, Nigeria</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>651</td>
+		<td>647</td>
+		<td>
+			<a href="https://github.com/engrabdul">
+				<img src="https://avatars.githubusercontent.com/u/22972484?s=72&u=43db474af34e905a72707a2870968c06d447341f&v=4" width="24" alt="Avatar of engrabdul"> engrabdul
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#engrabdul">Copy rank badge</a><br/>
+			Afeez Babatunde
+		</td>
+		<td>Hiqtek Integrated Services </td>
+		<td><a href="https://twitter.com/dwebguru">dwebguru</a></td>
+		<td>Lagos</td>
+		<td>6</td>
+	</tr>
+	<tr>
+		<td>648</td>
 		<td>
 			<a href="https://github.com/enikebraimoh">
 				<img src="https://avatars.githubusercontent.com/u/56279975?s=72&u=f6a3e5b7c06e1c85fa39e23fc36a7ffd55e7c959&v=4" width="24" alt="Avatar of enikebraimoh"> enikebraimoh
@@ -8570,33 +8531,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>652</td>
+		<td>649</td>
 		<td>
-			<a href="https://github.com/Umarmuhd">
-				<img src="https://avatars.githubusercontent.com/u/25280783?s=72&u=d1fbe9866b6f04cb9841d83469cab58f07b47f3a&v=4" width="24" alt="Avatar of Umarmuhd"> Umarmuhd
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Umarmuhd">Copy rank badge</a><br/>
-			Umar Muhammad Zakari
+			<a href="https://github.com/TG-Codes">
+				<img src="https://avatars.githubusercontent.com/u/44888315?s=72&u=38b81811d0e4c71fbddcc93d81330e5cf39e13d9&v=4" width="24" alt="Avatar of TG-Codes"> TG-Codes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TG-Codes">Copy rank badge</a><br/>
+			ThankGod Kalu
 		</td>
-		<td>Squiry </td>
-		<td><a href="https://twitter.com/mhstr_unique">mhstr_unique</a></td>
-		<td>Abuja, Nigeria</td>
+		<td>Abia Tech Hub </td>
+		<td><a href="https://twitter.com/tgblinkss">tgblinkss</a></td>
+		<td>Nigeria</td>
 		<td>6</td>
 	</tr>
 	<tr>
-		<td>653</td>
+		<td>650</td>
 		<td>
-			<a href="https://github.com/Bobmaintain">
-				<img src="https://avatars.githubusercontent.com/u/67968187?s=72&u=ecf633f5194df3bb9fcbc691e4e49d189630ebcb&v=4" width="24" alt="Avatar of Bobmaintain"> Bobmaintain
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Bobmaintain">Copy rank badge</a><br/>
-			Chidubem Nnaemeka 'Bob-Nelson' JONAH
+			<a href="https://github.com/lexiscode">
+				<img src="https://avatars.githubusercontent.com/u/42210784?s=72&u=9192c33718c39780be46e4ad3cfc5297901a91a0&v=4" width="24" alt="Avatar of lexiscode"> lexiscode
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#lexiscode">Copy rank badge</a><br/>
+			Alexander Nwokorie
 		</td>
-		<td>No Company</td>
+		<td>Jaolis Labs Ltd </td>
 		<td>No Twitter Username</td>
 		<td>Nigeria</td>
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>654</td>
+		<td>651</td>
+		<td>
+			<a href="https://github.com/tpauldike">
+				<img src="https://avatars.githubusercontent.com/u/104773754?s=72&u=7bdd4ecbc6320da35efd97daba37383a94e466f8&v=4" width="24" alt="Avatar of tpauldike"> tpauldike
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#tpauldike">Copy rank badge</a><br/>
+			Topman Paul-Dike
+		</td>
+		<td>Tma Worldwide </td>
+		<td><a href="https://twitter.com/tpauldike">tpauldike</a></td>
+		<td>Port Harcourt, Nigeria</td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td>652</td>
 		<td>
 			<a href="https://github.com/CrazyChickenDev">
 				<img src="https://avatars.githubusercontent.com/u/38485110?s=72&u=28999804d7f64d9f7b5369dc5ce68e8d1fbf33a5&v=4" width="24" alt="Avatar of CrazyChickenDev"> CrazyChickenDev
@@ -8609,33 +8583,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>655</td>
-		<td>
-			<a href="https://github.com/techadam">
-				<img src="https://avatars.githubusercontent.com/u/20526844?s=72&u=f31ee766d036d062942e91ccebc9b26832d618b5&v=4" width="24" alt="Avatar of techadam"> techadam
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#techadam">Copy rank badge</a><br/>
-			Abdulrahman
-		</td>
-		<td>Code Resource </td>
-		<td>No Twitter Username</td>
-		<td>Kano, Nigeria</td>
-		<td>5</td>
-	</tr>
-	<tr>
-		<td>656</td>
-		<td>
-			<a href="https://github.com/daveeazi">
-				<img src="https://avatars.githubusercontent.com/u/101644223?s=72&u=e73db4cc44a930a42e92cf8a8c93a892c4371772&v=4" width="24" alt="Avatar of daveeazi"> daveeazi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#daveeazi">Copy rank badge</a><br/>
-			David Atat
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/iamdaveeazi">iamdaveeazi</a></td>
-		<td>Nigeria</td>
-		<td>5</td>
-	</tr>
-	<tr>
-		<td>657</td>
+		<td>653</td>
 		<td>
 			<a href="https://github.com/Haolag">
 				<img src="https://avatars.githubusercontent.com/u/27353921?s=72&u=6da1032739ee08e29db124019e65a765b21e8bfd&v=4" width="24" alt="Avatar of Haolag"> Haolag
@@ -8648,7 +8596,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>658</td>
+		<td>654</td>
 		<td>
 			<a href="https://github.com/ebanize">
 				<img src="https://avatars.githubusercontent.com/u/39413645?s=72&v=4" width="24" alt="Avatar of ebanize"> ebanize
@@ -8661,7 +8609,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>659</td>
+		<td>655</td>
 		<td>
 			<a href="https://github.com/tamsay">
 				<img src="https://avatars.githubusercontent.com/u/25435806?s=72&u=b96d231938717393e793b04918e47161f926b70b&v=4" width="24" alt="Avatar of tamsay"> tamsay
@@ -8674,46 +8622,59 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>660</td>
+		<td>656</td>
 		<td>
-			<a href="https://github.com/Linda-Ikechukwu">
-				<img src="https://avatars.githubusercontent.com/u/32891838?s=72&u=dca36bb70e8f09a1cac564d3e062bd75be1a672e&v=4" width="24" alt="Avatar of Linda-Ikechukwu"> Linda-Ikechukwu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Linda-Ikechukwu">Copy rank badge</a><br/>
-			Linda Ikechukwu
-		</td>
-		<td>@smallstep  </td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>5</td>
-	</tr>
-	<tr>
-		<td>661</td>
-		<td>
-			<a href="https://github.com/favor-ui">
-				<img src="https://avatars.githubusercontent.com/u/54090534?s=72&u=90a71e7e09d4e6dd84f91aa74f68a6f5f4936a02&v=4" width="24" alt="Avatar of favor-ui"> favor-ui
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#favor-ui">Copy rank badge</a><br/>
-			Garose Choji
+			<a href="https://github.com/blackgeeknerd">
+				<img src="https://avatars.githubusercontent.com/u/24442765?s=72&u=bd491925763e9f7771a6b9a200d78adfeb638ba1&v=4" width="24" alt="Avatar of blackgeeknerd"> blackgeeknerd
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#blackgeeknerd">Copy rank badge</a><br/>
+			Majekobaje Oluwaseyi
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Lagos Nigeria</td>
+		<td>Nigeria</td>
 		<td>5</td>
 	</tr>
 	<tr>
-		<td>662</td>
+		<td>657</td>
 		<td>
-			<a href="https://github.com/abbarhissarh">
-				<img src="https://avatars.githubusercontent.com/u/67552744?s=72&u=6a566d7ffbc74512dc59291c05739e12d745060a&v=4" width="24" alt="Avatar of abbarhissarh"> abbarhissarh
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abbarhissarh">Copy rank badge</a><br/>
-			SF
+			<a href="https://github.com/Itz-thevine">
+				<img src="https://avatars.githubusercontent.com/u/60890161?s=72&u=f10a3fbc836236ff490f23b0412046d189b68671&v=4" width="24" alt="Avatar of Itz-thevine"> Itz-thevine
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Itz-thevine">Copy rank badge</a><br/>
+			Ikechukwu Divine
 		</td>
-		<td>Lightnet </td>
-		<td><a href="https://twitter.com/CynogenCN2">CynogenCN2</a></td>
+		<td>Timbu </td>
+		<td><a href="https://twitter.com/ik_thevine">ik_thevine</a></td>
 		<td>Nigeria</td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td>658</td>
+		<td>
+			<a href="https://github.com/ONtio-js">
+				<img src="https://avatars.githubusercontent.com/u/103934885?s=72&u=8f39b0bb80162f1ec7f44803cf1aa7b9d9a113ff&v=4" width="24" alt="Avatar of ONtio-js"> ONtio-js
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ONtio-js">Copy rank badge</a><br/>
+			Nkwuda Theophilus Onyebuchi
+		</td>
+		<td>@web-mekanic  </td>
+		<td><a href="https://twitter.com/tiocode_">tiocode_</a></td>
+		<td>Owerri, Nigeria </td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td>659</td>
+		<td>
+			<a href="https://github.com/OpesanyaAdebayo">
+				<img src="https://avatars.githubusercontent.com/u/18659878?s=72&u=b4c944af70da3765f59e9e46a3f18280d1eca99a&v=4" width="24" alt="Avatar of OpesanyaAdebayo"> OpesanyaAdebayo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#OpesanyaAdebayo">Copy rank badge</a><br/>
+			mazibayo
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/mazibayo">mazibayo</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>663</td>
+		<td>660</td>
 		<td>
 			<a href="https://github.com/asoorji">
 				<img src="https://avatars.githubusercontent.com/u/42071241?s=72&u=e26cf4de38c2ddfa220ef0b50c849ab8ded373da&v=4" width="24" alt="Avatar of asoorji"> asoorji
@@ -8726,20 +8687,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>664</td>
-		<td>
-			<a href="https://github.com/VictorAlagwu">
-				<img src="https://avatars.githubusercontent.com/u/15857679?s=72&u=f72f933772076e9adf45c386a9dcadecc8e8eb1b&v=4" width="24" alt="Avatar of VictorAlagwu"> VictorAlagwu
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#VictorAlagwu">Copy rank badge</a><br/>
-			Victor Alagwu
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>665</td>
+		<td>661</td>
 		<td>
 			<a href="https://github.com/skylineict">
 				<img src="https://avatars.githubusercontent.com/u/67354573?s=72&u=2d7d25ce18d68c6e6c3978ac9f21d31e876d820b&v=4" width="24" alt="Avatar of skylineict"> skylineict
@@ -8752,7 +8700,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>666</td>
+		<td>662</td>
+		<td>
+			<a href="https://github.com/Oluchi5">
+				<img src="https://avatars.githubusercontent.com/u/98660742?s=72&u=4962f99b3355f40e516586b27d3221645a9dec36&v=4" width="24" alt="Avatar of Oluchi5"> Oluchi5
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Oluchi5">Copy rank badge</a><br/>
+			Mary Anene
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>663</td>
+		<td>
+			<a href="https://github.com/theselaw">
+				<img src="https://avatars.githubusercontent.com/u/77594582?s=72&u=5ae85503ebef531a553f1242b971f0589ce16154&v=4" width="24" alt="Avatar of theselaw"> theselaw
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#theselaw">Copy rank badge</a><br/>
+			 Moses Iseoluwa Omosaye
+		</td>
+		<td>Bridge </td>
+		<td><a href="https://twitter.com/The_selaw">The_selaw</a></td>
+		<td>Nigeria</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>664</td>
 		<td>
 			<a href="https://github.com/Joseph-01">
 				<img src="https://avatars.githubusercontent.com/u/58695986?s=72&u=9365b6d65d60a74e6711596470d6954e27ff4ddb&v=4" width="24" alt="Avatar of Joseph-01"> Joseph-01
@@ -8765,7 +8739,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>667</td>
+		<td>665</td>
 		<td>
 			<a href="https://github.com/jaypee-0">
 				<img src="https://avatars.githubusercontent.com/u/32205725?s=72&u=5282c5ca4d8a2a87cb9d95b80cdab1003251343b&v=4" width="24" alt="Avatar of jaypee-0"> jaypee-0
@@ -8778,20 +8752,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>668</td>
-		<td>
-			<a href="https://github.com/dhatGuy">
-				<img src="https://avatars.githubusercontent.com/u/51405947?s=72&u=e41ab0095b7c1fe0a168cde2e6b4a665058ac70f&v=4" width="24" alt="Avatar of dhatGuy"> dhatGuy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#dhatGuy">Copy rank badge</a><br/>
-			Odunsi
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/_odunsi_">_odunsi_</a></td>
-		<td>Nigeria</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>669</td>
+		<td>666</td>
 		<td>
 			<a href="https://github.com/jemmycodes">
 				<img src="https://avatars.githubusercontent.com/u/110843645?s=72&u=85e95b277c165bf2551ef4d7341f31f119fd70be&v=4" width="24" alt="Avatar of jemmycodes"> jemmycodes
@@ -8801,6 +8762,45 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/codinggirl18">codinggirl18</a></td>
 		<td>Lagos, Nigeria</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>667</td>
+		<td>
+			<a href="https://github.com/David-The-Magnifico">
+				<img src="https://avatars.githubusercontent.com/u/150271288?s=72&v=4" width="24" alt="Avatar of David-The-Magnifico"> David-The-Magnifico
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#David-The-Magnifico">Copy rank badge</a><br/>
+			OLADIPO DAVID
+		</td>
+		<td>Semicolon Africa </td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>668</td>
+		<td>
+			<a href="https://github.com/ChuckD30">
+				<img src="https://avatars.githubusercontent.com/u/21316051?s=72&u=a6967dc7e78003b11355f18660633d3e782407a5&v=4" width="24" alt="Avatar of ChuckD30"> ChuckD30
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ChuckD30">Copy rank badge</a><br/>
+			David Chuka
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/CNwadiogbu">CNwadiogbu</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>669</td>
+		<td>
+			<a href="https://github.com/Rapostle">
+				<img src="https://avatars.githubusercontent.com/u/67759284?s=72&u=1a87605991ded81c1431561a8558ccb4ef7cacfb&v=4" width="24" alt="Avatar of Rapostle"> Rapostle
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Rapostle">Copy rank badge</a><br/>
+			Samuel Idengeli
+		</td>
+		<td>1000 Pdf  </td>
+		<td><a href="https://twitter.com/Rapostle_sam">Rapostle_sam</a></td>
+		<td>Nigeria </td>
 		<td>4</td>
 	</tr>
 	<tr>
@@ -8832,14 +8832,14 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>672</td>
 		<td>
-			<a href="https://github.com/isoteriksoftware">
-				<img src="https://avatars.githubusercontent.com/u/50753501?s=72&v=4" width="24" alt="Avatar of isoteriksoftware"> isoteriksoftware
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#isoteriksoftware">Copy rank badge</a><br/>
-			Imran Abdulmalik
+			<a href="https://github.com/i-am-chibuzo">
+				<img src="https://avatars.githubusercontent.com/u/8968140?s=72&u=ef9720b5a51ec155c29d8a679d010972927fd8f5&v=4" width="24" alt="Avatar of i-am-chibuzo"> i-am-chibuzo
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#i-am-chibuzo">Copy rank badge</a><br/>
+			Ekejiuba Chibuzo
 		</td>
-		<td>Isoterik Limited </td>
-		<td><a href="https://twitter.com/codemysterio">codemysterio</a></td>
-		<td>Kaduna Nigeria</td>
+		<td>Semicolon Africa </td>
+		<td>No Twitter Username</td>
+		<td>Lagos Nigeria</td>
 		<td>3</td>
 	</tr>
 	<tr>
@@ -8910,13 +8910,13 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>678</td>
 		<td>
-			<a href="https://github.com/securetorobert">
-				<img src="https://avatars.githubusercontent.com/u/25460885?s=72&u=dc5849ecc64a2cf0e32d496e40477bfe399d5cad&v=4" width="24" alt="Avatar of securetorobert"> securetorobert
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#securetorobert">Copy rank badge</a><br/>
-			Robert John
+			<a href="https://github.com/highb33kay">
+				<img src="https://avatars.githubusercontent.com/u/89009222?s=72&u=e1efd86e341b88ca3d7ffdb303235c570ecf6c0c&v=4" width="24" alt="Avatar of highb33kay"> highb33kay
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#highb33kay">Copy rank badge</a><br/>
+			Ibukun Alesinloye
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
+		<td><a href="https://twitter.com/highb33kay">highb33kay</a></td>
 		<td>Nigeria</td>
 		<td>3</td>
 	</tr>
@@ -8936,44 +8936,31 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>680</td>
 		<td>
-			<a href="https://github.com/Nancy9ice">
-				<img src="https://avatars.githubusercontent.com/u/103530451?s=72&u=b9e12ba07145c55c19aba3aaec9b105821dd4a95&v=4" width="24" alt="Avatar of Nancy9ice"> Nancy9ice
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nancy9ice">Copy rank badge</a><br/>
-			Nancy Amandi
+			<a href="https://github.com/ekiira">
+				<img src="https://avatars.githubusercontent.com/u/57687166?s=72&u=fd39376c9e06365620d4ac30c3b1e18f3d8efce2&v=4" width="24" alt="Avatar of ekiira"> ekiira
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ekiira">Copy rank badge</a><br/>
+			Oluwatomisin Jimoh
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/NancyAmandi">NancyAmandi</a></td>
-		<td>Nigeria</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>681</td>
-		<td>
-			<a href="https://github.com/Nerocodes">
-				<img src="https://avatars.githubusercontent.com/u/28323234?s=72&u=f9dc0c12115e8f97b4b8148a64dcd047e136c07d&v=4" width="24" alt="Avatar of Nerocodes"> Nerocodes
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nerocodes">Copy rank badge</a><br/>
-			Oghenero Paul-Ejukorlem
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/nerocodes">nerocodes</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>682</td>
-		<td>
-			<a href="https://github.com/David-The-Magnifico">
-				<img src="https://avatars.githubusercontent.com/u/150271288?s=72&v=4" width="24" alt="Avatar of David-The-Magnifico"> David-The-Magnifico
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#David-The-Magnifico">Copy rank badge</a><br/>
-			OLADIPO DAVID
-		</td>
-		<td>Semicolon Africa </td>
 		<td>No Twitter Username</td>
 		<td>Lagos, Nigeria</td>
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>683</td>
+		<td>681</td>
+		<td>
+			<a href="https://github.com/panshak">
+				<img src="https://avatars.githubusercontent.com/u/15835693?s=72&u=ebd9268c8054681ad6977c7befbfb271bfc1c0c2&v=4" width="24" alt="Avatar of panshak"> panshak
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#panshak">Copy rank badge</a><br/>
+			Panshak Solomon
+		</td>
+		<td>A.p. Leventis Ornithological Research<br/>Institute,<br/>Jos<br/></td>
+		<td><a href="https://twitter.com/panshak_">panshak_</a></td>
+		<td>Nigeria</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>682</td>
 		<td>
 			<a href="https://github.com/austainodedon">
 				<img src="https://avatars.githubusercontent.com/u/34885590?s=72&u=891433e478672379fc8cbe9b6e20de33579e5981&v=4" width="24" alt="Avatar of austainodedon"> austainodedon
@@ -8986,7 +8973,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>684</td>
+		<td>683</td>
 		<td>
 			<a href="https://github.com/yomiolatunji">
 				<img src="https://avatars.githubusercontent.com/u/5986979?s=72&u=d4d782eeb450139d5ee66b410e6882fec50b283a&v=4" width="24" alt="Avatar of yomiolatunji"> yomiolatunji
@@ -8997,6 +8984,19 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td><a href="https://twitter.com/yomiolatunji_">yomiolatunji_</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>3</td>
+	</tr>
+	<tr>
+		<td>684</td>
+		<td>
+			<a href="https://github.com/jojoamanie">
+				<img src="https://avatars.githubusercontent.com/u/241281450?s=72&u=127feac36f45c104dc1b383d2cb7eee1d08fc3a8&v=4" width="24" alt="Avatar of jojoamanie"> jojoamanie
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#jojoamanie">Copy rank badge</a><br/>
+			JoJo Amanie
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Benin Edo State Nigeria</td>
+		<td>2</td>
 	</tr>
 	<tr>
 		<td>685</td>
@@ -9014,19 +9014,6 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>686</td>
 		<td>
-			<a href="https://github.com/bigray0x">
-				<img src="https://avatars.githubusercontent.com/u/96717403?s=72&u=5cc8f015de95f21a0905666cf6e761c2bb0a1880&v=4" width="24" alt="Avatar of bigray0x"> bigray0x
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#bigray0x">Copy rank badge</a><br/>
-			bigray0x
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/bigray0x">bigray0x</a></td>
-		<td>Nigeria</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>687</td>
-		<td>
 			<a href="https://github.com/qudusG">
 				<img src="https://avatars.githubusercontent.com/u/25142468?s=72&u=29840200a14a22411fe667eb8281bc878c7af288&v=4" width="24" alt="Avatar of qudusG"> qudusG
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#qudusG">Copy rank badge</a><br/>
@@ -9034,6 +9021,19 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
+		<td>Nigeria</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>687</td>
+		<td>
+			<a href="https://github.com/chiomavera">
+				<img src="https://avatars.githubusercontent.com/u/70926567?s=72&u=9db3957aba37aa90e69d7d4e32b21968772f83a0&v=4" width="24" alt="Avatar of chiomavera"> chiomavera
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#chiomavera">Copy rank badge</a><br/>
+			Vera Chioma Nkanmuo
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/nkanmuo_vera">nkanmuo_vera</a></td>
 		<td>Nigeria</td>
 		<td>2</td>
 	</tr>
@@ -9079,19 +9079,6 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>691</td>
 		<td>
-			<a href="https://github.com/abdulbusybrain">
-				<img src="https://avatars.githubusercontent.com/u/98127116?s=72&u=117ff2eff970c4da0d283f7a207e1753d3253427&v=4" width="24" alt="Avatar of abdulbusybrain"> abdulbusybrain
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#abdulbusybrain">Copy rank badge</a><br/>
-			Abdullahi.Busybrain
-		</td>
-		<td>Abilabs </td>
-		<td><a href="https://twitter.com/abdulbusybrain">abdulbusybrain</a></td>
-		<td>Nigeria</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>692</td>
-		<td>
 			<a href="https://github.com/zeus-kronos">
 				<img src="https://avatars.githubusercontent.com/u/111608696?s=72&u=5d1f9cfcc1d01f54b61c8778978bc5b6053e624d&v=4" width="24" alt="Avatar of zeus-kronos"> zeus-kronos
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#zeus-kronos">Copy rank badge</a><br/>
@@ -9103,7 +9090,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>693</td>
+		<td>692</td>
 		<td>
 			<a href="https://github.com/kraziegent">
 				<img src="https://avatars.githubusercontent.com/u/2316853?s=72&u=401f5077b69b706a7888396a26773ca2f7ae8e84&v=4" width="24" alt="Avatar of kraziegent"> kraziegent
@@ -9116,20 +9103,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>694</td>
+		<td>693</td>
 		<td>
-			<a href="https://github.com/Nonines">
-				<img src="https://avatars.githubusercontent.com/u/105732838?s=72&u=fb051342d5a43017f8a15201ea8db9390d248f69&v=4" width="24" alt="Avatar of Nonines"> Nonines
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nonines">Copy rank badge</a><br/>
-			Banky
+			<a href="https://github.com/PrincessCS">
+				<img src="https://avatars.githubusercontent.com/u/108540714?s=72&u=84c3d427f24058e1858168ee75df0351d5df1b9b&v=4" width="24" alt="Avatar of PrincessCS"> PrincessCS
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PrincessCS">Copy rank badge</a><br/>
+			Chidera Odo
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/NigerianWeeb">NigerianWeeb</a></td>
+		<td><a href="https://twitter.com/__psteph">__psteph</a></td>
 		<td>Nigeria</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>695</td>
+		<td>694</td>
 		<td>
 			<a href="https://github.com/aminubarade">
 				<img src="https://avatars.githubusercontent.com/u/29660803?s=72&u=a4b107f8218c3c756f857f39707ec48ded4fa70a&v=4" width="24" alt="Avatar of aminubarade"> aminubarade
@@ -9142,7 +9129,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>696</td>
+		<td>695</td>
 		<td>
 			<a href="https://github.com/flawsoffme">
 				<img src="https://avatars.githubusercontent.com/u/74830571?s=72&u=c8f8d5bca46baf5dd39798c60e1e88552acfc444&v=4" width="24" alt="Avatar of flawsoffme"> flawsoffme
@@ -9155,20 +9142,46 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
+		<td>696</td>
+		<td>
+			<a href="https://github.com/codejunk1e">
+				<img src="https://avatars.githubusercontent.com/u/20438065?s=72&u=d87af7b12071c43a8e6548533464c81bf32ffab1&v=4" width="24" alt="Avatar of codejunk1e"> codejunk1e
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#codejunk1e">Copy rank badge</a><br/>
+			Igboanyika Nnaemeka Robin
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Asaba, Nigeria</td>
+		<td>2</td>
+	</tr>
+	<tr>
 		<td>697</td>
 		<td>
-			<a href="https://github.com/ladetunji">
-				<img src="https://avatars.githubusercontent.com/u/105244596?s=72&u=3c8fc2d2dcaeb933a4fe3aabc2ef719009a99fff&v=4" width="24" alt="Avatar of ladetunji"> ladetunji
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ladetunji">Copy rank badge</a><br/>
-			Ladetunji OSIBANJO
+			<a href="https://github.com/adeniyii">
+				<img src="https://avatars.githubusercontent.com/u/52568775?s=72&u=d63f75fff6f7991747a3571c0901814debe09078&v=4" width="24" alt="Avatar of adeniyii"> adeniyii
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#adeniyii">Copy rank badge</a><br/>
+			dayo
 		</td>
-		<td>Brandify Ng </td>
-		<td><a href="https://twitter.com/jebuboy">jebuboy</a></td>
+		<td>Mastraai </td>
+		<td><a href="https://twitter.com/dayodeniyi">dayodeniyi</a></td>
 		<td>Lagos, Nigeria</td>
 		<td>2</td>
 	</tr>
 	<tr>
 		<td>698</td>
+		<td>
+			<a href="https://github.com/Ethic41">
+				<img src="https://avatars.githubusercontent.com/u/10962355?s=72&u=d29625617b5756ac9105dc79919c0a9a739876c9&v=4" width="24" alt="Avatar of Ethic41"> Ethic41
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Ethic41">Copy rank badge</a><br/>
+			Dahir Muhammad Dahir
+		</td>
+		<td>Deterrence Technologies </td>
+		<td><a href="https://twitter.com/dahir_ng">dahir_ng</a></td>
+		<td>Nigeria</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>699</td>
 		<td>
 			<a href="https://github.com/coderatio">
 				<img src="https://avatars.githubusercontent.com/u/36877085?s=72&u=d6e46ff899c71bae34a6f5350f327ea9a607aea8&v=4" width="24" alt="Avatar of coderatio"> coderatio
@@ -9181,20 +9194,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>699</td>
+		<td>700</td>
 		<td>
-			<a href="https://github.com/TedLivist">
-				<img src="https://avatars.githubusercontent.com/u/36542986?s=72&u=b582395bc7f4d1a33d2af190d759854c4f3fbf39&v=4" width="24" alt="Avatar of TedLivist"> TedLivist
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#TedLivist">Copy rank badge</a><br/>
-			Teddy-Livingstone Ememandu
+			<a href="https://github.com/Nerocodes">
+				<img src="https://avatars.githubusercontent.com/u/28323234?s=72&u=f9dc0c12115e8f97b4b8148a64dcd047e136c07d&v=4" width="24" alt="Avatar of Nerocodes"> Nerocodes
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Nerocodes">Copy rank badge</a><br/>
+			Oghenero Paul-Ejukorlem
 		</td>
-		<td>Full Stack Developer </td>
-		<td><a href="https://twitter.com/iamxted">iamxted</a></td>
-		<td>Abuja, Nigeria</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/nerocodes">nerocodes</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>700</td>
+		<td>701</td>
 		<td>
 			<a href="https://github.com/Hybeecodes">
 				<img src="https://avatars.githubusercontent.com/u/24362459?s=72&u=51f1857d572c6f4590c7a2e0cdde886259c4ef3c&v=4" width="24" alt="Avatar of Hybeecodes"> Hybeecodes
@@ -9207,7 +9220,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>701</td>
+		<td>702</td>
 		<td>
 			<a href="https://github.com/CephasPeter">
 				<img src="https://avatars.githubusercontent.com/u/52112132?s=72&u=f02e9c4e9bf05fc1daebc9a36ae6de143d3222ca&v=4" width="24" alt="Avatar of CephasPeter"> CephasPeter
@@ -9220,28 +9233,15 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>702</td>
-		<td>
-			<a href="https://github.com/IAmYoungbossy">
-				<img src="https://avatars.githubusercontent.com/u/99342564?s=72&u=0fbe85f1704d52859289547942276d4a7402b6ef&v=4" width="24" alt="Avatar of IAmYoungbossy"> IAmYoungbossy
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#IAmYoungbossy">Copy rank badge</a><br/>
-			Letam Bossman Barinua
-		</td>
-		<td>Resadata </td>
-		<td><a href="https://twitter.com/TheCodedBoss">TheCodedBoss</a></td>
-		<td>Abuja Nigeria</td>
-		<td>2</td>
-	</tr>
-	<tr>
 		<td>703</td>
 		<td>
-			<a href="https://github.com/kikachukwu137">
-				<img src="https://avatars.githubusercontent.com/u/106787409?s=72&u=e255e10f85d8731c4498ea9e154f0ece842c444a&v=4" width="24" alt="Avatar of kikachukwu137"> kikachukwu137
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#kikachukwu137">Copy rank badge</a><br/>
-			Egwaoje Daniel
+			<a href="https://github.com/goody-dev">
+				<img src="https://avatars.githubusercontent.com/u/102490495?s=72&u=7e82df21b07d9751e04114fd8174e0dcfbe0a099&v=4" width="24" alt="Avatar of goody-dev"> goody-dev
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#goody-dev">Copy rank badge</a><br/>
+			Goodness Okanlawon
 		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/EgwaojeK">EgwaojeK</a></td>
+		<td>Goodroid </td>
+		<td><a href="https://twitter.com/goody_dev">goody_dev</a></td>
 		<td>Nigeria</td>
 		<td>2</td>
 	</tr>
@@ -9261,19 +9261,6 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>705</td>
 		<td>
-			<a href="https://github.com/ogunsoladebayo">
-				<img src="https://avatars.githubusercontent.com/u/57511444?s=72&u=9871b102b5a429f1d37dc1d1ee3e3d325a291741&v=4" width="24" alt="Avatar of ogunsoladebayo"> ogunsoladebayo
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ogunsoladebayo">Copy rank badge</a><br/>
-			Usman Ogunsola
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/unsaiddev">unsaiddev</a></td>
-		<td>Lagos</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>706</td>
-		<td>
 			<a href="https://github.com/Aysuarex">
 				<img src="https://avatars.githubusercontent.com/u/99369085?s=72&u=655e5f7b80dade1430310001be12e964a6fbb0bd&v=4" width="24" alt="Avatar of Aysuarex"> Aysuarex
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Aysuarex">Copy rank badge</a><br/>
@@ -9285,7 +9272,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>707</td>
+		<td>706</td>
 		<td>
 			<a href="https://github.com/davedav3e">
 				<img src="https://avatars.githubusercontent.com/u/329704707?s=72&u=82c674a5ed2855911c06b9e3061177387c35258b&v=4" width="24" alt="Avatar of davedav3e"> davedav3e
@@ -9298,7 +9285,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>708</td>
+		<td>707</td>
 		<td>
 			<a href="https://github.com/Mrkezii">
 				<img src="https://avatars.githubusercontent.com/u/13870224?s=72&u=cbbdf6c9b2a08b3bc7f06f0d43926502abe7b3e6&v=4" width="24" alt="Avatar of Mrkezii"> Mrkezii
@@ -9311,7 +9298,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>709</td>
+		<td>708</td>
 		<td>
 			<a href="https://github.com/KarlaGod">
 				<img src="https://avatars.githubusercontent.com/u/46036912?s=72&u=beeb906d3200a5503bf01d10eef49cc9b16324ee&v=4" width="24" alt="Avatar of KarlaGod"> KarlaGod
@@ -9321,6 +9308,19 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Https://github.com/c </td>
 		<td><a href="https://twitter.com/_karlagod">_karlagod</a></td>
 		<td>Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>709</td>
+		<td>
+			<a href="https://github.com/femisystems">
+				<img src="https://avatars.githubusercontent.com/u/23451281?s=72&u=09e8ee755d2b7478151c431dd04036073dff09dc&v=4" width="24" alt="Avatar of femisystems"> femisystems
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#femisystems">Copy rank badge</a><br/>
+			Abolaji Femi
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria.</td>
 		<td>1</td>
 	</tr>
 	<tr>
@@ -9342,24 +9342,24 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 			<a href="https://github.com/Dosu04">
 				<img src="https://avatars.githubusercontent.com/u/87922887?s=72&u=6396df574029a2328a1380ace035ecdf4178df20&v=4" width="24" alt="Avatar of Dosu04"> Dosu04
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Dosu04">Copy rank badge</a><br/>
-			Emmanuel Oluwafunso Oladosu
+			Emmanuel Oladosu
 		</td>
 		<td>Stroll </td>
-		<td><a href="https://twitter.com/litnuel">litnuel</a></td>
+		<td>No Twitter Username</td>
 		<td>Nigeria</td>
 		<td>1</td>
 	</tr>
 	<tr>
 		<td>712</td>
 		<td>
-			<a href="https://github.com/sayopaul">
-				<img src="https://avatars.githubusercontent.com/u/21235901?s=72&u=9694fe6d4bb6042e8037d37e628c5351e164f981&v=4" width="24" alt="Avatar of sayopaul"> sayopaul
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sayopaul">Copy rank badge</a><br/>
-			Sayo Paul
+			<a href="https://github.com/sauban">
+				<img src="https://avatars.githubusercontent.com/u/3104856?s=72&u=b942a9bca3546f4e271adcd2d0e4d127835e024f&v=4" width="24" alt="Avatar of sauban"> sauban
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#sauban">Copy rank badge</a><br/>
+			Lawal Sauban
 		</td>
 		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Nigeria</td>
+		<td><a href="https://twitter.com/__sauban">__sauban</a></td>
+		<td>Lagos, Nigeria</td>
 		<td>1</td>
 	</tr>
 	<tr>
@@ -9391,31 +9391,18 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>715</td>
 		<td>
-			<a href="https://github.com/PrincessCS">
-				<img src="https://avatars.githubusercontent.com/u/108540714?s=72&u=84c3d427f24058e1858168ee75df0351d5df1b9b&v=4" width="24" alt="Avatar of PrincessCS"> PrincessCS
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#PrincessCS">Copy rank badge</a><br/>
-			Chidera Odo
+			<a href="https://github.com/swagasoft">
+				<img src="https://avatars.githubusercontent.com/u/45198485?s=72&u=cb82c9dab079cc0fe17561b3dcac1333f72b7531&v=4" width="24" alt="Avatar of swagasoft"> swagasoft
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#swagasoft">Copy rank badge</a><br/>
+			Simon Jerry
 		</td>
 		<td>No Company</td>
-		<td><a href="https://twitter.com/__psteph">__psteph</a></td>
+		<td><a href="https://twitter.com/swagasoft">swagasoft</a></td>
 		<td>Nigeria</td>
 		<td>1</td>
 	</tr>
 	<tr>
 		<td>716</td>
-		<td>
-			<a href="https://github.com/darangi">
-				<img src="https://avatars.githubusercontent.com/u/15386677?s=72&u=2811dd4af13c86899ff34717e7965c39a7e935c1&v=4" width="24" alt="Avatar of darangi"> darangi
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#darangi">Copy rank badge</a><br/>
-			Musa Ibrahim
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Abuja, Nigeria</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>717</td>
 		<td>
 			<a href="https://github.com/nzejoe">
 				<img src="https://avatars.githubusercontent.com/u/25171059?s=72&u=f001fbaa204cf42076a0f350bf4f5a26ddd1106a&v=4" width="24" alt="Avatar of nzejoe"> nzejoe
@@ -9428,7 +9415,33 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
+		<td>717</td>
+		<td>
+			<a href="https://github.com/darangi">
+				<img src="https://avatars.githubusercontent.com/u/15386677?s=72&u=2811dd4af13c86899ff34717e7965c39a7e935c1&v=4" width="24" alt="Avatar of darangi"> darangi
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#darangi">Copy rank badge</a><br/>
+			Musa Ibrahim
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Abuja, Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
 		<td>718</td>
+		<td>
+			<a href="https://github.com/opius2017">
+				<img src="https://avatars.githubusercontent.com/u/25031122?s=72&u=ae3d71bc86749556599875a15f089fa6363ecb41&v=4" width="24" alt="Avatar of opius2017"> opius2017
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#opius2017">Copy rank badge</a><br/>
+			Owolabi Pius
+		</td>
+		<td>Cybernetics Solutions </td>
+		<td><a href="https://twitter.com/piusowolabi">piusowolabi</a></td>
+		<td>Abuja Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>719</td>
 		<td>
 			<a href="https://github.com/moak13">
 				<img src="https://avatars.githubusercontent.com/u/30259936?s=72&u=e4a0d719256a3287506603e949d2ff8572289f07&v=4" width="24" alt="Avatar of moak13"> moak13
@@ -9441,7 +9454,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>719</td>
+		<td>720</td>
 		<td>
 			<a href="https://github.com/allebd">
 				<img src="https://avatars.githubusercontent.com/u/7049701?s=72&u=a2cb35741601b1222daa5bbdff5ed7b967c09242&v=4" width="24" alt="Avatar of allebd"> allebd
@@ -9454,7 +9467,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>720</td>
+		<td>721</td>
 		<td>
 			<a href="https://github.com/wagzyAyo">
 				<img src="https://avatars.githubusercontent.com/u/106088806?s=72&u=cbb0e914321f406e8e6fa47a7ff2f335b80dad24&v=4" width="24" alt="Avatar of wagzyAyo"> wagzyAyo
@@ -9467,7 +9480,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>721</td>
+		<td>722</td>
 		<td>
 			<a href="https://github.com/addempsea">
 				<img src="https://avatars.githubusercontent.com/u/36778974?s=72&u=5ad387c14544480d9dcf0b868e64077059798793&v=4" width="24" alt="Avatar of addempsea"> addempsea
@@ -9480,7 +9493,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>722</td>
+		<td>723</td>
 		<td>
 			<a href="https://github.com/Annytech001">
 				<img src="https://avatars.githubusercontent.com/u/117596977?s=72&u=ba2c9e34a3e6b2cfa85f24318c26412b794344b2&v=4" width="24" alt="Avatar of Annytech001"> Annytech001
@@ -9493,33 +9506,7 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>723</td>
-		<td>
-			<a href="https://github.com/Sholanke">
-				<img src="https://avatars.githubusercontent.com/u/47663849?s=72&u=c37bf2c04af052043b6c6faeaa0c1f2887b5fb81&v=4" width="24" alt="Avatar of Sholanke"> Sholanke
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Sholanke">Copy rank badge</a><br/>
-			Olamide
-		</td>
-		<td>Mono.co </td>
-		<td><a href="https://twitter.com/Olamidaay">Olamidaay</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1</td>
-	</tr>
-	<tr>
 		<td>724</td>
-		<td>
-			<a href="https://github.com/Omowunmikamil">
-				<img src="https://avatars.githubusercontent.com/u/109985883?s=72&u=99b0a5810a75ea989c33c0800566c55468c7ee5f&v=4" width="24" alt="Avatar of Omowunmikamil"> Omowunmikamil
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Omowunmikamil">Copy rank badge</a><br/>
-			Omowunmi Kamiludeen
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/Browser_Nerd">Browser_Nerd</a></td>
-		<td>Nigeria</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>725</td>
 		<td>
 			<a href="https://github.com/michaelagbiaowei">
 				<img src="https://avatars.githubusercontent.com/u/101793657?s=72&u=834a7a8df297abe99eb44c3567c3acf699202383&v=4" width="24" alt="Avatar of michaelagbiaowei"> michaelagbiaowei
@@ -9532,20 +9519,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>726</td>
+		<td>725</td>
 		<td>
-			<a href="https://github.com/BB1464">
-				<img src="https://avatars.githubusercontent.com/u/76583394?s=72&u=9f02774632d1bbb64693ed869a83965504311463&v=4" width="24" alt="Avatar of BB1464"> BB1464
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BB1464">Copy rank badge</a><br/>
-			Oluwafemi OYEDELE
+			<a href="https://github.com/joshuaah101">
+				<img src="https://avatars.githubusercontent.com/u/35799159?s=72&u=fda7994c095fae97e8bd928f4e8922ad63e0bab5&v=4" width="24" alt="Avatar of joshuaah101"> joshuaah101
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#joshuaah101">Copy rank badge</a><br/>
+			Joshua Oluwajare Faloye
 		</td>
-		<td>Research Assistant At International<br/>Institute<br/>Of<br/>Tropical<br/>Agriculture<br/></td>
-		<td><a href="https://twitter.com/OluwafemOyedele">OluwafemOyedele</a></td>
-		<td>Ibadan</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/joshuaah101">joshuaah101</a></td>
+		<td>Ogun State, Nigeria</td>
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>727</td>
+		<td>726</td>
 		<td>
 			<a href="https://github.com/lhamycodes">
 				<img src="https://avatars.githubusercontent.com/u/42491895?s=72&u=fdbb0936e1a8cc113090aa9adae2d4a2314c3797&v=4" width="24" alt="Avatar of lhamycodes"> lhamycodes
@@ -9555,6 +9542,19 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>No Company</td>
 		<td><a href="https://twitter.com/lhamidecodes">lhamidecodes</a></td>
 		<td>Lagos, Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>727</td>
+		<td>
+			<a href="https://github.com/BB1464">
+				<img src="https://avatars.githubusercontent.com/u/76583394?s=72&u=9f02774632d1bbb64693ed869a83965504311463&v=4" width="24" alt="Avatar of BB1464"> BB1464
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BB1464">Copy rank badge</a><br/>
+			Oluwafemi OYEDELE
+		</td>
+		<td>Research Assistant At International<br/>Institute<br/>Of<br/>Tropical<br/>Agriculture<br/></td>
+		<td><a href="https://twitter.com/OluwafemOyedele">OluwafemOyedele</a></td>
+		<td>Ibadan</td>
 		<td>1</td>
 	</tr>
 	<tr>
@@ -9573,32 +9573,6 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	<tr>
 		<td>729</td>
 		<td>
-			<a href="https://github.com/Emmy1515">
-				<img src="https://avatars.githubusercontent.com/u/107265109?s=72&u=e80532e42fe86716946d34cbba3ff3e2f2933aad&v=4" width="24" alt="Avatar of Emmy1515"> Emmy1515
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Emmy1515">Copy rank badge</a><br/>
-			Anochirionye Emmanuel
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Lagos, Nigeria</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>730</td>
-		<td>
-			<a href="https://github.com/Lizdev-05">
-				<img src="https://avatars.githubusercontent.com/u/73854999?s=72&u=3afa6e4f06acdbf7ef1fc62293aea235eec9cc17&v=4" width="24" alt="Avatar of Lizdev-05"> Lizdev-05
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Lizdev-05">Copy rank badge</a><br/>
-			Elizabeth Oyinlade Ojesanmi
-		</td>
-		<td>Microverse </td>
-		<td><a href="https://twitter.com/ojesanmi_oyin">ojesanmi_oyin</a></td>
-		<td>Lagos, Nigeria</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>731</td>
-		<td>
 			<a href="https://github.com/joyakhanolu">
 				<img src="https://avatars.githubusercontent.com/u/66342188?s=72&u=3e00e34a66a650578bc12bd5b9faa1331bd37ce3&v=4" width="24" alt="Avatar of joyakhanolu"> joyakhanolu
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#joyakhanolu">Copy rank badge</a><br/>
@@ -9610,20 +9584,20 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>732</td>
+		<td>730</td>
 		<td>
-			<a href="https://github.com/moluwole">
-				<img src="https://avatars.githubusercontent.com/u/23439463?s=72&u=795e96411b66248ee4e81dcd9b827c4ba62f2b09&v=4" width="24" alt="Avatar of moluwole"> moluwole
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#moluwole">Copy rank badge</a><br/>
-			Oluwole Majiyagbe
+			<a href="https://github.com/BISHOPDAN">
+				<img src="https://avatars.githubusercontent.com/u/95408492?s=72&u=b28a8a987f9cedfd3c783c877313fa5deedbcc29&v=4" width="24" alt="Avatar of BISHOPDAN"> BISHOPDAN
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#BISHOPDAN">Copy rank badge</a><br/>
+			DANIEL SUCCESSFUL CHUMA
 		</td>
-		<td>@testdrivenio  </td>
-		<td><a href="https://twitter.com/moluwole">moluwole</a></td>
-		<td>Lagos, Nigeria</td>
+		<td>Xend Finance </td>
+		<td><a href="https://twitter.com/Dani6ixSuccess6">Dani6ixSuccess6</a></td>
+		<td>NIGERIA</td>
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>733</td>
+		<td>731</td>
 		<td>
 			<a href="https://github.com/Alhadith">
 				<img src="https://avatars.githubusercontent.com/u/71986579?s=72&u=a5231186e4a37e5a534bb692c473079aa4fb57ec&v=4" width="24" alt="Avatar of Alhadith"> Alhadith
@@ -9633,6 +9607,32 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 		<td>Alwafa Technical Services </td>
 		<td><a href="https://twitter.com/AbouSahlah">AbouSahlah</a></td>
 		<td>Kano, Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>732</td>
+		<td>
+			<a href="https://github.com/ladetunji">
+				<img src="https://avatars.githubusercontent.com/u/105244596?s=72&u=3c8fc2d2dcaeb933a4fe3aabc2ef719009a99fff&v=4" width="24" alt="Avatar of ladetunji"> ladetunji
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#ladetunji">Copy rank badge</a><br/>
+			Ladetunji OSIBANJO
+		</td>
+		<td>Brandify Ng </td>
+		<td><a href="https://twitter.com/jebuboy">jebuboy</a></td>
+		<td>Lagos, Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>733</td>
+		<td>
+			<a href="https://github.com/Emmy1515">
+				<img src="https://avatars.githubusercontent.com/u/107265109?s=72&u=e80532e42fe86716946d34cbba3ff3e2f2933aad&v=4" width="24" alt="Avatar of Emmy1515"> Emmy1515
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#Emmy1515">Copy rank badge</a><br/>
+			Anochirionye Emmanuel
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos, Nigeria</td>
 		<td>1</td>
 	</tr>
 	<tr>
@@ -9650,6 +9650,19 @@ There are `992 users`  in Nigeria. You need at least `80 followers` to be on thi
 	</tr>
 	<tr>
 		<td>735</td>
+		<td>
+			<a href="https://github.com/favor-ui">
+				<img src="https://avatars.githubusercontent.com/u/54090534?s=72&u=90a71e7e09d4e6dd84f91aa74f68a6f5f4936a02&v=4" width="24" alt="Avatar of favor-ui"> favor-ui
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/nigeria.md#favor-ui">Copy rank badge</a><br/>
+			Garose Choji
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Lagos Nigeria</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>736</td>
 		<td>
 			<a href="https://github.com/Xalmon">
 				<img src="https://avatars.githubusercontent.com/u/134516935?s=72&u=a4865849446b3d5ea07670a0861e33bf6e859e54&v=4" width="24" alt="Avatar of Xalmon"> Xalmon
