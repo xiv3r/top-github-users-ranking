@@ -5,11 +5,11 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_United_Arab_Emirates.svg" alt="United Arab Emirates">
 </a>
 
-The `public contributions` by users in United Arab Emirates on `2026/11/4 3:39 PM UTC`. This list contains users from `United Arab Emirates` and cities `Dubai` `Sharjah` `Ajman`.
+The `public contributions` by users in United Arab Emirates on `2026/12/22 1:43 AM UTC`. This list contains users from `United Arab Emirates` and cities `Dubai` `Sharjah` `Ajman`.
 
 There are `138 countries` and `675 cities` can be found [here](https://github.com/xiv3r/top-github-users-ranking).
 
-There are `147 users`  in United Arab Emirates. You need at least `0 followers` to be on this list.
+There are `152 users`  in United Arab Emirates. You need at least `0 followers` to be on this list.
 
 🏅 Looking for a shareable ranking badge? Visit the [United Arab Emirates GitHub user ranking page](https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md) to view the country rankings and copy the ready-made badge snippet for your GitHub profile or README.
 
@@ -114,10 +114,10 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#hudasol">Copy rank badge</a><br/>
 			Huda Mueen
 		</td>
-		<td>No Company</td>
+		<td>Technology Innovation Institute </td>
 		<td>No Twitter Username</td>
 		<td>Dubai, United Arab Emirates</td>
-		<td>5950</td>
+		<td>6056</td>
 	</tr>
 	<tr>
 		<td>2</td>
@@ -135,19 +135,6 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 	<tr>
 		<td>3</td>
 		<td>
-			<a href="https://github.com/codexderelict">
-				<img src="https://avatars.githubusercontent.com/u/219467812?s=72&u=7d9b726460d58a5067672dd6642ef64887d1b0aa&v=4" width="24" alt="Avatar of codexderelict"> codexderelict
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#codexderelict">Copy rank badge</a><br/>
-			Omar M. 
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Dubai, UAE</td>
-		<td>87</td>
-	</tr>
-	<tr>
-		<td>4</td>
-		<td>
 			<a href="https://github.com/Abstract-Pixel">
 				<img src="https://avatars.githubusercontent.com/u/217856804?s=72&u=f125fd22280162b2fec93b688c31ec52fbac5e02&v=4" width="24" alt="Avatar of Abstract-Pixel"> Abstract-Pixel
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Abstract-Pixel">Copy rank badge</a><br/>
@@ -156,7 +143,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>Abstract Pixel Studios Llc<br/></td>
 		<td>No Twitter Username</td>
 		<td>Sharjah, United Arab Emirates</td>
-		<td>72</td>
+		<td>141</td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td>
+			<a href="https://github.com/RafalManka">
+				<img src="https://avatars.githubusercontent.com/u/2536350?s=72&v=4" width="24" alt="Avatar of RafalManka"> RafalManka
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#RafalManka">Copy rank badge</a><br/>
+			Rafal Manka
+		</td>
+		<td>Emirates </td>
+		<td>No Twitter Username</td>
+		<td>Dubai</td>
+		<td>93</td>
 	</tr>
 	<tr>
 		<td>5</td>
@@ -174,6 +174,19 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 	<tr>
 		<td>6</td>
 		<td>
+			<a href="https://github.com/codexderelict">
+				<img src="https://avatars.githubusercontent.com/u/219467812?s=72&u=7d9b726460d58a5067672dd6642ef64887d1b0aa&v=4" width="24" alt="Avatar of codexderelict"> codexderelict
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#codexderelict">Copy rank badge</a><br/>
+			Omar M. 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Dubai, UAE</td>
+		<td>71</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>
 			<a href="https://github.com/rahulraj2">
 				<img src="https://avatars.githubusercontent.com/u/40715480?s=72&u=92f52191c12ba06dab800c6db2a213dcafcbab1e&v=4" width="24" alt="Avatar of rahulraj2"> rahulraj2
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#rahulraj2">Copy rank badge</a><br/>
@@ -185,30 +198,17 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>58</td>
 	</tr>
 	<tr>
-		<td>7</td>
-		<td>
-			<a href="https://github.com/RafalManka">
-				<img src="https://avatars.githubusercontent.com/u/2536350?s=72&v=4" width="24" alt="Avatar of RafalManka"> RafalManka
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#RafalManka">Copy rank badge</a><br/>
-			Rafal Manka
-		</td>
-		<td>Emirates </td>
-		<td>No Twitter Username</td>
-		<td>Dubai</td>
-		<td>54</td>
-	</tr>
-	<tr>
 		<td>8</td>
 		<td>
-			<a href="https://github.com/uaeaitester-cmd">
-				<img src="https://avatars.githubusercontent.com/u/243001862?s=72&v=4" width="24" alt="Avatar of uaeaitester-cmd"> uaeaitester-cmd
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#uaeaitester-cmd">Copy rank badge</a><br/>
-			"UAE AI Tester"
+			<a href="https://github.com/MurodjonErgashov">
+				<img src="https://avatars.githubusercontent.com/u/59168247?s=72&u=d818afa7acaceaefb7cd66596901561498cb03db&v=4" width="24" alt="Avatar of MurodjonErgashov"> MurodjonErgashov
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#MurodjonErgashov">Copy rank badge</a><br/>
+			Murodjon
 		</td>
-		<td>Freelance Ai Tester -<br/>Uae<br/>Resident<br/></td>
+		<td>Senior Data & Ai<br/>Engineer<br/>/<br/>Senior<br/>Data<br/>&<br/>Ai<br/>Architect<br/></td>
 		<td>No Twitter Username</td>
-		<td>Dubai, United Arab Emirates</td>
-		<td>47</td>
+		<td>Dubai, UAE </td>
+		<td>43</td>
 	</tr>
 	<tr>
 		<td>9</td>
@@ -260,26 +260,26 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>Emirates </td>
 		<td>No Twitter Username</td>
 		<td>Dubai</td>
-		<td>30</td>
+		<td>33</td>
 	</tr>
 	<tr>
 		<td>13</td>
 		<td>
-			<a href="https://github.com/umar4sap">
-				<img src="https://avatars.githubusercontent.com/u/10072811?s=72&u=a738b24a09ae40b7d5efdffd912e8cb56afe6cd6&v=4" width="24" alt="Avatar of umar4sap"> umar4sap
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#umar4sap">Copy rank badge</a><br/>
-			Mohammad Umar
+			<a href="https://github.com/aswinck10">
+				<img src="https://avatars.githubusercontent.com/u/153678322?s=72&u=d5d9eece2837194c3d0b3b1c6ea01d15af9b8b7a&v=4" width="24" alt="Avatar of aswinck10"> aswinck10
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#aswinck10">Copy rank badge</a><br/>
+			Aswin Chingan Thottathil Karayi
 		</td>
-		<td>@emirates </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Dubai</td>
-		<td>29</td>
+		<td>Dubai ,United Arab Emirates</td>
+		<td>28</td>
 	</tr>
 	<tr>
 		<td>14</td>
 		<td>
 			<a href="https://github.com/dragan-milinkovic">
-				<img src="https://avatars.githubusercontent.com/u/223721511?s=72&u=9755e1ca00ba8434d9ee0eb0a2a53b449ac3d0ce&v=4" width="24" alt="Avatar of dragan-milinkovic"> dragan-milinkovic
+				<img src="https://avatars.githubusercontent.com/u/223721511?s=72&u=73cf54603b52c66ce49d9cadcd1521e26673f909&v=4" width="24" alt="Avatar of dragan-milinkovic"> dragan-milinkovic
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#dragan-milinkovic">Copy rank badge</a><br/>
 			Dragan Milinkovic
 		</td>
@@ -291,19 +291,6 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 	<tr>
 		<td>15</td>
 		<td>
-			<a href="https://github.com/aswinck10">
-				<img src="https://avatars.githubusercontent.com/u/153678322?s=72&u=d5d9eece2837194c3d0b3b1c6ea01d15af9b8b7a&v=4" width="24" alt="Avatar of aswinck10"> aswinck10
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#aswinck10">Copy rank badge</a><br/>
-			Aswin Chingan Thottathil Karayi
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Dubai ,United Arab Emirates</td>
-		<td>24</td>
-	</tr>
-	<tr>
-		<td>16</td>
-		<td>
 			<a href="https://github.com/santosh98000">
 				<img src="https://avatars.githubusercontent.com/u/307008378?s=72&u=642050c22b002b22c3851745f50a94ff522ff6e1&v=4" width="24" alt="Avatar of santosh98000"> santosh98000
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#santosh98000">Copy rank badge</a><br/>
@@ -312,23 +299,75 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Dubai DIP1</td>
-		<td>23</td>
+		<td>27</td>
+	</tr>
+	<tr>
+		<td>16</td>
+		<td>
+			<a href="https://github.com/OvaisSharif">
+				<img src="https://avatars.githubusercontent.com/u/92251319?s=72&u=90f6b6da857debbb86387feab9c8574e44d2a8ae&v=4" width="24" alt="Avatar of OvaisSharif"> OvaisSharif
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#OvaisSharif">Copy rank badge</a><br/>
+			Ovais Sharif
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Dubai, UAE</td>
+		<td>21</td>
 	</tr>
 	<tr>
 		<td>17</td>
 		<td>
+			<a href="https://github.com/umar4sap">
+				<img src="https://avatars.githubusercontent.com/u/10072811?s=72&u=a738b24a09ae40b7d5efdffd912e8cb56afe6cd6&v=4" width="24" alt="Avatar of umar4sap"> umar4sap
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#umar4sap">Copy rank badge</a><br/>
+			Mohammad Umar
+		</td>
+		<td>@emirates </td>
+		<td>No Twitter Username</td>
+		<td>Dubai</td>
+		<td>18</td>
+	</tr>
+	<tr>
+		<td>18</td>
+		<td>
 			<a href="https://github.com/lazimfix">
 				<img src="https://avatars.githubusercontent.com/u/334965977?s=72&u=95900623a72767f8e0d609116cb79f12d9fd5681&v=4" width="24" alt="Avatar of lazimfix"> lazimfix
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#lazimfix">Copy rank badge</a><br/>
-			FixUAE
+			LazimFix
 		</td>
 		<td>Lazimfix </td>
 		<td>No Twitter Username</td>
 		<td>Dubai, United Arab Emirates</td>
-		<td>22</td>
+		<td>18</td>
 	</tr>
 	<tr>
-		<td>18</td>
+		<td>19</td>
+		<td>
+			<a href="https://github.com/nabeelshah96">
+				<img src="https://avatars.githubusercontent.com/u/21284713?s=72&u=dc86b3932148950c809c5a21b361073bd1947b01&v=4" width="24" alt="Avatar of nabeelshah96"> nabeelshah96
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#nabeelshah96">Copy rank badge</a><br/>
+			Nabeel Shah
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Dubai, United Arab Emirates</td>
+		<td>15</td>
+	</tr>
+	<tr>
+		<td>20</td>
+		<td>
+			<a href="https://github.com/uaetrippin">
+				<img src="https://avatars.githubusercontent.com/u/238260607?s=72&v=4" width="24" alt="Avatar of uaetrippin"> uaetrippin
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#uaetrippin">Copy rank badge</a><br/>
+			Trippin UAE
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>"One Central, Building 2, 4th Floor Sheikh Zayed Road, Trade Center 2                 PO Box 594, Dubai, United Arab Emirates                "	</td>
+		<td>12</td>
+	</tr>
+	<tr>
+		<td>21</td>
 		<td>
 			<a href="https://github.com/faisalbehram">
 				<img src="https://avatars.githubusercontent.com/u/56580297?s=72&u=9c5a753b21e5588747e3255758c8f84e1314ded3&v=4" width="24" alt="Avatar of faisalbehram"> faisalbehram
@@ -338,36 +377,10 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>Oma Emirates </td>
 		<td>No Twitter Username</td>
 		<td>Sharjah UAE</td>
-		<td>17</td>
+		<td>11</td>
 	</tr>
 	<tr>
-		<td>19</td>
-		<td>
-			<a href="https://github.com/easternhousinguae">
-				<img src="https://avatars.githubusercontent.com/u/199571396?s=72&v=4" width="24" alt="Avatar of easternhousinguae"> easternhousinguae
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#easternhousinguae">Copy rank badge</a><br/>
-			Eastern Housing UAE
-		</td>
-		<td>Eastern Housing Uae </td>
-		<td><a href="https://twitter.com/EasternUae">EasternUae</a></td>
-		<td>Office 3207, ParkLane Tower - Business Bay - Dubai - United Arab Emirates</td>
-		<td>14</td>
-	</tr>
-	<tr>
-		<td>20</td>
-		<td>
-			<a href="https://github.com/MurodjonErgashov">
-				<img src="https://avatars.githubusercontent.com/u/59168247?s=72&u=d818afa7acaceaefb7cd66596901561498cb03db&v=4" width="24" alt="Avatar of MurodjonErgashov"> MurodjonErgashov
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#MurodjonErgashov">Copy rank badge</a><br/>
-			Murodjon
-		</td>
-		<td>Senior Data & Ai<br/>Engineer<br/>/<br/>Senior<br/>Data<br/>&<br/>Ai<br/>Architect<br/></td>
-		<td>No Twitter Username</td>
-		<td>Dubai, UAE </td>
-		<td>10</td>
-	</tr>
-	<tr>
-		<td>21</td>
+		<td>22</td>
 		<td>
 			<a href="https://github.com/muhammedasifp1006-eng">
 				<img src="https://avatars.githubusercontent.com/u/301689357?s=72&u=18791296c94767cbe4f93bbf19f12dfbb0cfe5dc&v=4" width="24" alt="Avatar of muhammedasifp1006-eng"> muhammedasifp1006-eng
@@ -380,7 +393,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>22</td>
+		<td>23</td>
 		<td>
 			<a href="https://github.com/Alsuwaidismsar">
 				<img src="https://avatars.githubusercontent.com/u/198424369?s=72&u=682e18e66c39795432c51bc78fb5bdfc9c4b2fb4&v=4" width="24" alt="Avatar of Alsuwaidismsar"> Alsuwaidismsar
@@ -390,10 +403,10 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>Alsuwaidi_smsar A Platform For<br/>Displaying<br/>Used<br/>Cars<br/></td>
 		<td>No Twitter Username</td>
 		<td>Sharjah</td>
-		<td>9</td>
+		<td>8</td>
 	</tr>
 	<tr>
-		<td>23</td>
+		<td>24</td>
 		<td>
 			<a href="https://github.com/rputhiyapurayil">
 				<img src="https://avatars.githubusercontent.com/u/15394546?s=72&v=4" width="24" alt="Avatar of rputhiyapurayil"> rputhiyapurayil
@@ -403,10 +416,36 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>Century </td>
 		<td>No Twitter Username</td>
 		<td>Dubai</td>
-		<td>9</td>
+		<td>8</td>
 	</tr>
 	<tr>
-		<td>24</td>
+		<td>25</td>
+		<td>
+			<a href="https://github.com/easternhousinguae">
+				<img src="https://avatars.githubusercontent.com/u/199571396?s=72&v=4" width="24" alt="Avatar of easternhousinguae"> easternhousinguae
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#easternhousinguae">Copy rank badge</a><br/>
+			Eastern Housing UAE
+		</td>
+		<td>Eastern Housing Uae </td>
+		<td><a href="https://twitter.com/EasternUae">EasternUae</a></td>
+		<td>Office 3207, ParkLane Tower - Business Bay - Dubai - United Arab Emirates</td>
+		<td>8</td>
+	</tr>
+	<tr>
+		<td>26</td>
+		<td>
+			<a href="https://github.com/paperwork">
+				<img src="https://avatars.githubusercontent.com/u/255519360?s=72&u=f4f8063fcae738afb60cc18e620be46dfea81698&v=4" width="24" alt="Avatar of paperwork"> paperwork
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#paperwork">Copy rank badge</a><br/>
+			Paperwork
+		</td>
+		<td>Paperwork </td>
+		<td>No Twitter Username</td>
+		<td>Dubai, UAE</td>
+		<td>7</td>
+	</tr>
+	<tr>
+		<td>27</td>
 		<td>
 			<a href="https://github.com/ShuaibAshroff">
 				<img src="https://avatars.githubusercontent.com/u/34267820?s=72&u=1d69e910fe86fddda26f55c5ce5f2960a063bddc&v=4" width="24" alt="Avatar of ShuaibAshroff"> ShuaibAshroff
@@ -416,36 +455,10 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>Emirates Airlines It </td>
 		<td>No Twitter Username</td>
 		<td>Dubai - UAE</td>
-		<td>7</td>
+		<td>5</td>
 	</tr>
 	<tr>
-		<td>25</td>
-		<td>
-			<a href="https://github.com/nabeelshah96">
-				<img src="https://avatars.githubusercontent.com/u/21284713?s=72&u=dc86b3932148950c809c5a21b361073bd1947b01&v=4" width="24" alt="Avatar of nabeelshah96"> nabeelshah96
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#nabeelshah96">Copy rank badge</a><br/>
-			Nabeel Shah
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Dubai, United Arab Emirates</td>
-		<td>6</td>
-	</tr>
-	<tr>
-		<td>26</td>
-		<td>
-			<a href="https://github.com/paperwork">
-				<img src="https://avatars.githubusercontent.com/u/255519360?s=72&u=f7676aa7d3e5fa15d69d93709343f9b15750cd5b&v=4" width="24" alt="Avatar of paperwork"> paperwork
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#paperwork">Copy rank badge</a><br/>
-			Paperwork
-		</td>
-		<td>Paperwork </td>
-		<td>No Twitter Username</td>
-		<td>Dubai, UAE</td>
-		<td>4</td>
-	</tr>
-	<tr>
-		<td>27</td>
+		<td>28</td>
 		<td>
 			<a href="https://github.com/jozef-simo">
 				<img src="https://avatars.githubusercontent.com/u/17929309?s=72&u=a580be66a57c6f9dc9c85120e89951771df9fabd&v=4" width="24" alt="Avatar of jozef-simo"> jozef-simo
@@ -458,7 +471,33 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>4</td>
 	</tr>
 	<tr>
-		<td>28</td>
+		<td>29</td>
+		<td>
+			<a href="https://github.com/AdemNoor">
+				<img src="https://avatars.githubusercontent.com/u/116683553?s=72&u=581edeb2032403e0836f84cb898a8ea85240c2fd&v=4" width="24" alt="Avatar of AdemNoor"> AdemNoor
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#AdemNoor">Copy rank badge</a><br/>
+			Dr. Mahmoud Alkhouli
+		</td>
+		<td>Emirates Aviation University </td>
+		<td>No Twitter Username</td>
+		<td>Dubai</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>30</td>
+		<td>
+			<a href="https://github.com/AliAsad-Alpha">
+				<img src="https://avatars.githubusercontent.com/u/45631505?s=72&u=43582f550ab63f80cd74895476c2a584e4bad348&v=4" width="24" alt="Avatar of AliAsad-Alpha"> AliAsad-Alpha
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#AliAsad-Alpha">Copy rank badge</a><br/>
+			Ali Asad Saeed
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Dubai</td>
+		<td>4</td>
+	</tr>
+	<tr>
+		<td>31</td>
 		<td>
 			<a href="https://github.com/ReyaanMisra2811">
 				<img src="https://avatars.githubusercontent.com/u/216720965?s=72&u=c2631a0e63ef70e814742f133f6d135ca6b7ffa3&v=4" width="24" alt="Avatar of ReyaanMisra2811"> ReyaanMisra2811
@@ -471,7 +510,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>29</td>
+		<td>32</td>
 		<td>
 			<a href="https://github.com/qaisar-kayani">
 				<img src="https://avatars.githubusercontent.com/u/44312085?s=72&u=511b314441339d4a5556a08bc2f8c68a60c252f5&v=4" width="24" alt="Avatar of qaisar-kayani"> qaisar-kayani
@@ -484,20 +523,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>30</td>
-		<td>
-			<a href="https://github.com/Gkonst1">
-				<img src="https://avatars.githubusercontent.com/u/44822898?s=72&u=b01fc8dd6bf15886a6000f1f25c6e4a44586bd11&v=4" width="24" alt="Avatar of Gkonst1"> Gkonst1
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Gkonst1">Copy rank badge</a><br/>
-			Giannis Konstantoulas
-		</td>
-		<td>Instashop </td>
-		<td>No Twitter Username</td>
-		<td>Dubai, United Arab Emirates</td>
-		<td>3</td>
-	</tr>
-	<tr>
-		<td>31</td>
+		<td>33</td>
 		<td>
 			<a href="https://github.com/skytech2015">
 				<img src="https://avatars.githubusercontent.com/u/45105177?s=72&u=f790f29d7ab6afc40101eecc1ae79b2bff681aa1&v=4" width="24" alt="Avatar of skytech2015"> skytech2015
@@ -510,7 +536,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>3</td>
 	</tr>
 	<tr>
-		<td>32</td>
+		<td>34</td>
+		<td>
+			<a href="https://github.com/Gkonst1">
+				<img src="https://avatars.githubusercontent.com/u/44822898?s=72&u=b01fc8dd6bf15886a6000f1f25c6e4a44586bd11&v=4" width="24" alt="Avatar of Gkonst1"> Gkonst1
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Gkonst1">Copy rank badge</a><br/>
+			Giannis Konstantoulas
+		</td>
+		<td>Instashop </td>
+		<td>No Twitter Username</td>
+		<td>Dubai, United Arab Emirates</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>35</td>
 		<td>
 			<a href="https://github.com/mahesh-ek">
 				<img src="https://avatars.githubusercontent.com/u/212206484?s=72&v=4" width="24" alt="Avatar of mahesh-ek"> mahesh-ek
@@ -523,7 +562,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>33</td>
+		<td>36</td>
 		<td>
 			<a href="https://github.com/IT-EmiratesBiotech">
 				<img src="https://avatars.githubusercontent.com/u/292135287?s=72&v=4" width="24" alt="Avatar of IT-EmiratesBiotech"> IT-EmiratesBiotech
@@ -536,7 +575,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>34</td>
+		<td>37</td>
 		<td>
 			<a href="https://github.com/lloydscomposites90">
 				<img src="https://avatars.githubusercontent.com/u/276608614?s=72&u=bebf5aa9ffd91a71b7530c3436667b98b8bdc153&v=4" width="24" alt="Avatar of lloydscomposites90"> lloydscomposites90
@@ -549,20 +588,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>35</td>
-		<td>
-			<a href="https://github.com/AliAsad-Alpha">
-				<img src="https://avatars.githubusercontent.com/u/45631505?s=72&u=43582f550ab63f80cd74895476c2a584e4bad348&v=4" width="24" alt="Avatar of AliAsad-Alpha"> AliAsad-Alpha
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#AliAsad-Alpha">Copy rank badge</a><br/>
-			Ali Asad Saeed
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Dubai</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>36</td>
+		<td>38</td>
 		<td>
 			<a href="https://github.com/mdhanif01600077831-netizen">
 				<img src="https://avatars.githubusercontent.com/u/341545370?s=72&u=36c882355836bd5d11f368eca5279e01d59e0c38&v=4" width="24" alt="Avatar of mdhanif01600077831-netizen"> mdhanif01600077831-netizen
@@ -575,7 +601,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>37</td>
+		<td>39</td>
 		<td>
 			<a href="https://github.com/nadeemse">
 				<img src="https://avatars.githubusercontent.com/u/5379617?s=72&u=7d29cfc38f7ed2fb658c7f1e47f3ded2834a96a4&v=4" width="24" alt="Avatar of nadeemse"> nadeemse
@@ -588,7 +614,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>38</td>
+		<td>40</td>
 		<td>
 			<a href="https://github.com/imluckyhussain">
 				<img src="https://avatars.githubusercontent.com/u/17722529?s=72&u=d5d192a210de9c0ee3b5eef1810f3e321129d210&v=4" width="24" alt="Avatar of imluckyhussain"> imluckyhussain
@@ -601,46 +627,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>39</td>
-		<td>
-			<a href="https://github.com/Emiratesdeserttours">
-				<img src="https://avatars.githubusercontent.com/u/267443361?s=72&u=dabfa479e96be1d6b8839ed4098098dcbf07e3e3&v=4" width="24" alt="Avatar of Emiratesdeserttours"> Emiratesdeserttours
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Emiratesdeserttours">Copy rank badge</a><br/>
-			Emirates Desert Tours
-		</td>
-		<td>Emirates Desert Tours </td>
-		<td>No Twitter Username</td>
-		<td>Dubai</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>40</td>
-		<td>
-			<a href="https://github.com/emiratesadvocates">
-				<img src="https://avatars.githubusercontent.com/u/264625374?s=72&u=74608c5ed63987f573aeaae782d24a34640a071f&v=4" width="24" alt="Avatar of emiratesadvocates"> emiratesadvocates
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#emiratesadvocates">Copy rank badge</a><br/>
-			Emirates Advocates
-		</td>
-		<td>Emirates Advocates And Legal<br/>Consultants<br/></td>
-		<td>No Twitter Username</td>
-		<td>Jumeirah Emirates Towers, 15th Floor - Sheikh Zayed Rd - Dubai - United Arab Emirates</td>
-		<td>1</td>
-	</tr>
-	<tr>
 		<td>41</td>
-		<td>
-			<a href="https://github.com/emiratesfashionweek">
-				<img src="https://avatars.githubusercontent.com/u/289996516?s=72&u=80352286a7c3ee6e987b67475dc3cedc0e6dddac&v=4" width="24" alt="Avatar of emiratesfashionweek"> emiratesfashionweek
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#emiratesfashionweek">Copy rank badge</a><br/>
-			EMIRATES FASHION WEEK
-		</td>
-		<td>Emiratesfashionweek </td>
-		<td>No Twitter Username</td>
-		<td>Dubai, United Arab Emirates</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>42</td>
 		<td>
 			<a href="https://github.com/emiratesappliances0">
 				<img src="https://avatars.githubusercontent.com/u/352488838?s=72&v=4" width="24" alt="Avatar of emiratesappliances0"> emiratesappliances0
@@ -653,20 +640,46 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
+		<td>42</td>
+		<td>
+			<a href="https://github.com/indexemirates">
+				<img src="https://avatars.githubusercontent.com/u/355323191?s=72&v=4" width="24" alt="Avatar of indexemirates"> indexemirates
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#indexemirates">Copy rank badge</a><br/>
+			Index Emirates
+		</td>
+		<td>Index Emirates </td>
+		<td>No Twitter Username</td>
+		<td>Dubai, UAE</td>
+		<td>1</td>
+	</tr>
+	<tr>
 		<td>43</td>
 		<td>
-			<a href="https://github.com/Emiratestip">
-				<img src="https://avatars.githubusercontent.com/u/242667007?s=72&u=dbfd58fa657d75986951030b5da91b5b5cab4475&v=4" width="24" alt="Avatar of Emiratestip"> Emiratestip
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Emiratestip">Copy rank badge</a><br/>
-			Emirates Tips
+			<a href="https://github.com/Emiratesdeserttours">
+				<img src="https://avatars.githubusercontent.com/u/267443361?s=72&u=dabfa479e96be1d6b8839ed4098098dcbf07e3e3&v=4" width="24" alt="Avatar of Emiratesdeserttours"> Emiratesdeserttours
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Emiratesdeserttours">Copy rank badge</a><br/>
+			Emirates Desert Tours
 		</td>
-		<td>Emirates Tips </td>
+		<td>Emirates Desert Tours </td>
 		<td>No Twitter Username</td>
 		<td>Dubai</td>
 		<td>1</td>
 	</tr>
 	<tr>
 		<td>44</td>
+		<td>
+			<a href="https://github.com/emiratesfashionweek">
+				<img src="https://avatars.githubusercontent.com/u/289996516?s=72&u=80352286a7c3ee6e987b67475dc3cedc0e6dddac&v=4" width="24" alt="Avatar of emiratesfashionweek"> emiratesfashionweek
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#emiratesfashionweek">Copy rank badge</a><br/>
+			EMIRATES FASHION WEEK
+		</td>
+		<td>Emiratesfashionweek </td>
+		<td>No Twitter Username</td>
+		<td>Dubai, United Arab Emirates</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>45</td>
 		<td>
 			<a href="https://github.com/emirates-gas">
 				<img src="https://avatars.githubusercontent.com/u/280627525?s=72&u=fe0c74d4ceb074cf6f508f4abe8e409e3e1720fd&v=4" width="24" alt="Avatar of emirates-gas"> emirates-gas
@@ -679,7 +692,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>45</td>
+		<td>46</td>
 		<td>
 			<a href="https://github.com/emiratesselfstorage">
 				<img src="https://avatars.githubusercontent.com/u/263873858?s=72&u=fa2fea730ea06d6c871698329efc452caaf249a7&v=4" width="24" alt="Avatar of emiratesselfstorage"> emiratesselfstorage
@@ -692,7 +705,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>46</td>
+		<td>47</td>
+		<td>
+			<a href="https://github.com/emiratesadvocates">
+				<img src="https://avatars.githubusercontent.com/u/264625374?s=72&u=74608c5ed63987f573aeaae782d24a34640a071f&v=4" width="24" alt="Avatar of emiratesadvocates"> emiratesadvocates
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#emiratesadvocates">Copy rank badge</a><br/>
+			Emirates Advocates
+		</td>
+		<td>Emirates Advocates And Legal<br/>Consultants<br/></td>
+		<td>No Twitter Username</td>
+		<td>Jumeirah Emirates Towers, 15th Floor - Sheikh Zayed Rd - Dubai - United Arab Emirates</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>48</td>
 		<td>
 			<a href="https://github.com/ahmadshaikh07">
 				<img src="https://avatars.githubusercontent.com/u/262457041?s=72&v=4" width="24" alt="Avatar of ahmadshaikh07"> ahmadshaikh07
@@ -705,7 +731,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>47</td>
+		<td>49</td>
 		<td>
 			<a href="https://github.com/a07837026-alt">
 				<img src="https://avatars.githubusercontent.com/u/310168457?s=72&v=4" width="24" alt="Avatar of a07837026-alt"> a07837026-alt
@@ -718,20 +744,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>48</td>
+		<td>50</td>
 		<td>
-			<a href="https://github.com/eautodealer">
-				<img src="https://avatars.githubusercontent.com/u/278054826?s=72&u=b4c1bc34b75c8660f87e1d7f02a88f24b0927797&v=4" width="24" alt="Avatar of eautodealer"> eautodealer
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#eautodealer">Copy rank badge</a><br/>
-			Emirates Auto Dealer Management System
+			<a href="https://github.com/Nexpatconsulting">
+				<img src="https://avatars.githubusercontent.com/u/367226485?s=72&u=ac0d36ce04a6d1f0720aabc937c453901823ce25&v=4" width="24" alt="Avatar of Nexpatconsulting"> Nexpatconsulting
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#Nexpatconsulting">Copy rank badge</a><br/>
+			NEXPAT
 		</td>
-		<td>Emirates Auto Dealer Management<br/>System<br/></td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td> JMS Building, Al Nahda 2 Dubai, UAE</td>
+		<td>Dubai, United Arab Emirates</td>
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>49</td>
+		<td>51</td>
 		<td>
 			<a href="https://github.com/brainynbrightdubai">
 				<img src="https://avatars.githubusercontent.com/u/302012335?s=72&u=301242c99a7e66ed487942a1edd187c0b705e612&v=4" width="24" alt="Avatar of brainynbrightdubai"> brainynbrightdubai
@@ -741,32 +767,6 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>No Company</td>
 		<td><a href="https://twitter.com/BrainynBright_">BrainynBright_</a></td>
 		<td>Dubai, United arab emirates</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>50</td>
-		<td>
-			<a href="https://github.com/girijanetlogix">
-				<img src="https://avatars.githubusercontent.com/u/249097072?s=72&u=6bc9ab845811c1d9375a96f6c871224145937d50&v=4" width="24" alt="Avatar of girijanetlogix"> girijanetlogix
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#girijanetlogix">Copy rank badge</a><br/>
-			Netlogix
-		</td>
-		<td>Netlogix Information Technology </td>
-		<td>No Twitter Username</td>
-		<td>Dubai</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>51</td>
-		<td>
-			<a href="https://github.com/aqualightuae">
-				<img src="https://avatars.githubusercontent.com/u/260665015?s=72&u=49e3ee68d3211b608deca3aa0ff13b1ebe989a9c&v=4" width="24" alt="Avatar of aqualightuae"> aqualightuae
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#aqualightuae">Copy rank badge</a><br/>
-			Aqua Light
-		</td>
-		<td>Aqua Light Uae </td>
-		<td>No Twitter Username</td>
-		<td>Dubai</td>
 		<td>1</td>
 	</tr>
 	<tr>
@@ -785,6 +785,19 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 	<tr>
 		<td>53</td>
 		<td>
+			<a href="https://github.com/aqualightuae">
+				<img src="https://avatars.githubusercontent.com/u/260665015?s=72&u=49e3ee68d3211b608deca3aa0ff13b1ebe989a9c&v=4" width="24" alt="Avatar of aqualightuae"> aqualightuae
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#aqualightuae">Copy rank badge</a><br/>
+			Aqua Light
+		</td>
+		<td>Aqua Light Uae </td>
+		<td>No Twitter Username</td>
+		<td>Dubai</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>54</td>
+		<td>
 			<a href="https://github.com/lylaember">
 				<img src="https://avatars.githubusercontent.com/u/271442391?s=72&v=4" width="24" alt="Avatar of lylaember"> lylaember
 			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#lylaember">Copy rank badge</a><br/>
@@ -796,7 +809,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>54</td>
+		<td>55</td>
 		<td>
 			<a href="https://github.com/vapeonlinee">
 				<img src="https://avatars.githubusercontent.com/u/342171818?s=72&u=c67bcffe87e263038faa1d2d8b9e10ec878bfa64&v=4" width="24" alt="Avatar of vapeonlinee"> vapeonlinee
@@ -809,20 +822,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>55</td>
+		<td>56</td>
 		<td>
-			<a href="https://github.com/bazaaruae">
-				<img src="https://avatars.githubusercontent.com/u/261410819?s=72&v=4" width="24" alt="Avatar of bazaaruae"> bazaaruae
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#bazaaruae">Copy rank badge</a><br/>
-			The Baazaar
+			<a href="https://github.com/thepropertymasters">
+				<img src="https://avatars.githubusercontent.com/u/360857710?s=72&u=e580d6ab084d4e449b6922f69dae0ab07b428005&v=4" width="24" alt="Avatar of thepropertymasters"> thepropertymasters
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#thepropertymasters">Copy rank badge</a><br/>
+			The Property Masters
 		</td>
-		<td>Bazaar </td>
+		<td>No Company</td>
 		<td>No Twitter Username</td>
-		<td>Ground, Shed 13, Plot 216, Al Jurf 1, Ajman, United Arab Emirates</td>
+		<td>Dubai, United Arab Emirates</td>
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>56</td>
+		<td>57</td>
 		<td>
 			<a href="https://github.com/leonardrego">
 				<img src="https://avatars.githubusercontent.com/u/273978569?s=72&u=7ad43436c057298b8c0d9a64b930e2a335f5ae8c&v=4" width="24" alt="Avatar of leonardrego"> leonardrego
@@ -835,7 +848,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>57</td>
+		<td>58</td>
+		<td>
+			<a href="https://github.com/uaeaitester-cmd">
+				<img src="https://avatars.githubusercontent.com/u/243001862?s=72&v=4" width="24" alt="Avatar of uaeaitester-cmd"> uaeaitester-cmd
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#uaeaitester-cmd">Copy rank badge</a><br/>
+			"UAE AI Tester"
+		</td>
+		<td>Freelance Ai Tester -<br/>Uae<br/>Resident<br/></td>
+		<td>No Twitter Username</td>
+		<td>Dubai, United Arab Emirates</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>59</td>
 		<td>
 			<a href="https://github.com/abstractccntng-create">
 				<img src="https://avatars.githubusercontent.com/u/307548764?s=72&v=4" width="24" alt="Avatar of abstractccntng-create"> abstractccntng-create
@@ -848,7 +874,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>58</td>
+		<td>60</td>
+		<td>
+			<a href="https://github.com/bazaaruae">
+				<img src="https://avatars.githubusercontent.com/u/261410819?s=72&v=4" width="24" alt="Avatar of bazaaruae"> bazaaruae
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#bazaaruae">Copy rank badge</a><br/>
+			The Baazaar
+		</td>
+		<td>Bazaar </td>
+		<td>No Twitter Username</td>
+		<td>Ground, Shed 13, Plot 216, Al Jurf 1, Ajman, United Arab Emirates</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>61</td>
 		<td>
 			<a href="https://github.com/encreative1903-eng">
 				<img src="https://avatars.githubusercontent.com/u/267317882?s=72&v=4" width="24" alt="Avatar of encreative1903-eng"> encreative1903-eng
@@ -861,7 +900,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>59</td>
+		<td>62</td>
 		<td>
 			<a href="https://github.com/aoneseodubai">
 				<img src="https://avatars.githubusercontent.com/u/255888667?s=72&u=78d63c0eb265cdb62df3b818b4f8da4a44555c02&v=4" width="24" alt="Avatar of aoneseodubai"> aoneseodubai
@@ -874,7 +913,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>60</td>
+		<td>63</td>
 		<td>
 			<a href="https://github.com/utopiax2">
 				<img src="https://avatars.githubusercontent.com/u/261865736?s=72&v=4" width="24" alt="Avatar of utopiax2"> utopiax2
@@ -887,7 +926,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>61</td>
+		<td>64</td>
 		<td>
 			<a href="https://github.com/cibmarsae">
 				<img src="https://avatars.githubusercontent.com/u/284870147?s=72&u=35596a8c31fd66720521e76ee5c64d85ad9c632c&v=4" width="24" alt="Avatar of cibmarsae"> cibmarsae
@@ -900,7 +939,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>62</td>
+		<td>65</td>
 		<td>
 			<a href="https://github.com/inca316">
 				<img src="https://avatars.githubusercontent.com/u/330434050?s=72&v=4" width="24" alt="Avatar of inca316"> inca316
@@ -913,7 +952,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>63</td>
+		<td>66</td>
+		<td>
+			<a href="https://github.com/fiazndt">
+				<img src="https://avatars.githubusercontent.com/u/356116596?s=72&v=4" width="24" alt="Avatar of fiazndt"> fiazndt
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#fiazndt">Copy rank badge</a><br/>
+			fiaz uzzama
+		</td>
+		<td>Back Up Uae </td>
+		<td>No Twitter Username</td>
+		<td>Dubai, United Arab Emirates</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>67</td>
 		<td>
 			<a href="https://github.com/iptvsubscrip">
 				<img src="https://avatars.githubusercontent.com/u/280333237?s=72&v=4" width="24" alt="Avatar of iptvsubscrip"> iptvsubscrip
@@ -926,20 +978,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>64</td>
-		<td>
-			<a href="https://github.com/vapestorewebae">
-				<img src="https://avatars.githubusercontent.com/u/257919775?s=72&v=4" width="24" alt="Avatar of vapestorewebae"> vapestorewebae
-			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#vapestorewebae">Copy rank badge</a><br/>
-			Vape Store Web
-		</td>
-		<td>Vape Store Web </td>
-		<td>No Twitter Username</td>
-		<td>China A11, international city, china cluster, Dubai, UAE</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>65</td>
+		<td>68</td>
 		<td>
 			<a href="https://github.com/autoae1">
 				<img src="https://avatars.githubusercontent.com/u/251301958?s=72&v=4" width="24" alt="Avatar of autoae1"> autoae1
@@ -952,7 +991,20 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>66</td>
+		<td>69</td>
+		<td>
+			<a href="https://github.com/vapestorewebae">
+				<img src="https://avatars.githubusercontent.com/u/257919775?s=72&v=4" width="24" alt="Avatar of vapestorewebae"> vapestorewebae
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/united_arab_emirates.md#vapestorewebae">Copy rank badge</a><br/>
+			Vape Store Web
+		</td>
+		<td>Vape Store Web </td>
+		<td>No Twitter Username</td>
+		<td>China A11, international city, china cluster, Dubai, UAE</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>70</td>
 		<td>
 			<a href="https://github.com/Slicky-Media">
 				<img src="https://avatars.githubusercontent.com/u/266842024?s=72&v=4" width="24" alt="Avatar of Slicky-Media"> Slicky-Media
@@ -965,7 +1017,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>67</td>
+		<td>71</td>
 		<td>
 			<a href="https://github.com/candyservicescenter">
 				<img src="https://avatars.githubusercontent.com/u/307871023?s=72&u=2f59504532f01bf28ad3bd350d45af7ac117d689&v=4" width="24" alt="Avatar of candyservicescenter"> candyservicescenter
@@ -978,7 +1030,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>68</td>
+		<td>72</td>
 		<td>
 			<a href="https://github.com/yionestore">
 				<img src="https://avatars.githubusercontent.com/u/252616620?s=72&v=4" width="24" alt="Avatar of yionestore"> yionestore
@@ -991,7 +1043,7 @@ There are `147 users`  in United Arab Emirates. You need at least `0 followers` 
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>69</td>
+		<td>73</td>
 		<td>
 			<a href="https://github.com/zodxlittle-wq">
 				<img src="https://avatars.githubusercontent.com/u/302395189?s=72&u=79e3eca3ea1168813e72d0d3f19b362b96f6cee2&v=4" width="24" alt="Avatar of zodxlittle-wq"> zodxlittle-wq
