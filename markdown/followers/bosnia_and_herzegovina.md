@@ -5,11 +5,11 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Flag_of_Bosnia_and_Herzegovina.svg" alt="Bosnia And Herzegovina">
 </a>
 
-The `number of followers` of users in Bosnia And Herzegovina on `2026/11/11 10:55 PM UTC`. This list contains users from `Bosnia And Herzegovina` and cities `Sarajevo` `Mostar` `Tuzla` `Zenica` `Brčko`.
+The `number of followers` of users in Bosnia And Herzegovina on `2026/12/29 4:48 AM UTC`. This list contains users from `Bosnia And Herzegovina` and cities `Sarajevo` `Mostar` `Tuzla` `Zenica` `Brčko`.
 
 There are `138 countries` and `675 cities` can be found [here](https://github.com/xiv3r/top-github-users-ranking).
 
-There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers` to be on this list.
+There are `39 users`  in Bosnia And Herzegovina. You need at least `0 followers` to be on this list.
 
 <table>
 	<tr>
@@ -115,7 +115,7 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Sarajevo, Bosnia & Herzegovina</td>
-		<td>228</td>
+		<td>234</td>
 	</tr>
 	<tr>
 		<td>2</td>
@@ -128,10 +128,23 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>No Company</td>
 		<td><a href="https://twitter.com/_RealBigSmoke">_RealBigSmoke</a></td>
 		<td>Sarajevo</td>
-		<td>29</td>
+		<td>30</td>
 	</tr>
 	<tr>
 		<td>3</td>
+		<td>
+			<a href="https://github.com/arminimamovic99">
+				<img src="https://avatars.githubusercontent.com/u/46347302?s=72&u=37ee678ae70ac03c4ea8b483710e7198671efd99&v=4" width="24" alt="Avatar of arminimamovic99"> arminimamovic99
+			</a><br/>
+			Armin Imamovic
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Zenica, Bosnia and Herzegovina</td>
+		<td>16</td>
+	</tr>
+	<tr>
+		<td>4</td>
 		<td>
 			<a href="https://github.com/pandzicivan">
 				<img src="https://avatars.githubusercontent.com/u/13085426?s=72&u=154fa773e18d1d9b56dfd7af5510e9fd4e15ba88&v=4" width="24" alt="Avatar of pandzicivan"> pandzicivan
@@ -144,19 +157,6 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>16</td>
 	</tr>
 	<tr>
-		<td>4</td>
-		<td>
-			<a href="https://github.com/arminimamovic99">
-				<img src="https://avatars.githubusercontent.com/u/46347302?s=72&u=37ee678ae70ac03c4ea8b483710e7198671efd99&v=4" width="24" alt="Avatar of arminimamovic99"> arminimamovic99
-			</a><br/>
-			Armin Imamovic
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Zenica, Bosnia and Herzegovina</td>
-		<td>15</td>
-	</tr>
-	<tr>
 		<td>5</td>
 		<td>
 			<a href="https://github.com/SenadAlagic">
@@ -167,10 +167,23 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Bihac / Mostar</td>
-		<td>13</td>
+		<td>14</td>
 	</tr>
 	<tr>
 		<td>6</td>
+		<td>
+			<a href="https://github.com/adosalkanovicc">
+				<img src="https://avatars.githubusercontent.com/u/60065307?s=72&u=d99591096e2c046bac34199488a3df9ba5f84b70&v=4" width="24" alt="Avatar of adosalkanovicc"> adosalkanovicc
+			</a><br/>
+			adosalkanovic
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Tuzla</td>
+		<td>10</td>
+	</tr>
+	<tr>
+		<td>7</td>
 		<td>
 			<a href="https://github.com/Champa99">
 				<img src="https://avatars.githubusercontent.com/u/44381756?s=72&u=4ac358178b994d057cf8f18ab0155bd4dbb9ce92&v=4" width="24" alt="Avatar of Champa99"> Champa99
@@ -183,33 +196,7 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>10</td>
 	</tr>
 	<tr>
-		<td>7</td>
-		<td>
-			<a href="https://github.com/adosalkanovicc">
-				<img src="https://avatars.githubusercontent.com/u/60065307?s=72&u=d99591096e2c046bac34199488a3df9ba5f84b70&v=4" width="24" alt="Avatar of adosalkanovicc"> adosalkanovicc
-			</a><br/>
-			adosalkanovic
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Tuzla</td>
-		<td>9</td>
-	</tr>
-	<tr>
 		<td>8</td>
-		<td>
-			<a href="https://github.com/Scriptis-dev">
-				<img src="https://avatars.githubusercontent.com/u/133271683?s=72&v=4" width="24" alt="Avatar of Scriptis-dev"> Scriptis-dev
-			</a><br/>
-			Adis Omic 
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Zenica,Bosnia & Herzegovina</td>
-		<td>7</td>
-	</tr>
-	<tr>
-		<td>9</td>
 		<td>
 			<a href="https://github.com/KerimZuna">
 				<img src="https://avatars.githubusercontent.com/u/85747649?s=72&u=10812e1cbd48e524b87870d0bd62fa8d69643964&v=4" width="24" alt="Avatar of KerimZuna"> KerimZuna
@@ -219,6 +206,19 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>Bitsync D.o.o. </td>
 		<td>No Twitter Username</td>
 		<td>Zenica</td>
+		<td>7</td>
+	</tr>
+	<tr>
+		<td>9</td>
+		<td>
+			<a href="https://github.com/Scriptis-dev">
+				<img src="https://avatars.githubusercontent.com/u/133271683?s=72&v=4" width="24" alt="Avatar of Scriptis-dev"> Scriptis-dev
+			</a><br/>
+			Adis Omic 
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Zenica,Bosnia & Herzegovina</td>
 		<td>6</td>
 	</tr>
 	<tr>
@@ -245,41 +245,15 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Sarajevo</td>
-		<td>2</td>
+		<td>3</td>
 	</tr>
 	<tr>
 		<td>12</td>
 		<td>
-			<a href="https://github.com/merjemcs">
-				<img src="https://avatars.githubusercontent.com/u/94116997?s=72&u=e33d07ce3c1344b3b8026fecfac89cb447041d6d&v=4" width="24" alt="Avatar of merjemcs"> merjemcs
+			<a href="https://github.com/makziga">
+				<img src="https://avatars.githubusercontent.com/u/110186315?s=72&u=53345102b9b036e1839de61a0f3c9d40c9f27ff7&v=4" width="24" alt="Avatar of makziga"> makziga
 			</a><br/>
-			Merjem Ćosović
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Sarajevo, Bosnia and Herzegovina</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>13</td>
-		<td>
-			<a href="https://github.com/seadacehic">
-				<img src="https://avatars.githubusercontent.com/u/43740261?s=72&u=cfb6e045d48034f2c3f9d72d70116478206283cb&v=4" width="24" alt="Avatar of seadacehic"> seadacehic
-			</a><br/>
-			Seada Čehić
-		</td>
-		<td>King Ict </td>
-		<td>No Twitter Username</td>
-		<td>Mostar</td>
-		<td>2</td>
-	</tr>
-	<tr>
-		<td>14</td>
-		<td>
-			<a href="https://github.com/nejramustagrudic">
-				<img src="https://avatars.githubusercontent.com/u/80315306?s=72&u=fc997fe66096d6bb40f2090e1b787d0dde9537e6&v=4" width="24" alt="Avatar of nejramustagrudic"> nejramustagrudic
-			</a><br/>
-			Nejra Mustagrudić
+			Mak Žiga
 		</td>
 		<td>No Company</td>
 		<td>No Twitter Username</td>
@@ -287,7 +261,7 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>2</td>
 	</tr>
 	<tr>
-		<td>15</td>
+		<td>13</td>
 		<td>
 			<a href="https://github.com/nedim-basic">
 				<img src="https://avatars.githubusercontent.com/u/117400053?s=72&v=4" width="24" alt="Avatar of nedim-basic"> nedim-basic
@@ -300,7 +274,46 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>2</td>
 	</tr>
 	<tr>
+		<td>14</td>
+		<td>
+			<a href="https://github.com/merjemcs">
+				<img src="https://avatars.githubusercontent.com/u/94116997?s=72&u=e33d07ce3c1344b3b8026fecfac89cb447041d6d&v=4" width="24" alt="Avatar of merjemcs"> merjemcs
+			</a><br/>
+			Merjem Ćosović
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Sarajevo, Bosnia and Herzegovina</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>15</td>
+		<td>
+			<a href="https://github.com/seadacehic">
+				<img src="https://avatars.githubusercontent.com/u/43740261?s=72&u=cfb6e045d48034f2c3f9d72d70116478206283cb&v=4" width="24" alt="Avatar of seadacehic"> seadacehic
+			</a><br/>
+			Seada Čehić
+		</td>
+		<td>King Ict </td>
+		<td>No Twitter Username</td>
+		<td>Mostar</td>
+		<td>2</td>
+	</tr>
+	<tr>
 		<td>16</td>
+		<td>
+			<a href="https://github.com/nejramustagrudic">
+				<img src="https://avatars.githubusercontent.com/u/80315306?s=72&u=fc997fe66096d6bb40f2090e1b787d0dde9537e6&v=4" width="24" alt="Avatar of nejramustagrudic"> nejramustagrudic
+			</a><br/>
+			Nejra Mustagrudić
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Sarajevo</td>
+		<td>2</td>
+	</tr>
+	<tr>
+		<td>17</td>
 		<td>
 			<a href="https://github.com/saudinahmetspahic">
 				<img src="https://avatars.githubusercontent.com/u/49145127?s=72&u=ac14e5ccd00ae25cd0f5fd2837bbe114becf64e6&v=4" width="24" alt="Avatar of saudinahmetspahic"> saudinahmetspahic
@@ -313,7 +326,7 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>1</td>
 	</tr>
 	<tr>
-		<td>17</td>
+		<td>18</td>
 		<td>
 			<a href="https://github.com/nedoo14">
 				<img src="https://avatars.githubusercontent.com/u/53881661?s=72&v=4" width="24" alt="Avatar of nedoo14"> nedoo14
@@ -323,19 +336,6 @@ There are `36 users`  in Bosnia And Herzegovina. You need at least `0 followers`
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Sarajevo</td>
-		<td>1</td>
-	</tr>
-	<tr>
-		<td>18</td>
-		<td>
-			<a href="https://github.com/BecirbasicAtif">
-				<img src="https://avatars.githubusercontent.com/u/32924807?s=72&u=588030b1733b1157275e023279310c1893f43346&v=4" width="24" alt="Avatar of BecirbasicAtif"> BecirbasicAtif
-			</a><br/>
-			Atif Bećirbašić
-		</td>
-		<td>Webmajstor </td>
-		<td>No Twitter Username</td>
-		<td>Sarajevo, Bosnia and Herzegovina</td>
 		<td>1</td>
 	</tr>
 	<tr>
